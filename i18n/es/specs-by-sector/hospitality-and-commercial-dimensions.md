@@ -59,6 +59,17 @@ Compruebe siempre la medida de colchón de EE. UU. o de la UE realmente especifi
 | Banco portaequipajes | unos 910–1.070 × 500 × 400 mm (An × P × Al) | 35,8–42,1 × 19,7 × 15,7 in | Compruebe el sobre portante y el tope de retención |
 | Circulación libre alrededor de la cama | al menos 800 mm | al menos 31,5 in | Permite pasar a huéspedes y personal de limpieza y hacer la cama |
 
+### 2.4 Holguras funcionales de baño y armario
+
+| Elemento | Dimensión de referencia (mm) | Equivalente aproximado (in) | Nota de planificación |
+| --- | --- | --- | --- |
+| Ancho libre del cubículo del inodoro | Al menos 900 mm; hasta 1.200 mm cuando el espacio lo permite | Al menos 35,4 in; hasta 47,2 in | Ancho interior libre |
+| Ancho de la cabina de ducha | Al menos 1.200 mm; se recomiendan 1.200–1.300 mm | Al menos 47,2 in; se recomiendan 47,2–51,2 in | |
+| Ancho del lavabo | Unos 1.200 mm | Unos 47,2 in | Coordine con la construcción del lavabo de la ficha de FF&E hotelero |
+| Ancho del armario para colgar | Unos 1.000 mm | Unos 39,4 in | Suficiente para habitaciones estándar |
+
+Unas dimensiones funcionales adecuadas para el huésped ayudan a que la habitación parezca más amplia y mejoran la experiencia.
+
 ---
 
 ## 3. Pasillos, puertas, ascensores y holguras de entrega
@@ -150,4 +161,4 @@ La separación entre mesas se mide para permitir retirar la silla y dejar un pas
 
 Categorías de hotel de FUMA Furniture: [Mobiliario de hotel](https://fumafurniture.com/hotel-furniture) · [Mobiliario de lobby](https://fumafurniture.com/hotel-furniture/lobby-furniture) · [Asientos de hotel](https://fumafurniture.com/hotel-furniture/hotel-seating)
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.3.

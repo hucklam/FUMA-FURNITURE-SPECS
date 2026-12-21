@@ -312,6 +312,25 @@ Hotel FF&E and interior joinery can look similar at handover and differ after mo
 | **TV consoles, guestroom work desks and desk chairs** | Multi-layer plywood TV console carcass for stable load-bearing; pre-finished or melamine-protected multi-layer plywood desk top, resistant to moisture swelling and surface heat or scorch marks, supported by a veneer-wrapped plywood tapered pedestal, a weighted steel baseplate and a full steel mounting ring that distributes the tabletop load; heavy-duty casters and reinforced steel chair base on guestroom task chairs | Particleboard or MDF TV console carcass with lower load capacity; tabletop fastened directly with two screws, without a load-distributing steel mounting ring or weighted base; budget casters and thin steel chair bases, a primary failure point on guestroom desk chairs | Identify carcass and top materials; check the pedestal, baseplate, mounting ring and fixing method under the desk; rock the desk and check stability; roll and load the desk chair and inspect casters and base |
 | **Entry door hardware and smart-lock integration** | Commercial hydraulic door closer with soft-close buffering and hold-open positioning, specified by commercial cycle grade rather than unrated hardware, a major lifecycle driver; four heavy-duty 304 stainless-steel hinges; clearly specified surface-mounted or flush-mounted door viewer and security latch; smart lock and magnetic door-contact sensor coordinated upfront with the hotel room-control unit (RCU) and access-control system | Unrated or budget door closer without reliable hold-open or damping; three thin 201 stainless-steel hinges; uncoordinated lock and magnetic-sensor cut-outs discovered only at site installation | Check closer model grade and cycle rating in documentation; operate the door for closing speed, soft close and hold-open; check hinge grade, thickness and count; confirm viewer and latch type; review lock, sensor and RCU coordination drawings and cut-out positions before production |
 
+### 16.1 Door jamb and frame adaptation to the site wall
+
+| Item | Standard practice | Adaptation |
+| --- | --- | --- |
+| Architrave / casing trim width | About 60 mm (2.4 in) | Can be made narrower or wider to suit the design |
+| Jamb depth | About 210–230 mm (8.3–9.1 in) | Fits typical 200 mm (7.9 in) structural walls plus wall backing and finish faces on both sides |
+| Thicker walls (finished depth over 230 mm) | Jamb depth follows the finished wall thickness measured on site | Site-measured, custom-cut adjustable jamb boards are used instead of fixed molds |
+
+Measure the finished wall thickness, including backing and finishes on both sides, before jamb production, and record it on the shop drawings.
+
+### 16.2 Guestroom writing-desk width options and desk-chair durability
+
+| Item | Options | Planning note |
+| --- | --- | --- |
+| Writing-desk width | 800–900 mm (31.5–35.4 in) standard: about 900 mm for larger rooms and about 800 mm for compact rooms; 850 mm (33.5 in) or 600 mm (23.6 in) as custom widths | Choose by room size and the room layout |
+| Desk top and support | Pre-finished top over a veneer-wrapped plywood pedestal: higher finish; steel frame support: lower cost | State top finish, support type and fixing method in the specification |
+| Guestroom task chair durability | Focus on the chair base, casters and height-adjustment gas lift | Check base and caster quality and smooth height adjustment, not only the backrest and upholstery |
+
+
 Notes:
 
 - Door sizes and fire requirements for entry doors are set by the project drawings, local code and operator standards. Confirm clear opening width separately from leaf width.
@@ -381,4 +400,4 @@ The deliveries below were delivered through FUMA Furniture's Guangzhou manufactu
 
 Project scope, quantities and schedules for new orders are confirmed from the BOQ, drawings and contract.
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.2.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.3.

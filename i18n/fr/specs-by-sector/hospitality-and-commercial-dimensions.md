@@ -59,6 +59,17 @@ Vérifiez toujours la taille de matelas américaine ou européenne réellement s
 | Banc à bagages | environ 910–1 070 × 500 × 400 mm (l × P × H) | 35,8–42,1 × 19,7 × 15,7 in | Vérifiez le plateau porteur et la barre de retenue |
 | Circulation libre autour du lit | au moins 800 mm | au moins 31,5 in | Permet aux clients et au personnel d'étage de passer et de faire le lit |
 
+### 2.4 Dégagements fonctionnels de la salle de bain et de l'armoire
+
+| Élément | Dimension de référence (mm) | Équivalent approximatif (in) | Note de planification |
+| --- | --- | --- | --- |
+| Largeur libre du compartiment WC | Au moins 900 mm ; jusqu'à 1 200 mm lorsque l'espace le permet | Au moins 35,4 in ; jusqu'à 47,2 in | Largeur intérieure libre |
+| Largeur de la cabine de douche | Au moins 1 200 mm ; 1 200–1 300 mm recommandés | Au moins 47,2 in ; 47,2–51,2 in recommandés | |
+| Largeur du meuble vasque | Environ 1 200 mm | Environ 47,2 in | À coordonner avec la construction du meuble vasque de la fiche FF&E hôtelière |
+| Largeur de la penderie | Environ 1 000 mm | Environ 39,4 in | Suffisante pour les chambres standard |
+
+Des dimensions fonctionnelles adaptées au client aident la chambre à paraître plus spacieuse et améliorent l'expérience.
+
 ---
 
 ## 3. Couloirs, portes, ascenseurs et dégagements de livraison
@@ -150,4 +161,4 @@ L'espacement entre tables est mesuré pour permettre le recul des chaises et une
 
 Catégories hôtelières de FUMA Furniture : [Mobilier d'hôtel](https://fumafurniture.com/hotel-furniture) · [Mobilier de lobby](https://fumafurniture.com/hotel-furniture/lobby-furniture) · [Sièges d'hôtel](https://fumafurniture.com/hotel-furniture/hotel-seating)
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.3.

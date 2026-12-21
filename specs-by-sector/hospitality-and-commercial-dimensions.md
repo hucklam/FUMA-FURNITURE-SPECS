@@ -59,6 +59,17 @@ Always check the US or EU mattress size actually specified before fixing bed bas
 | Luggage bench | about 910–1,070 × 500 × 400 mm (W × D × H) | 35.8–42.1 × 19.7 × 15.7 in | Check load-bearing top and retainer |
 | Clear circulation around bed | at least 800 mm | at least 31.5 in | Allows guests and housekeeping to pass and make the bed |
 
+### 2.4 Bathroom and wardrobe functional clearances
+
+| Item | Reference dimension (mm) | Approx. equivalent (in) | Planning note |
+| --- | --- | --- | --- |
+| Toilet enclosure clear width | At least 900 mm; up to 1,200 mm where space allows | At least 35.4 in; up to 47.2 in | Clear internal width |
+| Shower enclosure width | At least 1,200 mm; 1,200–1,300 mm recommended | At least 47.2 in; 47.2–51.2 in recommended | |
+| Vanity width | About 1,200 mm | About 47.2 in | Coordinate with the vanity construction in the hotel FF&E sheet |
+| Hanging wardrobe width | About 1,000 mm | About 39.4 in | Sufficient for standard guestrooms |
+
+Functional dimensions that fit the guest comfortably help the room feel larger and improve the guest experience.
+
 ---
 
 ## 3. Corridors, doors, elevators and delivery clearances
@@ -150,4 +161,4 @@ Table spacing is measured to allow chair pull-out and a service aisle. Match bar
 
 FUMA Furniture hotel categories: [Hotel furniture](https://fumafurniture.com/hotel-furniture) · [Lobby furniture](https://fumafurniture.com/hotel-furniture/lobby-furniture) · [Hotel seating](https://fumafurniture.com/hotel-furniture/hotel-seating)
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.3.

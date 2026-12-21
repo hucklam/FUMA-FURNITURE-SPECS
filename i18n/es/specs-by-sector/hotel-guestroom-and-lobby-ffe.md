@@ -310,6 +310,25 @@ El FF&E hotelero y la carpintería interior pueden parecer similares en la entre
 | **Muebles de TV, escritorios de habitación y sillas de escritorio** | Cuerpo de mueble de TV de contrachapado multicapa para una carga estable; sobre de escritorio de contrachapado multicapa preacabado o protegido con melamina, resistente a la hinchazón por humedad y al calor o quemaduras superficiales, apoyado en un pedestal cónico de contrachapado revestido de chapa, una placa base de acero lastrada y un aro de fijación completo de acero que distribuye la carga del sobre; ruedas reforzadas y base de silla de acero reforzada en las sillas de trabajo de habitación | Cuerpo de mueble de TV de tablero de partículas o MDF con menor capacidad de carga; sobre fijado directamente con dos tornillos, sin aro de acero que distribuya la carga ni base lastrada; ruedas básicas y bases de silla de acero finas, principal punto de fallo de las sillas de escritorio de habitación | Identifique los materiales del cuerpo y del sobre; compruebe el pedestal, la placa base, el aro de fijación y el método de fijación bajo el escritorio; mueva el escritorio y compruebe la estabilidad; haga rodar y cargue la silla e inspeccione ruedas y base |
 | **Herrajes de puerta de entrada e integración de cerradura inteligente** | Cierrapuertas hidráulico comercial con amortiguación de cierre suave y retención en posición abierta, especificado por grado comercial de ciclos en lugar de herrajes sin clasificación, un factor clave del ciclo de vida; cuatro bisagras reforzadas de acero inoxidable 304; mirilla de superficie o empotrada y pestillo de seguridad claramente especificados; cerradura inteligente y sensor magnético de contacto de puerta coordinados desde el inicio con la unidad de control de habitación (RCU) y el sistema de control de accesos del hotel | Cierrapuertas básico o sin clasificación, sin retención fiable ni amortiguación; tres bisagras finas de acero inoxidable 201; cortes para cerradura y sensor magnético sin coordinar, descubiertos solo durante la instalación en obra | Compruebe el grado y la clasificación de ciclos del cierrapuertas en la documentación; accione la puerta para verificar velocidad de cierre, cierre suave y retención; compruebe grado, espesor y número de bisagras; confirme el tipo de mirilla y pestillo; revise los planos de coordinación de cerradura, sensor y RCU y las posiciones de los cortes antes de la producción |
 
+### 16.1 Adaptación del marco de puerta a la pared de obra
+
+| Elemento | Práctica estándar | Adaptación |
+| --- | --- | --- |
+| Ancho del tapajuntas / moldura del marco | Unos 60 mm (2,4 in) | Puede hacerse más estrecho o más ancho según el diseño |
+| Profundidad del marco | Unos 210–230 mm (8,3–9,1 in) | Se adapta a paredes estructurales típicas de 200 mm (7,9 in) más el soporte de pared y los acabados en ambas caras |
+| Paredes más gruesas (profundidad acabada superior a 230 mm) | La profundidad del marco sigue el espesor acabado de la pared medido en obra | Se usan tableros de marco ajustables, medidos en obra y cortados a medida, en lugar de moldes fijos |
+
+Mida el espesor acabado de la pared, incluidos el soporte y los acabados de ambas caras, antes de fabricar los marcos, y regístrelo en los planos de taller.
+
+### 16.2 Opciones de ancho del escritorio de habitación y durabilidad de la silla de escritorio
+
+| Elemento | Opciones | Nota de planificación |
+| --- | --- | --- |
+| Ancho del escritorio | 800–900 mm (31,5–35,4 in) estándar: unos 900 mm para habitaciones grandes y unos 800 mm para habitaciones compactas; 850 mm (33,5 in) o 600 mm (23,6 in) como anchos a medida | Elija según el tamaño y la distribución de la habitación |
+| Sobre y soporte del escritorio | Sobre preacabado sobre pedestal de contrachapado revestido de chapa: mayor acabado; soporte de estructura de acero: menor costo | Indique el acabado del sobre, el tipo de soporte y el método de fijación en la especificación |
+| Durabilidad de la silla de trabajo de habitación | Céntrese en la base de la silla, las ruedas y el pistón de gas de regulación de altura | Compruebe la calidad de la base y las ruedas y una regulación de altura suave, no solo el respaldo y la tapicería |
+
+
 Notas:
 
 - Las dimensiones y los requisitos de fuego de las puertas de entrada los fijan los planos del proyecto, el código local y los estándares del operador. Confirme el ancho libre de paso por separado del ancho de hoja.
@@ -379,4 +398,4 @@ Las entregas siguientes se realizaron a través de la red de fabricación de FUM
 
 El alcance, las cantidades y los calendarios de nuevos pedidos se confirman a partir del BOQ, los planos y el contrato.
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.2.
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.3.

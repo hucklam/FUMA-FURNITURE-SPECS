@@ -310,6 +310,25 @@ Le FF&E hôtelier et la menuiserie intérieure peuvent sembler similaires à la 
 | **Meubles TV, bureaux de chambre et chaises de bureau** | Caisson de meuble TV en contreplaqué multicouche pour une portance stable ; plateau de bureau en contreplaqué multicouche préfini ou protégé par mélamine, résistant au gonflement dû à l'humidité et à la chaleur ou aux marques de brûlure en surface, porté par un piètement conique en contreplaqué plaqué, une platine de base en acier lestée et un anneau de fixation complet en acier qui répartit la charge du plateau ; roulettes renforcées et piètement de chaise en acier renforcé sur les chaises de travail de chambre | Caisson de meuble TV en panneau de particules ou MDF à capacité de charge plus faible ; plateau fixé directement par deux vis, sans anneau en acier répartissant la charge ni base lestée ; roulettes économiques et piètements de chaise en acier minces, principal point de défaillance des chaises de bureau de chambre | Identifiez les matériaux du caisson et du plateau ; vérifiez le piètement, la platine, l'anneau de fixation et le mode de fixation sous le bureau ; secouez le bureau et vérifiez la stabilité ; faites rouler et chargez la chaise et inspectez roulettes et piètement |
 | **Quincaillerie de porte d'entrée et intégration de serrure connectée** | Ferme-porte hydraulique commercial avec amortissement en fermeture douce et maintien en position ouverte, spécifié par classe commerciale de cycles plutôt que quincaillerie non classée, un facteur majeur du cycle de vie ; quatre paumelles renforcées en acier inoxydable 304 ; judas en applique ou encastré et entrebâilleur de sécurité clairement spécifiés ; serrure connectée et capteur magnétique de contact de porte coordonnés dès le départ avec l'unité de contrôle de chambre (RCU) et le système de contrôle d'accès de l'hôtel | Ferme-porte économique ou non classé, sans maintien fiable ni amortissement ; trois paumelles minces en acier inoxydable 201 ; découpes de serrure et de capteur magnétique non coordonnées, découvertes seulement lors de l'installation sur site | Vérifiez la classe et le nombre de cycles du ferme-porte dans la documentation ; actionnez la porte pour contrôler la vitesse de fermeture, la fermeture douce et le maintien ; vérifiez nuance, épaisseur et nombre de paumelles ; confirmez le type de judas et d'entrebâilleur ; examinez les plans de coordination serrure, capteur et RCU et les positions des découpes avant la production |
 
+### 16.1 Adaptation du bâti de porte au mur du site
+
+| Élément | Pratique standard | Adaptation |
+| --- | --- | --- |
+| Largeur de la chambranle / moulure du bâti | Environ 60 mm (2,4 in) | Peut être plus étroite ou plus large selon le design |
+| Profondeur du bâti | Environ 210–230 mm (8,3–9,1 in) | Convient aux murs porteurs typiques de 200 mm (7,9 in) plus le support mural et les finitions sur les deux faces |
+| Murs plus épais (profondeur finie supérieure à 230 mm) | La profondeur du bâti suit l'épaisseur finie du mur mesurée sur site | Des panneaux de bâti réglables, mesurés sur site et découpés sur mesure, sont utilisés plutôt que des moules fixes |
+
+Mesurez l'épaisseur finie du mur, support et finitions des deux faces compris, avant la fabrication des bâtis, et consignez-la sur les plans d'exécution.
+
+### 16.2 Options de largeur du bureau de chambre et durabilité de la chaise de bureau
+
+| Élément | Options | Note de planification |
+| --- | --- | --- |
+| Largeur du bureau | 800–900 mm (31,5–35,4 in) en standard : environ 900 mm pour les grandes chambres et environ 800 mm pour les chambres compactes ; 850 mm (33,5 in) ou 600 mm (23,6 in) en largeurs sur mesure | À choisir selon la taille et l'agencement de la chambre |
+| Plateau et support du bureau | Plateau préfini sur piètement en contreplaqué plaqué : finition supérieure ; support en structure acier : coût inférieur | Indiquez la finition du plateau, le type de support et le mode de fixation dans la spécification |
+| Durabilité de la chaise de travail de chambre | À axer sur le piètement, les roulettes et le vérin à gaz de réglage en hauteur | Vérifiez la qualité du piètement et des roulettes et un réglage en hauteur fluide, pas seulement le dossier et le revêtement |
+
+
 Notes :
 
 - Les dimensions et les exigences incendie des portes d'entrée sont fixées par les plans du projet, la réglementation locale et les normes de l'exploitant. Confirmez la largeur libre de passage séparément de la largeur du vantail.
@@ -379,4 +398,4 @@ Les livraisons ci-dessous ont été réalisées par le réseau de fabrication de
 
 Le périmètre, les quantités et les calendriers des nouvelles commandes sont confirmés à partir du BOQ, des plans et du contrat.
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.2.
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.3.
