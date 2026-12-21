@@ -22,6 +22,8 @@ Sector specification sheet for hospitality FF&E: guestroom casegoods (headboards
 14. [Guestroom ergonomic and functional details](#14-guestroom-ergonomic-and-functional-details)
 15. [Hotel public-area FF&E selection and housekeeping operations](#15-hotel-public-area-ffe-selection-and-housekeeping-operations)
 16. [Component-by-component value-engineering traps: durable hospitality build vs low-cost substitutions](#16-component-by-component-value-engineering-traps-durable-hospitality-build-vs-low-cost-substitutions)
+17. [Hotel wall-panel and TV accent wall material comparison](#17-hotel-wall-panel-and-tv-accent-wall-material-comparison)
+18. [Upper-midscale Bauhaus-minimalist guestroom FF&E benchmark](#18-upper-midscale-bauhaus-minimalist-guestroom-ffe-benchmark)
 ---
 
 ## 1. Scope and furniture types
@@ -314,4 +316,66 @@ Notes:
 - Multi-layer plywood and particleboard cores are composite wood products. For US projects, hardwood plywood is regulated under EPA TSCA Title VI at 0.05 ppm and particleboard at 0.09 ppm, and finished goods require labeling.
 - Compare quotations line by line against this table and record any substitution in the quote-comparison checklist.
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.
+---
+
+## 17. Hotel wall-panel and TV accent wall material comparison
+
+Guestroom wall finishes affect flatness, seam alignment, odor, moisture resistance and perceived quality. The comparison below is a planning reference for specification and bid comparison; the project specification, fire requirements and approved samples govern.
+
+| Wall material | Cost position | Installation and construction | Strengths | Limitations and risks |
+| --- | --- | --- | --- | --- |
+| **Carbon-crystal panels** | Lowest cost | Can be installed directly with structural adhesive, without sub-framing | Fast installation; low material cost | Odor risk; edges cannot be edge-banded, so exposed metal trim strips are needed, which can read as economy or budget quality |
+| **Impact-resistant composite wall panels** | Budget to midscale | Similar installation to carbon-crystal panels | Higher surface hardness than carbon-crystal panels | Still a budget-to-midscale shortcut; check odor, edge treatment and fire requirement |
+| **SPC (stone-plastic composite) panels** | Midscale | Click or adhesive installation depending on system | Waterproof; mature for hotel bathrooms and high-traffic public areas | Rarely used to wrap entire guestroom walls; appearance and joint detailing differ from wood paneling |
+| **12 mm multi-layer plywood wall panels** | Higher cost | Requires wall sub-framing or backing to hold plumb corners and flat planes | Highest flatness, seam alignment and durability | Higher material and installation effort; sub-framing must be set out accurately |
+| **9 mm plywood wall panels** | Lower than 12 mm plywood | Same sub-framing approach | Saves material cost compared with 12 mm | Warps more easily and makes straight, flush seams difficult |
+
+Surface finish options for plywood wall panels:
+
+| Finish | Characteristics | Planning note |
+| --- | --- | --- |
+| **Pre-finished / melamine surface** | Factory-finished, consistent, lower odor after installation | Check seam trims and edge treatment |
+| **Wood veneer with factory or site lacquer** | Richer wood appearance; can be matched to casegoods | Wrapping all four walls in heavy lacquered wood panels increases odor and VOC load and can feel visually heavy; allow ventilation and curing time before handover |
+
+TV accent wall options, ordered from highest finish and cost to lowest cost:
+
+| Rank | Option | Position |
+| --- | --- | --- |
+| 1 | **Wood wall panels** | Highest finish and cost |
+| 2 | **Mineral / diatomaceous-earth textured wall coating** | Mid-tier option: hard, moisture-resistant, low-odor, cleaner look than fabric wallcovering, lower cost than full plywood paneling |
+| 3 | **Contract wallcovering** | Lowest cost; widely used to avoid over-wrapping all four guestroom walls |
+
+For US projects, plywood wall panels are composite wood products and must meet EPA TSCA Title VI (hardwood plywood 0.05 ppm) with labeling. Check fire requirements for wall finishes against the local code and the operator's standards.
+
+## 18. Upper-midscale Bauhaus-minimalist guestroom FF&E benchmark
+
+This section uses **IntercityHotel**, an upper-midscale (4-star) German Bauhaus-minimalist hotel brand within H World Group / Deutsche Hospitality, as an **industry style and specification benchmark**. It illustrates the integrated door, wall and cabinet FF&E requirements typical of this aesthetic. FUMA Furniture manufactures to the project's own drawings and specification.
+
+Key factory-side FF&E engineering points for this style:
+
+| Topic | Engineering takeaway |
+| --- | --- |
+| **Integrated door-wall-cabinet alignment** | The flush entry door, wall paneling and wardrobe must align as one plane. This demands tight site verification and shop-drawing tolerances; poor alignment shows immediately in minimalist interiors. Verify site dimensions before shop drawings are finalized, and check alignment at mock-up. |
+| **Cantilevered bathroom vanity** | Requires engineered wall backing or steel brackets to support stone or sintered-stone tops and concealed drainage. Confirm wall structure and bracket fixing on site. |
+| **Split minibar and refrigerator cabinetry** | Left/right modular division with ventilated clearance around the appliance. State ventilation gaps and appliance dimensions in the shop drawings. |
+| **Work desk** | Wood-veneer plywood top with concealed steel-plate structural support, allowing slim minimalist profiles without sag. |
+| **Guestroom seating and headboard** | Stain-treated contract lounge chair; upholstered headboard about 1,550 mm (61 in) high and about 130 mm (5.1 in) thick, flat or gently curved. |
+| **Budget planning benchmark** | Fixed millwork plus loose guestroom FF&E typically represent roughly **10%–15%** of the total per-key upper-midscale hotel build-out or renovation cost. This is a planning benchmark only and is confirmed per project BOQ and scope. |
+
+Minimalist interiors leave little room to hide misalignment, so agree tolerances, alignment references and mock-up checks before production.
+
+### 18.1 Representative upper-midscale hospitality project deliveries (FUMA manufacturing network)
+
+The deliveries below were delivered through FUMA Furniture's Guangzhou manufacturing network, covering fixed guestroom millwork and loose FF&E such as entry doors, door-wall-cabinet systems, vanities, sofas, desks, chairs, headboards and nightstands. They are representative references, not a complete project list. Delivery periods are as recorded for each project and are not lead-time guarantees for new orders.
+
+| Project reference | Guestrooms | Scope | Delivery period |
+| --- | --- | --- | --- |
+| IntercityHotel Guangzhou South Railway Station | 192 | Fixed millwork and loose FF&E | About 2 months |
+| IntercityHotel Guangzhou Huadu | 126 | Fixed millwork and loose FF&E | About 2 months |
+| IntercityHotel Guangzhou Panyu Sihai City | 120+ | Fixed millwork and loose FF&E | Under 3 months |
+| IntercityHotel Guangzhou Liwan (expansion) | 50 | Fixed millwork and loose FF&E | About 1 month |
+| International Bauhaus-style hospitality deliveries | Multi-property projects | Fixed millwork and loose FF&E | Cambodia and Central Africa (Congo) |
+
+Project scope, quantities and schedules for new orders are confirmed from the BOQ, drawings and contract.
+
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.1.

@@ -22,6 +22,8 @@ Ficha de especificación sectorial para FF&E hotelero: mobiliario de madera de h
 14. [Detalles ergonómicos y funcionales de la habitación](#14-detalles-ergonómicos-y-funcionales-de-la-habitación)
 15. [Selección de FF&E de zonas públicas del hotel y operaciones de limpieza](#15-selección-de-ffe-de-zonas-públicas-del-hotel-y-operaciones-de-limpieza)
 16. [Trampas de ingeniería de valor componente por componente: construcción hotelera duradera frente a sustituciones de bajo costo](#16-trampas-de-ingeniería-de-valor-componente-por-componente-construcción-hotelera-duradera-frente-a-sustituciones-de-bajo-costo)
+17. [Comparación de materiales de paneles murales de hotel y pared de TV](#17-comparación-de-materiales-de-paneles-murales-de-hotel-y-pared-de-tv)
+18. [Referencia de FF&E de habitación de gama media-alta minimalista Bauhaus](#18-referencia-de-ffe-de-habitación-de-gama-media-alta-minimalista-bauhaus)
 ---
 
 ## 1. Alcance y tipos de mobiliario
@@ -312,4 +314,66 @@ Notas:
 - Los núcleos de contrachapado multicapa y de tablero de partículas son productos de madera compuesta. Para proyectos en EE. UU., el contrachapado de madera dura está regulado por EPA TSCA Title VI a 0,05 ppm y el tablero de partículas a 0,09 ppm, y los productos acabados requieren etiquetado.
 - Compare las cotizaciones línea por línea con esta tabla y registre cualquier sustitución en la lista de comparación de ofertas.
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.
+---
+
+## 17. Comparación de materiales de paneles murales de hotel y pared de TV
+
+Los acabados de pared de la habitación afectan a la planitud, la alineación de juntas, el olor, la resistencia a la humedad y la calidad percibida. La comparación siguiente es una referencia de planificación para especificación y comparación de ofertas; prevalecen la especificación del proyecto, los requisitos de fuego y las muestras aprobadas.
+
+| Material de pared | Posición de costo | Instalación y construcción | Ventajas | Limitaciones y riesgos |
+| --- | --- | --- | --- | --- |
+| **Paneles de cristal de carbono** | Costo más bajo | Pueden instalarse directamente con adhesivo estructural, sin subestructura | Instalación rápida; bajo costo de material | Riesgo de olor; los bordes no admiten canteado, por lo que se necesitan perfiles metálicos vistos, que pueden transmitir una calidad económica o básica |
+| **Paneles murales compuestos resistentes al impacto** | Básico a medio | Instalación similar a la de los paneles de cristal de carbono | Mayor dureza superficial que los paneles de cristal de carbono | Sigue siendo una solución simplificada de gama básica a media; compruebe el olor, el tratamiento de bordes y el requisito de fuego |
+| **Paneles SPC (compuesto de piedra y plástico)** | Medio | Instalación por clic o con adhesivo según el sistema | Impermeables; solución madura para baños de hotel y zonas públicas de mucho tránsito | Rara vez se usan para revestir todas las paredes de la habitación; el aspecto y el detalle de juntas difieren del panelado de madera |
+| **Paneles murales de contrachapado multicapa de 12 mm** | Costo más alto | Requiere subestructura o soporte de pared para mantener esquinas a plomo y planos rectos | Máxima planitud, alineación de juntas y durabilidad | Mayor esfuerzo de material e instalación; la subestructura debe replantearse con precisión |
+| **Paneles murales de contrachapado de 9 mm** | Menor que el contrachapado de 12 mm | Mismo enfoque de subestructura | Ahorra costo de material frente a 12 mm | Se deforma con más facilidad y dificulta conseguir juntas rectas y enrasadas |
+
+Opciones de acabado superficial para paneles murales de contrachapado:
+
+| Acabado | Características | Nota de planificación |
+| --- | --- | --- |
+| **Superficie preacabada / de melamina** | Acabada en fábrica, uniforme, menor olor tras la instalación | Compruebe los perfiles de junta y el tratamiento de bordes |
+| **Chapa de madera con laca en fábrica u obra** | Aspecto de madera más rico; puede combinarse con el mobiliario | Revestir las cuatro paredes con paneles de madera muy lacados aumenta la carga de olor y COV y puede resultar visualmente pesado; prevea ventilación y tiempo de curado antes de la entrega |
+
+Opciones para la pared de TV, ordenadas de mayor acabado y costo a menor costo:
+
+| Orden | Opción | Posición |
+| --- | --- | --- |
+| 1 | **Paneles murales de madera** | Mayor acabado y costo |
+| 2 | **Revestimiento mural texturizado mineral / de tierra de diatomeas** | Opción intermedia: duro, resistente a la humedad, de bajo olor, aspecto más limpio que el revestimiento textil, menor costo que el panelado completo de contrachapado |
+| 3 | **Revestimiento mural contract** | Costo más bajo; muy usado para evitar revestir en exceso las cuatro paredes de la habitación |
+
+Para proyectos en EE. UU., los paneles murales de contrachapado son productos de madera compuesta y deben cumplir EPA TSCA Title VI (contrachapado de madera dura 0,05 ppm) con etiquetado. Compruebe los requisitos de fuego de los acabados de pared frente al código local y los estándares del operador.
+
+## 18. Referencia de FF&E de habitación de gama media-alta minimalista Bauhaus
+
+Esta sección utiliza **IntercityHotel**, una marca hotelera alemana de gama media-alta (4 estrellas) de estilo minimalista Bauhaus perteneciente a H World Group / Deutsche Hospitality, como **referencia sectorial de estilo y especificación**. Ilustra los requisitos de FF&E integrado de puerta, pared y armario típicos de esta estética. FUMA Furniture fabrica según los planos y la especificación propios de cada proyecto.
+
+Puntos clave de ingeniería de FF&E desde la fábrica para este estilo:
+
+| Tema | Conclusión de ingeniería |
+| --- | --- |
+| **Alineación integrada de puerta, pared y armario** | La puerta de entrada enrasada, el panelado de pared y el armario deben alinearse en un mismo plano. Esto exige una verificación precisa en obra y tolerancias ajustadas en los planos de taller; una mala alineación se aprecia de inmediato en interiores minimalistas. Verifique las dimensiones de obra antes de finalizar los planos de taller y compruebe la alineación en la habitación modelo. |
+| **Lavabo de baño en voladizo** | Requiere refuerzo de pared diseñado o soportes de acero para sostener encimeras de piedra o piedra sinterizada y el desagüe oculto. Confirme la estructura de la pared y la fijación de los soportes en obra. |
+| **Mueble de minibar y frigorífico dividido** | División modular izquierda/derecha con holgura ventilada alrededor del aparato. Indique los huecos de ventilación y las dimensiones del aparato en los planos de taller. |
+| **Escritorio** | Sobre de contrachapado con chapa de madera y soporte estructural oculto de placa de acero, que permite perfiles minimalistas delgados sin combarse. |
+| **Asientos de habitación y cabecero** | Butaca contract de lounge con tratamiento antimanchas; cabecero tapizado de unos 1.550 mm (61 in) de alto y unos 130 mm (5,1 in) de espesor, plano o ligeramente curvo. |
+| **Referencia de planificación presupuestaria** | La carpintería fija más el FF&E suelto de habitación suelen representar aproximadamente el **10%–15%** del costo total por llave de construcción o renovación de un hotel de gama media-alta. Es solo una referencia de planificación y se confirma según el BOQ y el alcance de cada proyecto. |
+
+Los interiores minimalistas dejan poco margen para ocultar desalineaciones, por lo que conviene acordar tolerancias, referencias de alineación y comprobaciones en la habitación modelo antes de la producción.
+
+### 18.1 Entregas representativas de proyectos hoteleros de gama media-alta (red de fabricación de FUMA)
+
+Las entregas siguientes se realizaron a través de la red de fabricación de FUMA Furniture en Guangzhou, e incluyen carpintería fija de habitación y FF&E suelto como puertas de entrada, sistemas de puerta, pared y armario, lavabos, sofás, escritorios, sillas, cabeceros y mesitas de noche. Son referencias representativas, no una lista completa de proyectos. Los plazos de entrega son los registrados para cada proyecto y no son garantías de plazo para nuevos pedidos.
+
+| Referencia de proyecto | Habitaciones | Alcance | Plazo de entrega |
+| --- | --- | --- | --- |
+| IntercityHotel Guangzhou South Railway Station | 192 | Carpintería fija y FF&E suelto | Unos 2 meses |
+| IntercityHotel Guangzhou Huadu | 126 | Carpintería fija y FF&E suelto | Unos 2 meses |
+| IntercityHotel Guangzhou Panyu Sihai City | Más de 120 | Carpintería fija y FF&E suelto | Menos de 3 meses |
+| IntercityHotel Guangzhou Liwan (ampliación) | 50 | Carpintería fija y FF&E suelto | Alrededor de 1 mes |
+| Entregas hoteleras internacionales de estilo Bauhaus | Proyectos de varios establecimientos | Carpintería fija y FF&E suelto | Camboya y África Central (Congo) |
+
+El alcance, las cantidades y los calendarios de nuevos pedidos se confirman a partir del BOQ, los planos y el contrato.
+
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.1.

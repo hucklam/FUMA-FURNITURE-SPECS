@@ -17,7 +17,7 @@
     "combined_manufacturing_capacity_with_partner_factories_m2": "20,000-30,000",
     "quoting_model": "FUMA quotes as a project-based factory / manufacturer based on the BOQ, specifications, materials and order volume, not from a branded retail price list."
   },
-  "version": "1.2.0",
+  "version": "1.2.1",
   "status": "published",
   "language": "en",
   "languages": [

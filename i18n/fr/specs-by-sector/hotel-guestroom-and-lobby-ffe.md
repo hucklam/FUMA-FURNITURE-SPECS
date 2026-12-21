@@ -22,6 +22,8 @@ Fiche de spécifications sectorielle pour le FF&E hôtelier : mobilier de chambr
 14. [Détails ergonomiques et fonctionnels de la chambre](#14-détails-ergonomiques-et-fonctionnels-de-la-chambre)
 15. [Choix du FF&E des espaces publics de l'hôtel et opérations d'entretien](#15-choix-du-ffe-des-espaces-publics-de-lhôtel-et-opérations-dentretien)
 16. [Pièges d'optimisation des coûts composant par composant : construction hôtelière durable et substitutions économiques](#16-pièges-doptimisation-des-coûts-composant-par-composant--construction-hôtelière-durable-et-substitutions-économiques)
+17. [Comparaison des matériaux de panneaux muraux d'hôtel et de mur TV](#17-comparaison-des-matériaux-de-panneaux-muraux-dhôtel-et-de-mur-tv)
+18. [Référence FF&E de chambre haut de milieu de gamme minimaliste Bauhaus](#18-référence-ffe-de-chambre-haut-de-milieu-de-gamme-minimaliste-bauhaus)
 ---
 
 ## 1. Périmètre et types de mobilier
@@ -312,4 +314,66 @@ Notes :
 - Les âmes en contreplaqué multicouche et en panneau de particules sont des produits en bois composite. Pour les projets aux États-Unis, le contreplaqué de feuillus est réglementé par l'EPA TSCA Title VI à 0,05 ppm et le panneau de particules à 0,09 ppm, et les produits finis doivent être étiquetés.
 - Comparez les offres ligne par ligne avec ce tableau et consignez toute substitution dans la liste de comparaison des offres.
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.
+---
+
+## 17. Comparaison des matériaux de panneaux muraux d'hôtel et de mur TV
+
+Les finitions murales de la chambre influent sur la planéité, l'alignement des joints, l'odeur, la résistance à l'humidité et la qualité perçue. La comparaison ci-dessous est une référence de planification pour la spécification et la comparaison des offres ; la spécification du projet, les exigences incendie et les échantillons approuvés prévalent.
+
+| Matériau mural | Position de coût | Pose et construction | Points forts | Limites et risques |
+| --- | --- | --- | --- | --- |
+| **Panneaux cristal de carbone** | Coût le plus bas | Peuvent être posés directement à la colle structurelle, sans ossature | Pose rapide ; faible coût de matériau | Risque d'odeur ; les bords ne peuvent pas être chantournés, ce qui impose des profilés métalliques apparents pouvant donner une impression économique ou bas de gamme |
+| **Panneaux muraux composites résistants aux chocs** | Économique à milieu de gamme | Pose similaire à celle des panneaux cristal de carbone | Dureté de surface supérieure à celle des panneaux cristal de carbone | Reste une solution simplifiée économique à milieu de gamme ; vérifiez l'odeur, le traitement des bords et l'exigence incendie |
+| **Panneaux SPC (composite pierre-plastique)** | Milieu de gamme | Pose clipsée ou collée selon le système | Étanches ; solution éprouvée pour les salles de bain d'hôtel et les espaces publics à fort passage | Rarement utilisés pour habiller tous les murs d'une chambre ; l'aspect et le détail des joints diffèrent des panneaux bois |
+| **Panneaux muraux en contreplaqué multicouche de 12 mm** | Coût plus élevé | Nécessite une ossature ou un support mural pour garder les angles d'aplomb et les plans droits | Planéité, alignement des joints et durabilité maximaux | Effort de matériau et de pose plus important ; l'ossature doit être implantée avec précision |
+| **Panneaux muraux en contreplaqué de 9 mm** | Inférieur au contreplaqué de 12 mm | Même principe d'ossature | Économise du matériau par rapport au 12 mm | Se déforme plus facilement et rend difficiles des joints droits et affleurants |
+
+Options de finition de surface pour les panneaux muraux en contreplaqué :
+
+| Finition | Caractéristiques | Note de planification |
+| --- | --- | --- |
+| **Surface préfinie / mélaminée** | Finie en usine, homogène, odeur plus faible après pose | Vérifiez les profilés de joint et le traitement des bords |
+| **Placage bois avec laque en usine ou sur site** | Aspect bois plus riche ; peut être assorti au mobilier | Habiller les quatre murs de panneaux bois fortement laqués augmente la charge d'odeurs et de COV et peut paraître visuellement lourd ; prévoyez ventilation et temps de séchage avant la livraison |
+
+Options pour le mur TV, de la finition et du coût les plus élevés au coût le plus bas :
+
+| Rang | Option | Position |
+| --- | --- | --- |
+| 1 | **Panneaux muraux bois** | Finition et coût les plus élevés |
+| 2 | **Revêtement mural texturé minéral / à base de terre de diatomées** | Option intermédiaire : dur, résistant à l'humidité, faible odeur, aspect plus net que le revêtement textile, coût inférieur à un habillage complet en contreplaqué |
+| 3 | **Revêtement mural contract** | Coût le plus bas ; largement utilisé pour éviter d'habiller excessivement les quatre murs de la chambre |
+
+Pour les projets aux États-Unis, les panneaux muraux en contreplaqué sont des produits en bois composite et doivent être conformes à l'EPA TSCA Title VI (contreplaqué de feuillus 0,05 ppm) avec étiquetage. Vérifiez les exigences incendie des finitions murales par rapport à la réglementation locale et aux normes de l'exploitant.
+
+## 18. Référence FF&E de chambre haut de milieu de gamme minimaliste Bauhaus
+
+Cette section utilise **IntercityHotel**, une marque hôtelière allemande haut de milieu de gamme (4 étoiles) de style minimaliste Bauhaus appartenant à H World Group / Deutsche Hospitality, comme **référence sectorielle de style et de spécification**. Elle illustre les exigences de FF&E intégré porte, mur et armoire typiques de cette esthétique. FUMA Furniture fabrique selon les plans et la spécification propres à chaque projet.
+
+Points clés d'ingénierie FF&E côté usine pour ce style :
+
+| Sujet | Enseignement technique |
+| --- | --- |
+| **Alignement intégré porte, mur et armoire** | La porte d'entrée affleurante, l'habillage mural et l'armoire doivent s'aligner dans un même plan. Cela exige une vérification précise sur site et des tolérances serrées sur les plans d'exécution ; un mauvais alignement se voit immédiatement dans les intérieurs minimalistes. Vérifiez les dimensions du site avant de finaliser les plans d'exécution et contrôlez l'alignement sur la chambre témoin. |
+| **Meuble vasque suspendu** | Nécessite un renfort mural conçu ou des équerres en acier pour supporter les plans en pierre ou en pierre frittée et l'évacuation dissimulée. Confirmez la structure du mur et la fixation des équerres sur site. |
+| **Meuble minibar et réfrigérateur séparé** | Division modulaire gauche/droite avec dégagement ventilé autour de l'appareil. Indiquez les jeux de ventilation et les dimensions de l'appareil sur les plans d'exécution. |
+| **Bureau** | Plateau en contreplaqué plaqué bois avec renfort structurel dissimulé en plaque d'acier, permettant des profils minimalistes fins sans fléchissement. |
+| **Sièges de chambre et tête de lit** | Fauteuil lounge contract traité antitache ; tête de lit capitonnée d'environ 1 550 mm (61 in) de haut et d'environ 130 mm (5,1 in) d'épaisseur, plate ou légèrement incurvée. |
+| **Référence de planification budgétaire** | La menuiserie fixe et le FF&E mobile de chambre représentent généralement environ **10 % à 15 %** du coût total par clé de construction ou de rénovation d'un hôtel haut de milieu de gamme. Il s'agit uniquement d'une référence de planification, confirmée selon le BOQ et le périmètre de chaque projet. |
+
+Les intérieurs minimalistes laissent peu de place pour masquer un défaut d'alignement ; convenez donc des tolérances, des références d'alignement et des contrôles sur chambre témoin avant la production.
+
+### 18.1 Livraisons représentatives de projets hôteliers haut de milieu de gamme (réseau de fabrication FUMA)
+
+Les livraisons ci-dessous ont été réalisées par le réseau de fabrication de FUMA Furniture à Guangzhou et couvrent la menuiserie fixe de chambre et le FF&E mobile, tels que portes d'entrée, systèmes porte-mur-armoire, meubles vasques, canapés, bureaux, chaises, têtes de lit et tables de chevet. Ce sont des références représentatives, et non une liste complète de projets. Les délais de livraison sont ceux enregistrés pour chaque projet et ne constituent pas des garanties de délai pour de nouvelles commandes.
+
+| Référence de projet | Chambres | Périmètre | Délai de livraison |
+| --- | --- | --- | --- |
+| IntercityHotel Guangzhou South Railway Station | 192 | Menuiserie fixe et FF&E mobile | Environ 2 mois |
+| IntercityHotel Guangzhou Huadu | 126 | Menuiserie fixe et FF&E mobile | Environ 2 mois |
+| IntercityHotel Guangzhou Panyu Sihai City | Plus de 120 | Menuiserie fixe et FF&E mobile | Moins de 3 mois |
+| IntercityHotel Guangzhou Liwan (extension) | 50 | Menuiserie fixe et FF&E mobile | Environ 1 mois |
+| Livraisons hôtelières internationales de style Bauhaus | Projets multi-établissements | Menuiserie fixe et FF&E mobile | Cambodge et Afrique centrale (Congo) |
+
+Le périmètre, les quantités et les calendriers des nouvelles commandes sont confirmés à partir du BOQ, des plans et du contrat.
+
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.1.

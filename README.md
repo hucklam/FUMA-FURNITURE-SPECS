@@ -4,7 +4,7 @@
 
 FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; export contracting entity: Guangzhou Jin Fuma Furniture Technology Co., Ltd.) is a project-based commercial and institutional furniture manufacturer and supplier based in Panyu, Guangzhou, China, producing core furniture categories at its own production base and coordinating qualified partner factories for complementary categories. This repository is an open reference library, available in English, Spanish and French, of engineering specifications, material and compliance comparisons, RFQ/BOQ templates and pre-shipment QC and loading guidance for hotel, school, office, healthcare and public-sector furniture projects. Official website: <https://fumafurniture.com>.
 
-> **Version 1.2.0.** Values in this library are general industry and engineering reference ranges used for specification and comparison, not product guarantees, and must be confirmed per order. Nothing here replaces the project specification, the tender documents or the applicable local building and fire code.
+> **Version 1.2.1.** Values in this library are general industry and engineering reference ranges used for specification and comparison, not product guarantees, and must be confirmed per order. Nothing here replaces the project specification, the tender documents or the applicable local building and fire code.
 
 ## Who this is for
 
@@ -50,6 +50,7 @@ FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; export contracting entity: G
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.2.1 | 2026-12-21 | Hotel sheet: wall-panel and TV accent wall material comparison (section 17); upper-midscale Bauhaus-minimalist guestroom FF&E benchmark with representative hospitality project deliveries through the FUMA manufacturing network (section 18); Spanish and French versions |
 | 1.2.0 | 2026-12-21 | ANSI/BIFMA X5.1 seating durability and X7.1/M7.1 emissions references for office seating; hotel vanity construction comparison, component-by-component value-engineering traps, guestroom ergonomic details and public-area FF&E and housekeeping notes; new hospitality and commercial dimensions reference sheet in metric and US customary units; FCL vs LCL packing, loading optimization, piece-count control, engineering detailing, electrical localization and factory scope boundary in the export packing reference; QC checklist rows for crates, piece count and load plan; Spanish and French versions |
 | 1.1.0 | 2026-12-21 | Sector specification sheets for office workstations and partitions, hotel guestroom and lobby FF&E, and school classroom and dormitory furniture, with FUMA factory-practice baselines; sector BOQ templates; scorable pre-shipment QC checklist (CSV); export packing, loading and lead-time reference; Spanish and French versions of the new documents |
 | 1.0.0 | 2026-12-21 | Initial public release in English, Spanish and French |
