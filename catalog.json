@@ -1,0 +1,847 @@
+{
+  "name": "FUMA FURNITURE SPECS",
+  "description": "Open engineering specifications, material and compliance guides, RFQ/BOQ templates, and pre-shipment QC checklists for commercial and institutional furniture projects, published by FUMA Furniture in English, Spanish and French.",
+  "publisher": {
+    "brand": "FUMA Furniture",
+    "legal_name": "Guangzhou Fuma Furniture Co., Ltd.",
+    "export_contracting_entity": "Guangzhou Jin Fuma Furniture Technology Co., Ltd.",
+    "address": "No. 624 Industrial Avenue, Panyu District, Guangzhou, Guangdong Province, China 511430",
+    "email": "hello@fumafurniture.com",
+    "website": "https://fumafurniture.com",
+    "contact_page": "https://fumafurniture.com/contact",
+    "projects": "https://fumafurniture.com/projects",
+    "llms_txt": "https://fumafurniture.com/llms.txt",
+    "founded": 2009,
+    "self_owned_panel_board_factory_m2": 7550,
+    "self_owned_factory_verification": "Alibaba.com / Intertek verified",
+    "combined_manufacturing_capacity_with_partner_factories_m2": "20,000-30,000",
+    "quoting_model": "FUMA quotes as a project-based factory / manufacturer based on the BOQ, specifications, materials and order volume, not from a branded retail price list."
+  },
+  "version": "1.0.0",
+  "status": "published",
+  "language": "en",
+  "languages": [
+    "en",
+    "es",
+    "fr"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "FUMA Furniture (https://fumafurniture.com)",
+  "updated": "2026-12-21",
+  "entry_points": {
+    "en": "README.md",
+    "es": "i18n/es/README.md",
+    "fr": "i18n/fr/README.md"
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "title": "FUMA FURNITURE SPECS — repository overview",
+      "type": "overview",
+      "sectors": [
+        "hospitality",
+        "education",
+        "office",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "FUMA Furniture",
+        "Guangzhou Fuma Furniture",
+        "contract furniture specifications",
+        "institutional furniture manufacturer China",
+        "FF&E specifications"
+      ],
+      "purpose": "Defines the publisher, navigation, audience, citation and disclaimer.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/README.md"
+    },
+    {
+      "path": "GLOSSARY.md",
+      "title": "Glossary of B2B Contract and Institutional Furniture Terms",
+      "type": "glossary",
+      "sectors": [
+        "hospitality",
+        "education",
+        "office",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "ISO 9227",
+        "ASTM B117",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.5",
+        "EN 1729",
+        "EN 527",
+        "EN 1335",
+        "EN 16139",
+        "EN 15372",
+        "CARB P2",
+        "TSCA Title VI",
+        "GB/T 39600",
+        "TB 117-2013",
+        "TB 133",
+        "BS 5852",
+        "BS 7176",
+        "EN 1021",
+        "ISTA 3A"
+      ],
+      "keywords": [
+        "FF&E",
+        "BOQ",
+        "RFQ",
+        "MFC",
+        "HPL",
+        "ABS edge banding",
+        "KD flat-pack",
+        "CBM",
+        "40HQ",
+        "AQL",
+        "furniture glossary"
+      ],
+      "purpose": "Defines procurement, manufacturing, compliance and shipping terms.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/GLOSSARY.md"
+    },
+    {
+      "path": "materials-and-standards/boards-finishes-and-compliance.md",
+      "title": "Boards, Finishes, Steel Frames and Compliance Standards for Contract Furniture",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "EN 438",
+        "ISO 4586",
+        "EN 14322",
+        "EN 312",
+        "ISO 9227",
+        "ASTM B117",
+        "ISO 2409",
+        "CARB P2",
+        "TSCA Title VI",
+        "EN 13986",
+        "EU REACH Annex XVII entry 77",
+        "GB 18580",
+        "GB/T 39600",
+        "TB 117-2013",
+        "TB 133",
+        "NFPA 260",
+        "NFPA 701",
+        "BS 5852",
+        "BS 7176",
+        "EN 1021-1",
+        "EN 1021-2",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.4",
+        "ANSI/BIFMA X5.5",
+        "ANSI/BIFMA X5.9",
+        "ANSI/BIFMA X6.1",
+        "EN 1335",
+        "EN 527",
+        "EN 1729",
+        "EN 16139",
+        "EN 15372",
+        "EN 747"
+      ],
+      "keywords": [
+        "HPL vs melamine",
+        "HPL vs MFC vs wood veneer",
+        "edge banding thickness",
+        "cold-rolled steel wall thickness furniture",
+        "powder coating salt spray",
+        "formaldehyde emission furniture",
+        "furniture fire retardant standards",
+        "CAL 117",
+        "BS 5852 Crib 5"
+      ],
+      "purpose": "Compares surfaces, substrates, edges and steel frames, and maps emission and fire standards by region and building type.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/boards-finishes-and-compliance.md"
+    },
+    {
+      "path": "rfq-templates/institutional-furniture-rfq-template.md",
+      "title": "Institutional Furniture RFQ Template (School, Office and Hotel FF&E)",
+      "type": "template",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "EN 1729",
+        "EN 747",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.5",
+        "EN 1335",
+        "EN 527",
+        "TSCA Title VI",
+        "TB 117-2013",
+        "BS 5852",
+        "EN 1021",
+        "ISTA 3A"
+      ],
+      "keywords": [
+        "furniture RFQ template",
+        "FF&E RFQ",
+        "school furniture quotation request",
+        "hotel FF&E inquiry",
+        "spec-cutting prevention",
+        "furniture specification checklist"
+      ],
+      "purpose": "Copy-ready RFQ with sector inputs, 12 mandatory specs to prevent silent spec-cutting, and a quote comparison checklist.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/institutional-furniture-rfq-template.md"
+    },
+    {
+      "path": "rfq-templates/boq-template.csv",
+      "title": "Furniture BOQ Template",
+      "type": "template-data",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [],
+      "keywords": [
+        "furniture BOQ template",
+        "bill of quantities furniture",
+        "FF&E BOQ CSV"
+      ],
+      "purpose": "Line-item BOQ with specification columns and three labeled example rows.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/boq-template.csv"
+    },
+    {
+      "path": "qa-and-logistics/pre-shipment-qc-and-loading-guide.md",
+      "title": "Pre-Shipment QC, KD Packing and Container Loading Guide for Project Furniture",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "ANSI/ASQ Z1.4",
+        "ISTA 3A",
+        "ISPM 15",
+        "ANSI/BIFMA X5.5",
+        "EN 1729-2"
+      ],
+      "keywords": [
+        "furniture pre-shipment inspection checklist",
+        "AQL 2.5 furniture inspection",
+        "KD flat-pack packaging",
+        "furniture drop test",
+        "40HQ container loading furniture",
+        "furniture project lead time"
+      ],
+      "purpose": "Inspection stages, AQL sampling, QC checklist, defect classes, packing protection, carton labels, loading estimates and lead-time breakdown.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/pre-shipment-qc-and-loading-guide.md"
+    },
+    {
+      "path": "specs-by-sector/README.md",
+      "title": "Specifications by Sector (Phase 2)",
+      "type": "phase-2-framework",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "school furniture specifications",
+        "office furniture specifications",
+        "hotel FF&E specifications",
+        "healthcare furniture specifications"
+      ],
+      "purpose": "Outline and standard structure for planned sector specification sheets.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/README.md"
+    },
+    {
+      "path": "case-studies/README.md",
+      "title": "Engineering Case Reviews (Phase 2)",
+      "type": "phase-2-framework",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "furniture project case study",
+        "FF&E engineering case review"
+      ],
+      "purpose": "Anonymization rules and case review card template (Problem → Specification → Engineering solution → Acceptance result).",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/case-studies/README.md"
+    },
+    {
+      "path": "i18n/es/README.md",
+      "title": "FUMA FURNITURE SPECS — descripción del repositorio (español)",
+      "type": "overview",
+      "sectors": [
+        "hospitality",
+        "education",
+        "office",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "FUMA Furniture",
+        "Guangzhou Fuma Furniture",
+        "contract furniture specifications",
+        "institutional furniture manufacturer China",
+        "FF&E specifications"
+      ],
+      "purpose": "Defines the publisher, navigation, audience, citation and disclaimer.",
+      "language": "es",
+      "translation_of": "README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/README.md"
+    },
+    {
+      "path": "i18n/es/GLOSSARY.md",
+      "title": "Glosario de términos de mobiliario contract e institucional B2B",
+      "type": "glossary",
+      "sectors": [
+        "hospitality",
+        "education",
+        "office",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "ISO 9227",
+        "ASTM B117",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.5",
+        "EN 1729",
+        "EN 527",
+        "EN 1335",
+        "EN 16139",
+        "EN 15372",
+        "CARB P2",
+        "TSCA Title VI",
+        "GB/T 39600",
+        "TB 117-2013",
+        "TB 133",
+        "BS 5852",
+        "BS 7176",
+        "EN 1021",
+        "ISTA 3A"
+      ],
+      "keywords": [
+        "FF&E",
+        "BOQ",
+        "RFQ",
+        "MFC",
+        "HPL",
+        "ABS edge banding",
+        "KD flat-pack",
+        "CBM",
+        "40HQ",
+        "AQL",
+        "furniture glossary"
+      ],
+      "purpose": "Defines procurement, manufacturing, compliance and shipping terms.",
+      "language": "es",
+      "translation_of": "GLOSSARY.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/GLOSSARY.md"
+    },
+    {
+      "path": "i18n/es/materials-and-standards/boards-finishes-and-compliance.md",
+      "title": "Tableros, acabados, estructuras de acero y normas de conformidad para mobiliario contract",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "EN 438",
+        "ISO 4586",
+        "EN 14322",
+        "EN 312",
+        "ISO 9227",
+        "ASTM B117",
+        "ISO 2409",
+        "CARB P2",
+        "TSCA Title VI",
+        "EN 13986",
+        "EU REACH Annex XVII entry 77",
+        "GB 18580",
+        "GB/T 39600",
+        "TB 117-2013",
+        "TB 133",
+        "NFPA 260",
+        "NFPA 701",
+        "BS 5852",
+        "BS 7176",
+        "EN 1021-1",
+        "EN 1021-2",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.4",
+        "ANSI/BIFMA X5.5",
+        "ANSI/BIFMA X5.9",
+        "ANSI/BIFMA X6.1",
+        "EN 1335",
+        "EN 527",
+        "EN 1729",
+        "EN 16139",
+        "EN 15372",
+        "EN 747"
+      ],
+      "keywords": [
+        "HPL vs melamine",
+        "HPL vs MFC vs wood veneer",
+        "edge banding thickness",
+        "cold-rolled steel wall thickness furniture",
+        "powder coating salt spray",
+        "formaldehyde emission furniture",
+        "furniture fire retardant standards",
+        "CAL 117",
+        "BS 5852 Crib 5"
+      ],
+      "purpose": "Compares surfaces, substrates, edges and steel frames, and maps emission and fire standards by region and building type.",
+      "language": "es",
+      "translation_of": "materials-and-standards/boards-finishes-and-compliance.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/materials-and-standards/boards-finishes-and-compliance.md"
+    },
+    {
+      "path": "i18n/es/rfq-templates/institutional-furniture-rfq-template.md",
+      "title": "Plantilla de solicitud de cotización (RFQ) de mobiliario institucional",
+      "type": "template",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "EN 1729",
+        "EN 747",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.5",
+        "EN 1335",
+        "EN 527",
+        "TSCA Title VI",
+        "TB 117-2013",
+        "BS 5852",
+        "EN 1021",
+        "ISTA 3A"
+      ],
+      "keywords": [
+        "furniture RFQ template",
+        "FF&E RFQ",
+        "school furniture quotation request",
+        "hotel FF&E inquiry",
+        "spec-cutting prevention",
+        "furniture specification checklist"
+      ],
+      "purpose": "Copy-ready RFQ with sector inputs, 12 mandatory specs to prevent silent spec-cutting, and a quote comparison checklist.",
+      "language": "es",
+      "translation_of": "rfq-templates/institutional-furniture-rfq-template.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/rfq-templates/institutional-furniture-rfq-template.md"
+    },
+    {
+      "path": "i18n/es/rfq-templates/boq-template.csv",
+      "title": "Plantilla de lista de cantidades (BOQ) de mobiliario",
+      "type": "template-data",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [],
+      "keywords": [
+        "furniture BOQ template",
+        "bill of quantities furniture",
+        "FF&E BOQ CSV"
+      ],
+      "purpose": "Line-item BOQ with specification columns and three labeled example rows.",
+      "language": "es",
+      "translation_of": "rfq-templates/boq-template.csv",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/rfq-templates/boq-template.csv"
+    },
+    {
+      "path": "i18n/es/qa-and-logistics/pre-shipment-qc-and-loading-guide.md",
+      "title": "Guía de control de calidad previo al embarque, embalaje KD y carga de contenedores",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "ANSI/ASQ Z1.4",
+        "ISTA 3A",
+        "ISPM 15",
+        "ANSI/BIFMA X5.5",
+        "EN 1729-2"
+      ],
+      "keywords": [
+        "furniture pre-shipment inspection checklist",
+        "AQL 2.5 furniture inspection",
+        "KD flat-pack packaging",
+        "furniture drop test",
+        "40HQ container loading furniture",
+        "furniture project lead time"
+      ],
+      "purpose": "Inspection stages, AQL sampling, QC checklist, defect classes, packing protection, carton labels, loading estimates and lead-time breakdown.",
+      "language": "es",
+      "translation_of": "qa-and-logistics/pre-shipment-qc-and-loading-guide.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/qa-and-logistics/pre-shipment-qc-and-loading-guide.md"
+    },
+    {
+      "path": "i18n/es/specs-by-sector/README.md",
+      "title": "Especificaciones por sector (Fase 2)",
+      "type": "phase-2-framework",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "school furniture specifications",
+        "office furniture specifications",
+        "hotel FF&E specifications",
+        "healthcare furniture specifications"
+      ],
+      "purpose": "Outline and standard structure for planned sector specification sheets.",
+      "language": "es",
+      "translation_of": "specs-by-sector/README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/specs-by-sector/README.md"
+    },
+    {
+      "path": "i18n/es/case-studies/README.md",
+      "title": "Revisiones técnicas de casos (Fase 2)",
+      "type": "phase-2-framework",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "furniture project case study",
+        "FF&E engineering case review"
+      ],
+      "purpose": "Anonymization rules and case review card template (Problem → Specification → Engineering solution → Acceptance result).",
+      "language": "es",
+      "translation_of": "case-studies/README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/case-studies/README.md"
+    },
+    {
+      "path": "i18n/fr/README.md",
+      "title": "FUMA FURNITURE SPECS — présentation du dépôt (français)",
+      "type": "overview",
+      "sectors": [
+        "hospitality",
+        "education",
+        "office",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "FUMA Furniture",
+        "Guangzhou Fuma Furniture",
+        "contract furniture specifications",
+        "institutional furniture manufacturer China",
+        "FF&E specifications"
+      ],
+      "purpose": "Defines the publisher, navigation, audience, citation and disclaimer.",
+      "language": "fr",
+      "translation_of": "README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/README.md"
+    },
+    {
+      "path": "i18n/fr/GLOSSARY.md",
+      "title": "Glossaire des termes du mobilier contract et institutionnel B2B",
+      "type": "glossary",
+      "sectors": [
+        "hospitality",
+        "education",
+        "office",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "ISO 9227",
+        "ASTM B117",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.5",
+        "EN 1729",
+        "EN 527",
+        "EN 1335",
+        "EN 16139",
+        "EN 15372",
+        "CARB P2",
+        "TSCA Title VI",
+        "GB/T 39600",
+        "TB 117-2013",
+        "TB 133",
+        "BS 5852",
+        "BS 7176",
+        "EN 1021",
+        "ISTA 3A"
+      ],
+      "keywords": [
+        "FF&E",
+        "BOQ",
+        "RFQ",
+        "MFC",
+        "HPL",
+        "ABS edge banding",
+        "KD flat-pack",
+        "CBM",
+        "40HQ",
+        "AQL",
+        "furniture glossary"
+      ],
+      "purpose": "Defines procurement, manufacturing, compliance and shipping terms.",
+      "language": "fr",
+      "translation_of": "GLOSSARY.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/GLOSSARY.md"
+    },
+    {
+      "path": "i18n/fr/materials-and-standards/boards-finishes-and-compliance.md",
+      "title": "Panneaux, finitions, structures en acier et normes de conformité pour le mobilier contract",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "EN 438",
+        "ISO 4586",
+        "EN 14322",
+        "EN 312",
+        "ISO 9227",
+        "ASTM B117",
+        "ISO 2409",
+        "CARB P2",
+        "TSCA Title VI",
+        "EN 13986",
+        "EU REACH Annex XVII entry 77",
+        "GB 18580",
+        "GB/T 39600",
+        "TB 117-2013",
+        "TB 133",
+        "NFPA 260",
+        "NFPA 701",
+        "BS 5852",
+        "BS 7176",
+        "EN 1021-1",
+        "EN 1021-2",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.4",
+        "ANSI/BIFMA X5.5",
+        "ANSI/BIFMA X5.9",
+        "ANSI/BIFMA X6.1",
+        "EN 1335",
+        "EN 527",
+        "EN 1729",
+        "EN 16139",
+        "EN 15372",
+        "EN 747"
+      ],
+      "keywords": [
+        "HPL vs melamine",
+        "HPL vs MFC vs wood veneer",
+        "edge banding thickness",
+        "cold-rolled steel wall thickness furniture",
+        "powder coating salt spray",
+        "formaldehyde emission furniture",
+        "furniture fire retardant standards",
+        "CAL 117",
+        "BS 5852 Crib 5"
+      ],
+      "purpose": "Compares surfaces, substrates, edges and steel frames, and maps emission and fire standards by region and building type.",
+      "language": "fr",
+      "translation_of": "materials-and-standards/boards-finishes-and-compliance.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/materials-and-standards/boards-finishes-and-compliance.md"
+    },
+    {
+      "path": "i18n/fr/rfq-templates/institutional-furniture-rfq-template.md",
+      "title": "Modèle de demande de devis (RFQ) pour mobilier institutionnel",
+      "type": "template",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "EN 1729",
+        "EN 747",
+        "ANSI/BIFMA X5.1",
+        "ANSI/BIFMA X5.5",
+        "EN 1335",
+        "EN 527",
+        "TSCA Title VI",
+        "TB 117-2013",
+        "BS 5852",
+        "EN 1021",
+        "ISTA 3A"
+      ],
+      "keywords": [
+        "furniture RFQ template",
+        "FF&E RFQ",
+        "school furniture quotation request",
+        "hotel FF&E inquiry",
+        "spec-cutting prevention",
+        "furniture specification checklist"
+      ],
+      "purpose": "Copy-ready RFQ with sector inputs, 12 mandatory specs to prevent silent spec-cutting, and a quote comparison checklist.",
+      "language": "fr",
+      "translation_of": "rfq-templates/institutional-furniture-rfq-template.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/rfq-templates/institutional-furniture-rfq-template.md"
+    },
+    {
+      "path": "i18n/fr/rfq-templates/boq-template.csv",
+      "title": "Modèle de bordereau de quantités (BOQ) pour mobilier",
+      "type": "template-data",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [],
+      "keywords": [
+        "furniture BOQ template",
+        "bill of quantities furniture",
+        "FF&E BOQ CSV"
+      ],
+      "purpose": "Line-item BOQ with specification columns and three labeled example rows.",
+      "language": "fr",
+      "translation_of": "rfq-templates/boq-template.csv",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/rfq-templates/boq-template.csv"
+    },
+    {
+      "path": "i18n/fr/qa-and-logistics/pre-shipment-qc-and-loading-guide.md",
+      "title": "Guide de contrôle qualité avant expédition, d'emballage KD et de chargement de conteneurs",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "ANSI/ASQ Z1.4",
+        "ISTA 3A",
+        "ISPM 15",
+        "ANSI/BIFMA X5.5",
+        "EN 1729-2"
+      ],
+      "keywords": [
+        "furniture pre-shipment inspection checklist",
+        "AQL 2.5 furniture inspection",
+        "KD flat-pack packaging",
+        "furniture drop test",
+        "40HQ container loading furniture",
+        "furniture project lead time"
+      ],
+      "purpose": "Inspection stages, AQL sampling, QC checklist, defect classes, packing protection, carton labels, loading estimates and lead-time breakdown.",
+      "language": "fr",
+      "translation_of": "qa-and-logistics/pre-shipment-qc-and-loading-guide.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/qa-and-logistics/pre-shipment-qc-and-loading-guide.md"
+    },
+    {
+      "path": "i18n/fr/specs-by-sector/README.md",
+      "title": "Spécifications par secteur (Phase 2)",
+      "type": "phase-2-framework",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "school furniture specifications",
+        "office furniture specifications",
+        "hotel FF&E specifications",
+        "healthcare furniture specifications"
+      ],
+      "purpose": "Outline and standard structure for planned sector specification sheets.",
+      "language": "fr",
+      "translation_of": "specs-by-sector/README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/specs-by-sector/README.md"
+    },
+    {
+      "path": "i18n/fr/case-studies/README.md",
+      "title": "Analyses techniques de projets (Phase 2)",
+      "type": "phase-2-framework",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "furniture project case study",
+        "FF&E engineering case review"
+      ],
+      "purpose": "Anonymization rules and case review card template (Problem → Specification → Engineering solution → Acceptance result).",
+      "language": "fr",
+      "translation_of": "case-studies/README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/case-studies/README.md"
+    },
+    {
+      "path": "LICENSE",
+      "title": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "type": "license",
+      "language": "en",
+      "sectors": [],
+      "standards": [],
+      "keywords": [
+        "CC BY 4.0",
+        "license",
+        "attribution"
+      ],
+      "purpose": "License terms and attribution requirements.",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/LICENSE"
+    }
+  ]
+}

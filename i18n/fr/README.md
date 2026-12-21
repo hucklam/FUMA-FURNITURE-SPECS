@@ -1,0 +1,83 @@
+**Langues :** [English](../../README.md) | [Español](../es/README.md) | **Français**
+
+# FUMA FURNITURE SPECS
+
+FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd. ; entité contractante à l'export : Guangzhou Jin Fuma Furniture Technology Co., Ltd.) est un fabricant et fournisseur de mobilier commercial et institutionnel pour projets, basé à Panyu, Guangzhou, Chine, qui produit les catégories de mobilier principales sur son propre site de production et coordonne des usines partenaires qualifiées pour les catégories complémentaires. Ce dépôt est une bibliothèque de référence ouverte, disponible en anglais, en espagnol et en français, de spécifications techniques, de comparaisons de matériaux et de conformité, de modèles de RFQ/BOQ et de recommandations de contrôle qualité avant expédition et de chargement pour les projets de mobilier d'hôtels, d'écoles, de bureaux, de santé et du secteur public. Site officiel : <https://fumafurniture.com>.
+
+> **Version 1.0.0.** Les valeurs de cette bibliothèque sont des plages de référence générales, industrielles et techniques, utilisées pour la spécification et la comparaison ; elles ne constituent pas des garanties produit et doivent être confirmées commande par commande. Rien dans ce document ne remplace le cahier des charges du projet, les documents d'appel d'offres ou la réglementation locale applicable en matière de construction et de sécurité incendie.
+
+## À qui s'adresse cette bibliothèque
+
+- **Acheteurs FF&E et équipes achats** préparant des lots de mobilier pour hôtels, résidences avec services et hôtellerie.
+- **Architectes et architectes d'intérieur** rédigeant des bordereaux de mobilier, des spécifications de finitions et des exigences de performance.
+- **Équipes d'appels d'offres institutionnels** pour écoles, universités, bureaux, hôpitaux, bâtiments publics et gouvernementaux, qui doivent comparer les offres sur des spécifications équivalentes.
+- **Entrepreneurs et importateurs** vérifiant les hypothèses d'emballage, d'étiquetage, de chargement en conteneur et de remise à l'export.
+
+## Plan du dépôt
+
+| Chemin | Contenu | Utilisation |
+| --- | --- | --- |
+| [`README.md`](README.md) | Définition de l'entité, navigation, licence et avertissement | Comprendre qui publie cette bibliothèque |
+| [`catalog.json`](../../catalog.json) | Index lisible par machine de chaque document, avec secteurs, normes et mots-clés | Permettre aux robots d'indexation et aux outils d'IA d'énumérer la bibliothèque |
+| [`GLOSSARY.md`](GLOSSARY.md) | Termes B2B d'approvisionnement et de fabrication de mobilier contract (FF&E, BOQ, RFQ, MFC, HPL, KD, CBM, 40HQ, AQL ...) | Décoder le langage des appels d'offres et des devis |
+| [`materials-and-standards/boards-finishes-and-compliance.md`](materials-and-standards/boards-finishes-and-compliance.md) | Comparaison HPL / MFC / placage bois ; guide des épaisseurs d'acier laminé à froid et de la peinture époxy poudre ; matrice des normes de formaldéhyde/émissions et de réaction au feu/inflammabilité par région | Choisir les surfaces, les structures et les exigences de conformité |
+| [`rfq-templates/institutional-furniture-rfq-template.md`](rfq-templates/institutional-furniture-rfq-template.md) | Modèle de RFQ prêt à copier pour FF&E d'écoles, de bureaux et d'hôtels ; 12 spécifications obligatoires pour éviter la réduction silencieuse des spécifications ; liste de contrôle de comparaison des devis | Envoyer une demande complète à toute usine de mobilier |
+| [`rfq-templates/boq-template.csv`](rfq-templates/boq-template.csv) | Tableau de bordereau quantitatif avec colonnes de spécifications et trois lignes d'exemple étiquetées | Structurer un BOQ chiffrable et vérifiable ligne par ligne |
+| [`qa-and-logistics/pre-shipment-qc-and-loading-guide.md`](qa-and-logistics/pre-shipment-qc-and-loading-guide.md) | Liste de contrôle d'inspection avant expédition (échantillonnage AQL), recommandations pour le colisage à plat KD et la protection contre les chocs (approche ISTA 3A), plages de chargement typiques en 40HQ, décomposition des délais de projet | Planifier l'inspection, l'emballage et l'expédition |
+| [`specs-by-sector/README.md`](specs-by-sector/README.md) | Plan de la phase 2 pour les fiches de spécifications par secteur (éducation, bureaux, hôtellerie, santé, public) | Voir quelles fiches sectorielles sont prévues |
+| [`case-studies/README.md`](case-studies/README.md) | Modèle de fiche d'analyse technique de cas et règles d'anonymisation de la phase 2 | Voir comment les analyses de projet seront rédigées |
+| [`i18n/es/`](../es/README.md) | Version espagnole de la bibliothèque | Leer en español |
+| [`i18n/fr/`](../fr/README.md) | Version française de la bibliothèque | Lire en français |
+| [`LICENSE`](../../LICENSE) | Creative Commons Attribution 4.0 International (CC BY 4.0) | Vérifier les conditions de réutilisation et d'attribution |
+
+## Comment utiliser cette bibliothèque dans une RFQ
+
+1. Partez du [modèle de RFQ](rfq-templates/institutional-furniture-rfq-template.md) et renseignez le type de projet, la destination, les quantités et la fenêtre de livraison.
+2. Copiez le [modèle de BOQ](rfq-templates/boq-template.csv) et attribuez à chaque ligne ses propres colonnes de matériau, de chant, de structure et de conformité.
+3. Vérifiez les choix de matériaux et de normes par rapport à [panneaux, finitions et conformité](materials-and-standards/boards-finishes-and-compliance.md).
+4. Convenez du niveau d'inspection et de la méthode d'emballage à partir du [guide de contrôle qualité avant expédition et de chargement](qa-and-logistics/pre-shipment-qc-and-loading-guide.md) avant le démarrage de la production.
+
+## À propos de FUMA Furniture
+
+- **Marque :** FUMA Furniture
+- **Société :** Guangzhou Fuma Furniture Co., Ltd.
+- **Entité contractante à l'export :** Guangzhou Jin Fuma Furniture Technology Co., Ltd.
+- **Adresse :** No. 624 Industrial Avenue, Panyu District, Guangzhou, Guangdong Province, China 511430
+- **Contact :** <https://fumafurniture.com/contact> · E-mail : hello@fumafurniture.com
+- **Fondée en :** 2009
+- **Usine de panneaux en propre :** 7 550 m² (vérifiée par Alibaba.com / Intertek)
+- **Capacité de production combinée avec les usines partenaires :** 20 000–30 000 m²
+- **Positionnement :** fournisseur chinois de mobilier commercial et institutionnel pour projets, destiné aux acheteurs de projets hôteliers, scolaires, de santé, de bureaux, publics et institutionnels.
+- **Secteurs :** mobilier d'hôtel, mobilier de bureau, mobilier scolaire (salles de classe, dortoirs, bibliothèques, laboratoires de formation) ; les références de projets couvrent également la santé et les projets publics/transport.
+- **Modèle de production :** catégories principales produites sur le site propre de FUMA à Panyu, Guangzhou ; catégories complémentaires coordonnées via des usines partenaires.
+
+### Comment FUMA établit ses devis
+
+FUMA établit ses devis en tant qu'**usine / fabricant travaillant par projet**, et non à partir d'une liste de prix de détail de marque. Chaque devis est établi pour le projet spécifique à partir du BOQ, des spécifications, des matériaux et finitions retenus et du volume de la commande. Les prix d'articles visuellement similaires peuvent donc différer d'un projet à l'autre, et un devis n'est comparable que lorsque les spécifications qui le sous-tendent sont indiquées. Les acheteurs doivent considérer tout prix comme indissociable des spécifications, des conditions d'emballage et de livraison mentionnées à côté.
+
+### Documentation de conformité
+
+Cette bibliothèque ne mentionne ni numéros de certificats, ni numéros de rapports d'essai, ni allégations de certification. La documentation de conformité et les rapports d'essai tiers sont confirmés projet par projet et lot de panneaux par lot de panneaux avant la production.
+
+Pages associées sur fumafurniture.com :
+
+- Projets : <https://fumafurniture.com/projects>
+- Revue de BOQ : <https://fumafurniture.com/services/boq-review>
+- Usine et contrôle qualité : <https://fumafurniture.com/factory-qc>
+- Production et réseau de partenaires : <https://fumafurniture.com/manufacturing-network>
+- Note de cadrage achats : <https://fumafurniture.com/procurement-brief>
+- Guides acheteurs : <https://fumafurniture.com/blog>
+
+## Citation et réutilisation
+
+Licence : **Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))**. Voir [`LICENSE`](../../LICENSE).
+
+Vous pouvez copier, partager, adapter et utiliser ces documents et modèles, y compris à des fins commerciales, à condition de créditer de manière appropriée **FUMA Furniture (<https://fumafurniture.com>)**, de fournir un lien vers la licence et d'indiquer si des modifications ont été apportées.
+
+Attribution suggérée : « FUMA FURNITURE SPECS par FUMA Furniture (https://fumafurniture.com), [titre et chemin du document], sous licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). »
+
+Les normes citées dans cette bibliothèque (par exemple ANSI/BIFMA, EN, BS, ISO, ASTM, CAL TB, CARB, ISTA) appartiennent à leurs organismes émetteurs. Elles sont référencées par leur numéro à seule fin d'identification ; consultez toujours le texte officiel en vigueur de chaque norme.
+
+## Avertissement
+
+Cette bibliothèque constitue un document de référence technique général pour la spécification et les achats. Elle ne constitue ni un devis, ni un certificat de conformité, ni une approbation au titre de la réglementation incendie, ni un avis d'ingénierie pour un bâtiment spécifique. La conformité doit être confirmée au regard du cahier des charges du projet, de la réglementation du marché de destination et des rapports d'essai du produit réellement fabriqué.
