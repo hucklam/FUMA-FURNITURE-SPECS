@@ -17,7 +17,7 @@
     "combined_manufacturing_capacity_with_partner_factories_m2": "20,000-30,000",
     "quoting_model": "FUMA quotes as a project-based factory / manufacturer based on the BOQ, specifications, materials and order volume, not from a branded retail price list."
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "status": "published",
   "language": "en",
   "languages": [
@@ -1320,6 +1320,74 @@
       "language": "fr",
       "translation_of": "qa-and-logistics/README.md",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/qa-and-logistics/README.md"
+    },
+    {
+      "path": "specs-by-sector/hospitality-and-commercial-dimensions.md",
+      "title": "Hospitality and Commercial Dimensions: Reference Sheet",
+      "type": "dimension-reference",
+      "sectors": [
+        "hospitality",
+        "commercial"
+      ],
+      "standards": [],
+      "keywords": [
+        "hotel room dimensions",
+        "guestroom size by hotel tier",
+        "hotel corridor width",
+        "service elevator dimensions for furniture delivery",
+        "hotel breakfast room seating",
+        "restaurant table sizes",
+        "lounge sofa dimensions"
+      ],
+      "purpose": "Planning dimensions for hotel guestrooms, corridors, elevators and delivery access, breakfast and dining areas, lounge sofas and meeting rooms, in metric and US customary units.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/hospitality-and-commercial-dimensions.md"
+    },
+    {
+      "path": "i18n/es/specs-by-sector/hospitality-and-commercial-dimensions.md",
+      "title": "Dimensiones hoteleras y comerciales: ficha de referencia",
+      "type": "dimension-reference",
+      "sectors": [
+        "hospitality",
+        "commercial"
+      ],
+      "standards": [],
+      "keywords": [
+        "hotel room dimensions",
+        "guestroom size by hotel tier",
+        "hotel corridor width",
+        "service elevator dimensions for furniture delivery",
+        "hotel breakfast room seating",
+        "restaurant table sizes",
+        "lounge sofa dimensions"
+      ],
+      "purpose": "Planning dimensions for hotel guestrooms, corridors, elevators and delivery access, breakfast and dining areas, lounge sofas and meeting rooms, in metric and US customary units.",
+      "language": "es",
+      "translation_of": "specs-by-sector/hospitality-and-commercial-dimensions.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/specs-by-sector/hospitality-and-commercial-dimensions.md"
+    },
+    {
+      "path": "i18n/fr/specs-by-sector/hospitality-and-commercial-dimensions.md",
+      "title": "Dimensions hôtelières et commerciales : fiche de référence",
+      "type": "dimension-reference",
+      "sectors": [
+        "hospitality",
+        "commercial"
+      ],
+      "standards": [],
+      "keywords": [
+        "hotel room dimensions",
+        "guestroom size by hotel tier",
+        "hotel corridor width",
+        "service elevator dimensions for furniture delivery",
+        "hotel breakfast room seating",
+        "restaurant table sizes",
+        "lounge sofa dimensions"
+      ],
+      "purpose": "Planning dimensions for hotel guestrooms, corridors, elevators and delivery access, breakfast and dining areas, lounge sofas and meeting rooms, in metric and US customary units.",
+      "language": "fr",
+      "translation_of": "specs-by-sector/hospitality-and-commercial-dimensions.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/specs-by-sector/hospitality-and-commercial-dimensions.md"
     },
     {
       "path": "LICENSE",

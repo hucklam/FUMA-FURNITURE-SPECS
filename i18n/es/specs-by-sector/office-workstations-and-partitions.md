@@ -19,7 +19,7 @@ Ficha de especificación sectorial para acondicionamiento de oficinas: benching 
 11. [Referencias de práctica de fábrica de FUMA para puestos de trabajo y mamparas](#11-referencias-de-práctica-de-fábrica-de-fuma-para-puestos-de-trabajo-y-mamparas)
 12. [Proyectos en EE. UU.: cumplimiento, medidas y factores de diferencia de costo](#12-proyectos-en-ee-uu-cumplimiento-medidas-y-factores-de-diferencia-de-costo)
 13. [Embalaje, carga y plazos para mobiliario de oficina](#13-embalaje-carga-y-plazos-para-mobiliario-de-oficina)
-
+14. [Referencias de durabilidad y emisiones de asientos de oficina (ANSI/BIFMA X5.1, X7.1 y M7.1)](#14-referencias-de-durabilidad-y-emisiones-de-asientos-de-oficina-ansibifma-x51-x71-y-m71)
 ---
 
 ## 1. Alcance y tipos de mobiliario
@@ -251,4 +251,37 @@ FUMA no publica listas de precios. La tabla muestra **qué decisiones de especif
 
 Consulte [Embalaje de exportación, carga y plazos](../qa-and-logistics/export-packing-loading-and-lead-times.md) para el embalaje KD de tres capas, la matriz de decisión KD / semi-KD / montado, los rangos de planificación de carga de contenedores y los plazos de producción tras la aprobación de muestras.
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.1.
+---
+
+## 14. Referencias de durabilidad y emisiones de asientos de oficina (ANSI/BIFMA X5.1, X7.1 y M7.1)
+
+Las sillas de trabajo, las sillas de visita y los taburetes suelen cotizarse en el mismo BOQ de oficina que los puestos de trabajo. Las referencias siguientes resumen los ensayos de **ANSI/BIFMA X5.1-2017 (R2022)**, *General-Purpose Office Chairs – Tests*, y las normas de bajas emisiones **ANSI/BIFMA X7.1** y **ANSI/BIFMA M7.1**. Son resúmenes para especificación y comparación de ofertas; prevalece el texto oficial de la norma. A finales de 2026 una edición revisada de X5.1 estaba en revisión pública, por lo que los informes de ensayo deben indicar la edición utilizada.
+
+### 14.1 Ensayos de asientos ANSI/BIFMA X5.1 solicitados habitualmente
+
+| Ensayo (sección de X5.1) | Qué evalúa | Condición de ensayo verificada (X5.1-2017) |
+| --- | --- | --- |
+| **Resistencia del respaldo, estático** (secciones 5 y 6) | Resistencia del respaldo a una fuerza hacia atrás | Carga funcional de 667 N (150 lbf) y carga de prueba de 1.001 N (225 lbf), mantenidas 1 minuto cada una; no se aplica a respaldos de menos de 200 mm |
+| **Durabilidad del respaldo, cíclico** (secciones 14 y 15) | Fatiga del respaldo y sus uniones bajo cargas repetidas hacia atrás | 120.000 ciclos con puntos de carga de respaldo estrecho, u 80.000 ciclos con puntos de carga de respaldo ancho, según el tipo de silla |
+| **Ensayo de caída, dinámico** (sección 7) | Capacidad del asiento y la estructura para soportar un impacto fuerte | Carga funcional de 102 kg (225 lb) y carga de prueba de 136 kg (300 lb) dejadas caer una vez desde 152 mm (6 in), en la altura de asiento máxima y mínima |
+| **Durabilidad del asiento, impacto cíclico** (sección 10) | Fatiga del asiento y la base bajo impactos repetidos al sentarse | Saco de 57 kg (125 lb) dejado caer desde 36 mm (1,4 in) durante 100.000 ciclos, seguido del ensayo cíclico de carga en la esquina frontal sobre la misma muestra |
+| **Giro, cíclico** (sección 8) | Desgaste del mecanismo de giro y la columna | Carga de 122 kg (270 lb), 120.000 ciclos en total (60.000 a la altura máxima del asiento y 60.000 a la mínima) |
+| **Mecanismo de inclinación, cíclico** (sección 9) | Fatiga y desgaste del mecanismo de inclinación | Carga de 109 kg (240 lb) sobre el asiento, 300.000 ciclos; se aplica a sillas de tipo I y tipo II con respaldo inclinable |
+| **Durabilidad de ruedas y base, cíclico** (sección 16) | Desgaste de ruedas y base al rodar | 2.000 ciclos sobre obstáculos más 98.000 ciclos sobre una superficie dura y lisa |
+| **Ensayo de base, estático** (Apéndice C, informativo) | Capacidad de carga vertical de una base de pedestal como componente | 11.120 N (2.500 lbf) aplicados dos veces durante 1 minuto cada vez; ensayo informativo de control de calidad de componentes, no un ensayo obligatorio de la silla |
+| **Estabilidad** (sección 11) | Resistencia al vuelco hacia delante, hacia atrás y hacia los lados | La carga y la posición dependen del tipo de silla y del ajuste |
+
+Nota de especificación: solicite un informe de ensayo del **modelo y la construcción reales de la silla**, de un laboratorio acreditado según ISO/IEC 17025 cuando el comprador lo exija, y compruebe que el informe enumera los ensayos y la edición. Un informe de otra base, otro mecanismo u otro pistón de gas no cubre la silla ofrecida.
+
+### 14.2 Mobiliario de oficina de bajas emisiones: ANSI/BIFMA X7.1 y M7.1
+
+| Documento | Función |
+| --- | --- |
+| **ANSI/BIFMA M7.1** | Método de ensayo normalizado para medir las emisiones de COV y aldehídos de sistemas, componentes y asientos de mobiliario de oficina en una cámara de ensayo (mediciones tras 3 y 7 días) |
+| **ANSI/BIFMA X7.1** | Criterios de aceptación de emisiones de formaldehído y COVT que determinan si el mobiliario y los asientos de oficina se consideran de bajas emisiones |
+
+Las ediciones aprobadas el 17 de noviembre de 2026 (M7.1-2026 y X7.1-2026) aclararon el marco de ensayo y ampliaron el alcance a las cabinas de privacidad. Según los criterios ampliamente utilizados antes de las ediciones de 2026, los sistemas de puestos de trabajo tenían un límite de 0,05 ppm (50 ppb) de formaldehído y 0,5 mg/m³ de COVT, y los asientos de 0,025 ppm (25 ppb) de formaldehído y 0,25 mg/m³ de COVT. Como las ediciones difieren, indique la edición y la categoría de producto en la especificación y solicite el informe de ensayo de emisiones o el certificado de bajas emisiones para esa edición.
+
+X7.1 es un criterio de emisiones del producto. No sustituye los requisitos de madera compuesta de EPA TSCA Title VI (contrachapado de madera dura 0,05 ppm, tablero de partículas 0,09 ppm, MDF 0,11 ppm, MDF fino 0,13 ppm, con etiquetado) para productos vendidos en EE. UU.
+
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.

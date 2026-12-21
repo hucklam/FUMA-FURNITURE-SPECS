@@ -18,7 +18,10 @@ Fiche de spécifications sectorielle pour le FF&E hôtelier : mobilier de chambr
 10. [Références de pratique d'usine FUMA pour le mobilier de chambre](#10-références-de-pratique-dusine-fuma-pour-le-mobilier-de-chambre)
 11. [Projets hôteliers aux États-Unis : notes de conformité et de dimensions](#11-projets-hôteliers-aux-états-unis--notes-de-conformité-et-de-dimensions)
 12. [Emballage, chargement et délais pour le FF&E hôtelier](#12-emballage-chargement-et-délais-pour-le-ffe-hôtelier)
-
+13. [Construction du meuble vasque hôtelier : éviter les défaillances liées à l'optimisation des coûts](#13-construction-du-meuble-vasque-hôtelier--éviter-les-défaillances-liées-à-loptimisation-des-coûts)
+14. [Détails ergonomiques et fonctionnels de la chambre](#14-détails-ergonomiques-et-fonctionnels-de-la-chambre)
+15. [Choix du FF&E des espaces publics de l'hôtel et opérations d'entretien](#15-choix-du-ffe-des-espaces-publics-de-lhôtel-et-opérations-dentretien)
+16. [Pièges d'optimisation des coûts composant par composant : construction hôtelière durable et substitutions économiques](#16-pièges-doptimisation-des-coûts-composant-par-composant--construction-hôtelière-durable-et-substitutions-économiques)
 ---
 
 ## 1. Périmètre et types de mobilier
@@ -233,4 +236,80 @@ La classe d'émission (E0/E1, TSCA Title VI) n'indique pas la résistance à l'h
 
 Le nombre de chambres par conteneur dépend du périmètre de la chambre (mobilier seul ou FF&E complet de chambre avec matelas et sellerie), de la taille des articles et de la méthode d'emballage. Utilisez les plages de planification fondées sur le CBM par périmètre de chambre dans [Emballage export, chargement et délais](../qa-and-logistics/export-packing-loading-and-lead-times.md), puis confirmez avec la liste de colisage et le plan de chargement de la nomenclature approuvée.
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.1.
+---
+
+## 13. Construction du meuble vasque hôtelier : éviter les défaillances liées à l'optimisation des coûts
+
+Les meubles vasques de salle de bain comptent parmi les éléments de FF&E les plus sujets aux défaillances, car ils se trouvent près de l'eau, de la vapeur et du nettoyage quotidien. Deux approches de construction sont couramment comparées dans les projets hôteliers. Les différences portent sur des choix de structure et de matériaux, et doivent être indiquées dans la spécification plutôt que laissées à l'interprétation.
+
+| Élément | Construction économique (défaillance courante) | Construction hôtelière durable |
+| --- | --- | --- |
+| **Caisson** | Panneau de particules ou MDF | Contreplaqué multicouche, de qualité résistante à l'humidité lorsque spécifié |
+| **Miroir et panneau décoratif** | Miroir ou panneau décoratif collé directement sur le panneau | Miroir et panneau décoratif encastrés dans un cadre périphérique complet en acier inoxydable qui les maintient mécaniquement |
+| **Cadre périphérique** | Aucun, ou simple chant ordinaire | Cadre complet en acier inoxydable autour de la façade du meuble |
+| **Éclairage** | Pas d'éclairage intégré | Ruban LED dissimulé sous le cadre, câblé selon les normes électriques du pays de destination |
+| **Plan** | Non défini, ou plan moins durable | Plan en pierre frittée |
+| **Rangement** | Étagère ouverte ou tiroir simple | Tiroirs à fermeture amortie pour le sèche-cheveux et les articles de toilette |
+| **Risque dans le temps** | Risque accru de gonflement dû à l'humidité sur les chants et découpes exposés ; le miroir n'est pas retenu mécaniquement et peut s'affaisser ou se détacher | Le cadre retient le miroir et le panneau décoratif ; le contreplaqué améliore la tenue des vis et la tolérance à l'humidité ; l'éclairage et les détails améliorent l'aspect fini |
+
+Contrôles pratiques au stade de l'échantillon ou de la chambre témoin :
+
+- Identifiez le panneau du caisson sur un chant coupé ou dans le dossier de l'échantillon approuvé ; le panneau de particules, le MDF et le contreplaqué multicouche ont des âmes visiblement différentes.
+- Vérifiez que le miroir et le panneau décoratif sont logés dans le cadre, et pas seulement collés au panneau.
+- Vérifiez l'étanchéité de tous les chants exposés, des perçages et du dessous du plan autour des découpes de plomberie.
+- Actionnez les tiroirs à plusieurs reprises et vérifiez la fermeture amortie et la charge nominale des coulisses.
+- Confirmez que le ruban LED, le driver et la fiche ou le câblage sont conformes aux exigences électriques du pays de destination (voir [emballage export, chargement et délais, section 8](../qa-and-logistics/export-packing-loading-and-lead-times.md#8-conception-technique-adaptation-électrique-et-limite-de-périmètre)).
+
+**Note sur les émissions pour les projets aux États-Unis :** le contreplaqué multicouche utilisé dans les meubles vasques d'hôtel est généralement un contreplaqué de feuillus ou un autre produit en bois composite réglementé. Le contreplaqué de feuillus **est bien réglementé par l'EPA TSCA Title VI (40 CFR 770.10)**, avec une limite d'émission de **0,05 ppm**, plus stricte que la limite de 0,09 ppm du panneau de particules. Le contreplaqué est choisi pour les meubles vasques et les climats humides en raison de sa tolérance à l'humidité, de la tenue des vis et de sa durabilité structurelle, **et non parce qu'il serait exempté** des règles d'émission. Les meubles vasques en contreplaqué et les autres produits finis contenant du bois composite réglementé doivent toujours être conformes à TSCA Title VI et étiquetés lorsqu'ils sont fournis aux États-Unis.
+
+## 14. Détails ergonomiques et fonctionnels de la chambre
+
+| Détail | Pratique courante du projet | Pourquoi c'est important |
+| --- | --- | --- |
+| **Hauteur de la table de chevet** | Plateau de la table de chevet environ 20 à 30 mm sous la surface supérieure du matelas | Le client peut atteindre un téléphone, des lunettes ou une boisson depuis le lit sans lever le bras de façon inconfortable |
+| **Angles et bords du sommier** | Angles et bords chanfreinés ou biseautés sur le sommier | Réduit les chocs sur les tibias et les chevilles en marchant autour du lit |
+| **Intégration bureau et minibar** | Bureau prolongé pour rejoindre le minibar ou le coin café | Économise de la surface et offre un plan continu de travail et de rafraîchissement |
+| **Recharge sans fil** | Découpes encastrées pour recharge sans fil dans le plateau du bureau ou de la table de chevet | Garde le plateau dégagé et évite les chargeurs posés |
+| **Tête de lit pour la lecture** | Tête de lit capitonnée légèrement inclinée avec mousse de densité supérieure | Favorise une posture de lecture confortable et conserve plus longtemps la forme de la mousse |
+| **Chambres twin et configurations zip-and-link ou convertibles** | Les chambres twin ont généralement des tables de chevet de part et d'autre de chaque lit ; les configurations convertibles ou zip-and-link, où deux lits peuvent être réunis, utilisent souvent une table de chevet centrale partagée | Le nombre de tables de chevet, la position des prises et USB et la largeur de la tête de lit changent selon la configuration ; indiquez la configuration de chaque type de chambre dans la matrice des chambres |
+
+Vérifiez chaque détail par rapport à la hauteur de lit approuvée, à l'épaisseur du matelas et à l'agencement de la chambre. L'épaisseur du matelas modifie la relation entre la table de chevet et le matelas ; confirmez donc le matelas prévu avant de fixer la hauteur de la table de chevet.
+
+## 15. Choix du FF&E des espaces publics de l'hôtel et opérations d'entretien
+
+Figez le style de design intérieur avant de choisir le FF&E des espaces publics, afin que les matériaux, les finitions et les proportions du mobilier suivent une seule orientation de design approuvée.
+
+| Espace | Choix courant de FF&E | Points de spécification |
+| --- | --- | --- |
+| **Lobby** | Plateaux en pierre frittée associés à du placage bois et à des piètements métalliques ; sièges lounge | Convenez d'abord du style intérieur ; vérifiez la protection des chants de la pierre, la stabilité du piètement et l'harmonie des finitions |
+| **Lounge et espaces détente** | Similicuir technique résistant aux taches ou tissu contract à forte résistance à l'abrasion ; configurations de canapés modulaires | Indiquez l'indice d'abrasion, la méthode de nettoyage et l'exigence incendie ; les éléments modulaires permettent de reconfigurer |
+| **Salle de petit-déjeuner et restaurant** | Plateaux en pierre frittée ou HPL | Résistance à la chaleur, aux taches et aux nettoyages fréquents ; étanchéité des chants ; patins de chaises |
+| **Couloirs** | Consoles ou tables d'appoint durables et pièces décoratives | Dimensionnez les pièces pour conserver la largeur libre d'évacuation exigée (voir [dimensions hôtelières et commerciales](hospitality-and-commercial-dimensions.md#3-couloirs-portes-ascenseurs-et-dégagements-de-livraison)) |
+
+Entretien et maintenance :
+
+- **Housses de garnissage amovibles et lavables :** elles permettent de nettoyer ou de remplacer des housses tachées ou usées sans remplacer tout le siège, ce qui peut réduire le travail d'entretien et de remplacement.
+- **Stock de réserve du même lot et pièces de rechange :** convenez de tissu, housses, ferrures, panneaux ou pièces complètes de rechange issus du même lot de production, afin de remplacer un seul composant endommagé sans remplacer des ensembles entiers et sans différences de couleur visibles entre lots.
+- Consignez les quantités de stock de réserve et la responsabilité du stockage dans le programme FF&E ou le contrat.
+
+Pour les dimensions de planification des chambres, couloirs, restaurants, lounges et salles de réunion, voir [Dimensions hôtelières et commerciales](hospitality-and-commercial-dimensions.md).
+
+## 16. Pièges d'optimisation des coûts composant par composant : construction hôtelière durable et substitutions économiques
+
+Le FF&E hôtelier et la menuiserie intérieure peuvent sembler similaires à la livraison et diverger après des mois d'utilisation par les clients. Le tableau compare une construction hôtelière durable aux substitutions économiques courantes pour quatre composants, en complément de la comparaison des meubles vasques de la [section 13](#13-construction-du-meuble-vasque-hôtelier--éviter-les-défaillances-liées-à-loptimisation-des-coûts). Les différences portent sur des choix de structure et de matériaux. Indiquez-les dans la spécification, le BOQ et le dossier de l'échantillon approuvé afin de comparer les offres sur la même construction.
+
+| Composant | Construction hôtelière durable | Substitution économique et son risque | Contrôle sur échantillon ou à l'inspection |
+| --- | --- | --- | --- |
+| **Portes d'entrée acoustiques des chambres** | Largeur de vantail d'au moins 900 mm et hauteur jusqu'à 2 400 mm (généralement environ 2 350 mm) ; épaisseur de vantail de 55 mm ; profil à double feuillure avec joints acoustiques périphériques en partie haute, sur les deux montants et une barre de seuil ; âme acoustique en panneau de particules tubulaire (à canaux creux), avec parements en contreplaqué de 9 mm et placage bois ; quatre paumelles renforcées en acier inoxydable 304 ; judas et entrebâilleur de sécurité | Âme en ouate acoustique, avec une isolation phonique et une résistance au gauchissement moindres ; parements minces ou en composite décoratif ; profil à simple feuillure, ou joints uniquement sur les montants gauche et droit sans joint haut ; paumelles minces en acier inoxydable 201, moins résistant à la corrosion que le 304 | Mesurez l'épaisseur du vantail ; inspectez le profil de feuillure et les joints sur les quatre côtés, seuil compris ; vérifiez parements et âme sur une coupe ou dans le dossier de l'échantillon approuvé ; vérifiez nuance, épaisseur et nombre de paumelles ; confirmez l'indice acoustique exigé par l'exploitant avec un rapport d'essai lorsque spécifié |
+| **Panneaux muraux plaqués bois** | Contreplaqué ignifugé de 12 mm (classe de réaction au feu exigée par la réglementation incendie du projet, par exemple dans les sous-sols et les voies d'évacuation) avec placage bois et une couche protectrice mélaminée ou mate | Panneau non ignifugé de 9 mm avec papier décoratif appliqué directement ; plus difficile de garder les joints d'aplomb, de niveau et affleurants ; peut présenter des ondulations ou des marques du support sous un éclairage rasant | Mesurez l'épaisseur du panneau ; examinez la documentation d'ignifugation pour la classe exigée ; inspectez les panneaux sous éclairage rasant pour détecter les ondulations ; vérifiez l'alignement et l'affleurement des joints |
+| **Sommiers et têtes de lit** | Âme structurelle en contreplaqué multicouche pour le sommier et la tête de lit, qui résiste mieux au desserrage et aux grincements à long terme que le seul recours aux ferrures ; base inférieure capitonnée arrondie en option, dans le tissu de la tête de lit, pour réduire les chocs sur les tibias | Sommier en panneau de particules qui peut se desserrer sous les charges répétées des clients et grincer avec le temps | Identifiez le matériau de l'âme sur un chant coupé ou dans le dossier de l'échantillon ; vérifiez assemblages et fixations ; faites un essai de charge en vous asseyant et en déplaçant le poids, et écoutez les bruits ; vérifiez les bords arrondis de la base lorsque spécifié |
+| **Tables de chevet** | Caisson en contreplaqué multicouche, placage bois avec finition laquée, plateau en pierre frittée ou en verre trempé et structure de support en acier inoxydable | Caisson en MDF avec papier décoratif imprimé et structure peinte en acier doux ou en fer ; risque accru d'éclats sur les chants et de rouille dans les environnements humides d'entretien | Identifiez les matériaux du caisson et de la surface ; inspectez chants et angles pour détecter les éclats ; vérifiez le matériau et le revêtement de la structure ; recherchez une corrosion précoce aux soudures et aux pieds |
+
+Notes :
+
+- Les dimensions et les exigences incendie des portes d'entrée sont fixées par les plans du projet, la réglementation locale et les normes de l'exploitant. Confirmez la largeur libre de passage séparément de la largeur du vantail.
+- Les classes d'ignifugation diffèrent selon les normes nationales. Indiquez la norme et la classe exigées par la réglementation de destination plutôt que de vous fier à une seule lettre de classe.
+- Les âmes en contreplaqué multicouche et en panneau de particules sont des produits en bois composite. Pour les projets aux États-Unis, le contreplaqué de feuillus est réglementé par l'EPA TSCA Title VI à 0,05 ppm et le panneau de particules à 0,09 ppm, et les produits finis doivent être étiquetés.
+- Comparez les offres ligne par ligne avec ce tableau et consignez toute substitution dans la liste de comparaison des offres.
+
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.

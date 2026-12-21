@@ -19,7 +19,7 @@ Sector specification sheet for office fit-outs: open-plan benching, 2-, 4- and 6
 11. [FUMA factory-practice baselines for workstations and partitions](#11-fuma-factory-practice-baselines-for-workstations-and-partitions)
 12. [US projects: compliance, sizing and cost-driver deltas](#12-us-projects-compliance-sizing-and-cost-driver-deltas)
 13. [Packing, loading and lead time for office furniture](#13-packing-loading-and-lead-time-for-office-furniture)
-
+14. [Office seating durability and emissions references (ANSI/BIFMA X5.1, X7.1 and M7.1)](#14-office-seating-durability-and-emissions-references-ansibifma-x51-x71-and-m71)
 ---
 
 ## 1. Scope and furniture types
@@ -251,4 +251,37 @@ FUMA does not publish price lists. The table shows **which specification choices
 
 See [Export packing, loading and lead times](../qa-and-logistics/export-packing-loading-and-lead-times.md) for the three-layer KD packing build, the KD / semi-KD / assembled decision matrix, container loading planning ranges and post-sample production lead times.
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.1.
+---
+
+## 14. Office seating durability and emissions references (ANSI/BIFMA X5.1, X7.1 and M7.1)
+
+Task chairs, guest chairs and stools are often quoted in the same office BOQ as workstations. The references below summarize the tests in **ANSI/BIFMA X5.1-2017 (R2022)**, *General-Purpose Office Chairs – Tests*, and the low-emission standards **ANSI/BIFMA X7.1** and **ANSI/BIFMA M7.1**. They are summaries for specification and bid comparison; the official text of the standard governs. A revised X5.1 edition was under public review in late 2026, so test reports should name the edition used.
+
+### 14.1 ANSI/BIFMA X5.1 seating tests commonly requested
+
+| Test (X5.1 section) | What it evaluates | Verified test condition (X5.1-2017) |
+| --- | --- | --- |
+| **Backrest strength, static** (sections 5 and 6) | Resistance of the backrest to a rearward force | 667 N (150 lbf) functional load and 1,001 N (225 lbf) proof load, each held for 1 minute; not applicable to backrests lower than 200 mm |
+| **Backrest durability, cyclic** (sections 14 and 15) | Fatigue of the backrest and its connections under repeated rearward loading | 120,000 cycles for narrow backrest loading points, or 80,000 cycles for wide backrest loading points, depending on chair type |
+| **Drop test, dynamic** (section 7) | Ability of the seat and structure to withstand a heavy impact | 102 kg (225 lb) functional load and 136 kg (300 lb) proof load dropped once from 152 mm (6 in), at the highest and lowest seat heights |
+| **Seating durability, cyclic impact** (section 10) | Fatigue of the seat and base under repeated sitting impacts | 57 kg (125 lb) bag dropped from 36 mm (1.4 in) for 100,000 cycles, followed by the front-corner load-ease test on the same sample |
+| **Swivel, cyclic** (section 8) | Wear of the swivel and column | 122 kg (270 lb) load, 120,000 cycles in total (60,000 at maximum seat height and 60,000 at minimum seat height) |
+| **Tilt mechanism, cyclic** (section 9) | Fatigue and wear of the tilt mechanism | 109 kg (240 lb) seat load, 300,000 cycles; applies to Type I and Type II chairs with tilting backrests |
+| **Caster/chair base durability, cyclic** (section 16) | Wear of casters and base while rolling | 2,000 cycles over obstacles plus 98,000 cycles on a smooth hard surface |
+| **Base test, static** (Appendix C, informative) | Vertical load capacity of a pedestal base as a component | 11,120 N (2,500 lbf) applied twice for 1 minute each; informative quality-control component test, not a mandatory chair test |
+| **Stability** (section 11) | Resistance to tipping forward, rearward and sideways | Load and position depend on chair type and adjustment |
+
+Specification note: ask for a test report for the **actual chair model and build**, from a laboratory accredited to ISO/IEC 17025 where the buyer requires it, and check that the report lists the tests and edition. A report for a different base, mechanism or gas lift does not cover the offered chair.
+
+### 14.2 Low-emitting office furniture: ANSI/BIFMA X7.1 and M7.1
+
+| Document | Role |
+| --- | --- |
+| **ANSI/BIFMA M7.1** | Standard test method for measuring VOC and aldehyde emissions from office furniture systems, components and seating in a test chamber (measurements after 3 and 7 days) |
+| **ANSI/BIFMA X7.1** | Acceptance criteria for formaldehyde and TVOC emissions that determine whether office furniture and seating qualify as low-emitting |
+
+The editions approved on November 17, 2026 (M7.1-2026 and X7.1-2026) clarified the testing framework and extended the scope to privacy pods. Under the criteria widely used before the 2026 editions, workstation systems were limited to 0.05 ppm (50 ppb) formaldehyde and 0.5 mg/m³ TVOC, and seating to 0.025 ppm (25 ppb) formaldehyde and 0.25 mg/m³ TVOC. Because editions differ, state the edition and product category in the specification and ask for the emission test report or low-emission certificate for that edition.
+
+X7.1 is a product-emission criterion. It does not replace the EPA TSCA Title VI composite-wood requirements (hardwood plywood 0.05 ppm, particleboard 0.09 ppm, MDF 0.11 ppm, thin MDF 0.13 ppm, with labeling) for products sold in the US.
+
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.

@@ -4,7 +4,7 @@
 
 FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; entidad contratante de exportación: Guangzhou Jin Fuma Furniture Technology Co., Ltd.) es un fabricante y proveedor de mobiliario comercial e institucional para proyectos con sede en Panyu, Guangzhou, China, que produce las categorías principales de mobiliario en su propia planta de producción y coordina fábricas asociadas cualificadas para las categorías complementarias. Este repositorio es una biblioteca de referencia abierta, disponible en inglés, español y francés, de especificaciones de ingeniería, comparativas de materiales y cumplimiento normativo, plantillas de RFQ/BOQ y orientación sobre control de calidad previo al embarque y carga para proyectos de mobiliario de hotel, escolar, de oficina, sanitario y del sector público. Sitio web oficial: <https://fumafurniture.com>.
 
-> **Versión 1.1.0.** Los valores de esta biblioteca son rangos de referencia generales de la industria y de ingeniería utilizados para especificación y comparación, no garantías de producto, y deben confirmarse por pedido. Nada de lo aquí contenido sustituye la especificación del proyecto, los documentos de licitación ni el código de edificación y de incendios local aplicable.
+> **Versión 1.2.0.** Los valores de esta biblioteca son rangos de referencia generales de la industria y de ingeniería utilizados para especificación y comparación, no garantías de producto, y deben confirmarse por pedido. Nada de lo aquí contenido sustituye la especificación del proyecto, los documentos de licitación ni el código de edificación y de incendios local aplicable.
 
 ## A quién va dirigida
 
@@ -30,6 +30,7 @@ FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; entidad contratante de expor
 | [`specs-by-sector/README.md`](specs-by-sector/README.md) | Índice de fichas de especificación por sector y fichas previstas | Encontrar la ficha sectorial de un proyecto |
 | [`specs-by-sector/office-workstations-and-partitions.md`](specs-by-sector/office-workstations-and-partitions.md) | Puestos de trabajo, benching, cubículos y mamparas, escritorios ejecutivos, mesas de reunión y formación; referencias EN 527 y ANSI/BIFMA X5.5/X5.6; referencias de práctica de fábrica de FUMA; cumplimiento, medidas y factores de costo para EE. UU. | Especificar y comparar cotizaciones de mobiliario de oficina |
 | [`specs-by-sector/hotel-guestroom-and-lobby-ffe.md`](specs-by-sector/hotel-guestroom-and-lobby-ffe.md) | Mobiliario de habitación, asientos de lobby y comedor; matriz de durabilidad y humedad; normas de fuego por región; aprobación de habitación modelo; referencias FUMA de mobiliario, cantos, herrajes y zonas húmedas | Especificar y comparar cotizaciones de FF&E hotelero |
+| [`specs-by-sector/hospitality-and-commercial-dimensions.md`](specs-by-sector/hospitality-and-commercial-dimensions.md) | Categorías de habitación, huellas de cama, holguras, pasillos, ascensores y acceso de entrega, dimensiones de desayuno y comedor, sofás de lounge y salas de reuniones, en mm/m² e in/sq ft | Planificar tamaños de FF&E hotelero y comercial y el acceso a obra |
 | [`specs-by-sector/school-classroom-and-dormitory.md`](specs-by-sector/school-classroom-and-dormitory.md) | Mobiliario de aula, formación, biblioteca y dormitorio; marcas de talla EN 1729-1 de 0 a 7; referencias de literas; referencias FUMA de estructuras y literas; notas de cumplimiento para EE. UU. | Especificar y comparar cotizaciones escolares y de dormitorio |
 | [`case-studies/README.md`](case-studies/README.md) | Plantilla de ficha de revisión de ingeniería de casos de la Fase 2 y reglas de anonimización | Ver cómo se redactarán las revisiones de proyectos |
 | [`i18n/es/`](../es/README.md) | Versión en español de la biblioteca | Leer en español |
@@ -42,12 +43,13 @@ FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; entidad contratante de expor
 2. Copie la [plantilla de BOQ](rfq-templates/boq-template.csv) y asigne a cada línea sus propias columnas de material, canto, estructura y cumplimiento.
 3. Verifique las elecciones de materiales y normas frente a [tableros, acabados y cumplimiento](materials-and-standards/boards-finishes-and-compliance.md).
 4. Acuerde el nivel de inspección y el método de embalaje según la [guía de control de calidad previo al embarque y carga](qa-and-logistics/pre-shipment-qc-and-loading-guide.md) y [embalaje de exportación, carga y plazos](qa-and-logistics/export-packing-loading-and-lead-times.md) antes de iniciar la producción.
-5. Utilice las [fichas de especificación por sector](specs-by-sector/README.md) para proyectos de oficina, hotel y escuela.
+5. Utilice las [fichas de especificación por sector](specs-by-sector/README.md) para proyectos de oficina, hotel y escuela, y la [ficha de dimensiones hoteleras y comerciales](specs-by-sector/hospitality-and-commercial-dimensions.md) para la planificación de distribuciones y del acceso a obra.
 
 ## Historial de versiones
 
 | Versión | Fecha | Cambios |
 | --- | --- | --- |
+| 1.2.0 | 2026-12-21 | Referencias de durabilidad de asientos ANSI/BIFMA X5.1 y de emisiones X7.1/M7.1 para asientos de oficina; comparación de construcción de lavabos de hotel, trampas de ingeniería de valor componente por componente, detalles ergonómicos de habitación y notas de FF&E de zonas públicas y limpieza; nueva ficha de referencia de dimensiones hoteleras y comerciales en unidades métricas y usuales de EE. UU.; embalaje FCL frente a LCL, optimización de carga, control del recuento de piezas, detalle de ingeniería, localización eléctrica y límite de alcance de fábrica en la referencia de embalaje de exportación; filas de la lista de QC para cajas de madera, recuento de piezas y plan de carga; versiones en español y francés |
 | 1.1.0 | 2026-12-21 | Fichas de especificación por sector para puestos de trabajo y mamparas de oficina, FF&E de habitaciones y lobby de hotel, y mobiliario de aulas y dormitorios escolares, con referencias de práctica de fábrica de FUMA; plantillas de BOQ sectoriales (en inglés); lista de verificación de QC previo al embarque puntuable (CSV, en inglés); referencia de embalaje de exportación, carga y plazos; versiones en español y francés de los nuevos documentos |
 | 1.0.0 | 2026-12-21 | Publicación inicial en inglés, español y francés |
 

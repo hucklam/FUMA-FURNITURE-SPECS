@@ -12,7 +12,9 @@ Référence de pratique d'usine de FUMA Furniture pour emballer le mobilier de p
 4. [Plages de planification de chargement des conteneurs](#4-plages-de-planification-de-chargement-des-conteneurs)
 5. [Délais de production après approbation des échantillons](#5-délais-de-production-après-approbation-des-échantillons)
 6. [Que confirmer dans la facture proforma ou le contrat](#6-que-confirmer-dans-la-facture-proforma-ou-le-contrat)
-7. [Documents associés](#7-documents-associés)
+7. [Emballage FCL ou LCL, optimisation du chargement et contrôle du nombre de pièces](#7-emballage-fcl-ou-lcl-optimisation-du-chargement-et-contrôle-du-nombre-de-pièces)
+8. [Conception technique, adaptation électrique et limite de périmètre](#8-conception-technique-adaptation-électrique-et-limite-de-périmètre)
+9. [Documents associés](#9-documents-associés)
 
 ---
 
@@ -146,12 +148,100 @@ Les délais de production par catégorie peuvent être plus courts que les déla
 
 ---
 
-## 7. Documents associés
+## 7. Emballage FCL ou LCL, optimisation du chargement et contrôle du nombre de pièces
+
+### 7.1 Règle d'emballage FCL et LCL
+
+| Type d'expédition | Pratique d'emballage courante | Raison |
+| --- | --- | --- |
+| **FCL (conteneur complet)** | Cartons ondulés cinq ou sept couches avec protection en mousse EPE, selon l'emballage KD en trois couches de la section 1 | Les marchandises restent dans le même conteneur scellé du chargement à la destination, avec moins de manutentions |
+| **LCL (groupage, marchandises en lots)** | Caisses en bois massif conformes à la NIMP 15 (traitées thermiquement ou fumigées et marquées), en plus de la protection intérieure en carton et mousse | Les marchandises LCL sont groupées avec celles d'autres expéditeurs et sont manipulées, gerbées et remanutentionnées dans les entrepôts de groupage et aux points de transbordement |
+
+Notes :
+
+- La NIMP 15 s'applique à la **caisse, à la palette ou au bois de calage en bois massif**, et non aux cartons ondulés. Confirmez les exigences et le marquage NIMP 15 du pays de destination.
+- **Dégagement de base pour chariot élévateur :** les caisses lourdes et les pièces hors gabarit doivent avoir une base surélevée ou des traverses, généralement avec un dégagement suffisant pour les fourches, afin de pouvoir être soulevées sans endommager le fond de la caisse ni le produit.
+- Marquez les caisses avec le centre de gravité, les points de levage, les limites de gerbage et « haut » le cas échéant.
+
+### 7.2 Saturation en volume du conteneur et optimisation du chargement
+
+- Le mobilier **sature généralement le volume** bien avant d'atteindre la charge utile limite du conteneur. La charge utile d'un 40HQ est couramment d'environ 26 à 28 tonnes métriques selon l'homologation du conteneur, mais les limites de poids routières à destination sont souvent plus basses, parfois d'environ 22 tonnes métriques. Vérifiez à la fois le volume et le poids.
+- Le **chargement manuel** atteint couramment environ 85 % à 88 % du volume utile du conteneur. Les **plans de chargement établis par logiciel** atteignent couramment environ 92 % à 95 % ou plus. Ce sont des observations de planification, pas des garanties ; l'utilisation réelle dépend des dimensions des cartons, de la répartition du poids et des limites de gerbage.
+- Pour les grandes commandes de projet, il est recommandé que l'acheteur et l'usine **approuvent au préalable un plan de chargement du conteneur** avant le chargement.
+- Réalisez les **calculs de CBM et de poids avant la signature du bon de commande**, à partir des dimensions finales des cartons, afin que le nombre de conteneurs et le budget de fret soient réalistes.
+
+### 7.3 Durées typiques de chargement des conteneurs
+
+| Type de cargaison | Durée typique de chargement par conteneur | Supervision |
+| --- | --- | --- |
+| Panneaux KD à plat | environ 4 à 6 heures | Supervision du chargement recommandée |
+| Canapés rembourrés et autres articles montés volumineux | environ 8 à 10 heures | Supervision dédiée du chargement recommandée |
+
+La durée de chargement varie selon le nombre de cartons, la manutention des caisses, l'accès au conteneur et la météo. Prévoyez du temps pour la supervision du chargement, les photos et l'enregistrement du scellé.
+
+### 7.4 Vérification numérique du nombre de pièces
+
+- Appliquez des **étiquettes à code-barres ou QR** sur les panneaux, cartons et kits de ferrures, reliées à la commande et à la chambre ou l'unité dans le système ERP de l'usine.
+- **Scannez pendant l'emballage** pour confirmer que toutes les pièces d'un ensemble sont emballées. Cela peut permettre de détecter, par exemple, 1 panneau manquant dans un ensemble de 100 pièces d'une chambre ou d'une unité **avant le scellement du conteneur**.
+- Rapprochez les enregistrements de scan de la liste de colisage et joignez la liste de colisage avec les références de chambre ou d'unité aux documents d'expédition.
+
+---
+
+## 8. Conception technique, adaptation électrique et limite de périmètre
+
+### 8.1 Processus de conception des plans d'exécution
+
+1. Le client ou l'architecte fournit les plans, le programme FF&E, les références de finition et les dimensions du site.
+2. L'usine prépare les plans d'exécution puis, après approbation, les listes de débit, les listes de ferrures et les positions de perçage.
+3. La conception dimensionnelle est généralement tenue à une tolérance d'environ **±1 à 3 mm**, confirmée sur les plans d'exécution approuvés et par mesure lors de l'inspection.
+4. Une **chambre témoin ou un échantillon est approuvé avant la production en série**. Les modifications après approbation peuvent affecter le délai et le coût.
+
+### 8.2 Conformité électrique du pays de destination
+
+Les rubans LED intégrés, les drivers ou transformateurs d'alimentation et les prises de bureau ou de chevet doivent correspondre au pays de destination :
+
+- Tension et fréquence d'alimentation
+- Type de fiche et de prise
+- Homologation ou marquage exigé, tel que UL, CE ou la norme nationale applicable
+- Interfaces de câblage, d'interrupteurs et de gradation indiquées sur les plans d'exécution
+
+Indiquez le pays de destination dans l'appel d'offres afin que les composants électriques puissent être approvisionnés et vérifiés avant la production.
+
+### 8.3 Adaptation des matériaux aux climats humides
+
+Pour les destinations humides, comme l'Asie du Sud-Est et les régions tropicales côtières, envisagez de remplacer les caissons en panneau de particules des zones exposées à l'humidité par du contreplaqué multicouche, et étanchéifiez tous les chants, découpes et perçages. Le contreplaqué doit lui aussi respecter les exigences d'émission de la destination ; pour les États-Unis, le contreplaqué de feuillus est réglementé par l'EPA TSCA Title VI à 0,05 ppm et doit être étiqueté.
+
+### 8.4 Assistance à l'installation à l'étranger
+
+- Fournissez des **plans de montage illustrés vis par vis** avec listes de ferrures et séquences d'étapes.
+- Fournissez des **vidéos d'installation pas à pas** conçues pour des équipes de chantier non spécialisées, lorsque convenu.
+- Planifiez une **assistance technique entre fuseaux horaires**, avec des contacts désignés et des délais de réponse convenus.
+- Étiquetez cartons et pièces par bâtiment, étage, chambre et article afin que les équipes de chantier puissent monter sans ouvrir tous les cartons.
+
+### 8.5 Limite de périmètre en direct d'usine
+
+| Étape | Responsabilité |
+| --- | --- |
+| Conception des plans d'exécution à partir des plans du client ou de l'architecte | Usine |
+| Production de l'échantillon ou de la chambre témoin et assistance à l'approbation | Usine, avec approbation de l'acheteur |
+| Production en série | Usine |
+| Contrôle qualité usine avant expédition à 100 % (inspection interne ; inspection tierce si convenue) | Usine ; acheteur ou inspecteur tiers selon accord |
+| Emballage export et mise en caisses NIMP 15 si nécessaire | Usine |
+| Chargement du conteneur, FOB ou CIF selon contrat | Usine, selon l'Incoterm convenu |
+| Fret maritime, dédouanement et livraison à destination | Selon le contrat et l'Incoterm convenu |
+| Installation sur site | Entrepreneur local ou agent de projet de l'acheteur |
+
+L'usine accompagne l'installation avec des plans, des vidéos et une assistance technique à distance, mais l'installation sur site est réalisée par l'entrepreneur local ou l'agent de projet de l'acheteur, sauf accord d'installation distinct.
+
+---
+
+## 9. Documents associés
 
 - [Guide de contrôle qualité avant expédition et de chargement](pre-shipment-qc-and-loading-guide.md)
 - [Liste de contrôle QC avant expédition (CSV, en anglais)](../../../qa-and-logistics/pre-shipment-qc-checklist.csv)
 - [Postes de travail et cloisons de bureau](../specs-by-sector/office-workstations-and-partitions.md)
 - [FF&E de chambres et de lobby d'hôtel](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md)
 - [Salles de classe et dortoirs scolaires](../specs-by-sector/school-classroom-and-dormitory.md)
+- [Dimensions hôtelières et commerciales](../specs-by-sector/hospitality-and-commercial-dimensions.md)
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.1.
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.

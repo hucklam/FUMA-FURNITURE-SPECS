@@ -12,8 +12,8 @@ Factory-practice reference from FUMA Furniture for packing knock-down (KD) proje
 4. [Container loading planning ranges](#4-container-loading-planning-ranges)
 5. [Production lead times after sample approval](#5-production-lead-times-after-sample-approval)
 6. [What to confirm in the proforma invoice or contract](#6-what-to-confirm-in-the-proforma-invoice-or-contract)
-7. [Related documents](#7-related-documents)
-
+7. [FCL vs LCL packing, loading optimization and piece-count control](#7-fcl-vs-lcl-packing-loading-optimization-and-piece-count-control)
+8. [Engineering detailing, electrical localization and scope boundary](#8-engineering-detailing-electrical-localization-and-scope-boundary)
 ---
 
 ## 1. Three-layer KD export packing
@@ -146,12 +146,101 @@ Category production times can be shorter than full-project lead times, because p
 
 ---
 
-## 7. Related documents
+## 7. FCL vs LCL packing, loading optimization and piece-count control
+
+### 7.1 FCL and LCL packing rule
+
+| Shipment type | Common packing practice | Reason |
+| --- | --- | --- |
+| **FCL (full container load)** | Five-layer or seven-layer corrugated cartons with EPE foam protection, following the three-layer KD packing build in section 1 | Goods stay in the same sealed container from loading to destination, with fewer handling steps |
+| **LCL (less-than-container load, loose cargo)** | Solid-wood crates that comply with ISPM 15 (heat-treated or fumigated and marked), in addition to internal carton and foam protection | LCL cargo is consolidated with other shippers' goods and handled, stacked and re-handled at consolidation warehouses and transshipment points |
+
+Notes:
+
+- ISPM 15 applies to the **solid-wood crate, pallet or dunnage**, not to corrugated cartons. Confirm the destination country's ISPM 15 requirements and marking.
+- **Forklift base clearance:** heavy crates and oversized pieces should have a raised base or bearers, commonly with enough clearance for forklift forks, so they can be lifted without damaging the crate bottom or the product.
+- Mark crates with center of gravity, lifting points, stacking limits and "this side up" where relevant.
+
+### 7.2 Container cube-out and loading optimization
+
+- Furniture usually **cubes out by volume** well before it reaches the container payload limit. A 40HQ payload is commonly around 26–28 metric tons by container rating, but destination road weight limits are often lower, sometimes around 22 metric tons. Check both volume and weight.
+- **Manual loading** commonly achieves about 85%–88% of the usable container volume. **Software-planned load layouts** commonly reach about 92%–95% or more. These are planning observations, not guarantees; actual utilization depends on carton sizes, weight distribution and stacking limits.
+- For large project orders, recommend that the buyer and factory **pre-approve a container load plan** before loading.
+- Complete **CBM and weight calculations before PO sign-off**, based on final carton dimensions, so the container count and freight budget are realistic.
+
+### 7.3 Typical container loading times
+
+| Cargo type | Typical loading time per container | Supervision |
+| --- | --- | --- |
+| Flat-pack KD panels | about 4–6 hours | Loading supervision recommended |
+| Upholstered sofas and other bulky assembled items | about 8–10 hours | Dedicated loading supervision recommended |
+
+Loading time varies with carton count, crate handling, container access and weather. Allow time for loading supervision, photos and seal recording.
+
+### 7.4 Digital piece-count verification
+
+- Apply **barcodes or QR labels** to panels, cartons and hardware kits, linked to the order and room or unit in the factory ERP system.
+- **Scan during packing** to confirm that every part of a set is packed. This can catch, for example, 1 missing panel in a 100-piece room or unit set **before the container is sealed**.
+- Reconcile scan records with the packing list, and include the packing list with room or unit references in the shipping documents.
+
+---
+
+## 8. Engineering detailing, electrical localization and scope boundary
+
+### 8.1 Shop-drawing detailing workflow
+
+1. The client or architect provides drawings, the FF&E schedule, finish references and site dimensions.
+2. The factory prepares shop drawings and, after approval, factory cut-lists, hardware lists and drilling positions.
+3. Dimensional detailing is commonly held to a tolerance of about **±1–3 mm**, confirmed on the approved shop drawings and by measurement at inspection.
+4. A **mock-up or sample is approved before mass production**. Changes after approval can affect lead time and cost.
+
+### 8.2 Destination-country electrical compliance
+
+Integrated LED strips, power drivers or transformers, and desktop or bedside outlets must match the destination country:
+
+- Supply voltage and frequency
+- Plug and socket type
+- Required listing or marking, such as UL, CE or the applicable national standard
+- Wiring, switch and dimming interfaces shown on the shop drawings
+
+State the destination country in the RFQ so electrical components can be sourced and checked before production.
+
+### 8.3 Humid-climate material adjustment
+
+For humid destinations, such as Southeast Asia and coastal tropical regions, consider upgrading particleboard carcasses in moisture-exposed areas to multi-layer plywood, and seal all edges, cut-outs and drilled holes. Plywood still has to meet the destination emission requirements; for the US, hardwood plywood is regulated under EPA TSCA Title VI at 0.05 ppm and requires labeling.
+
+### 8.4 Overseas installation support
+
+- Provide **screw-by-screw illustrated assembly drawings** with hardware lists and step sequences.
+- Provide **step-by-step installation videos** designed for non-specialist site crews, where agreed.
+- Plan **cross-timezone technical support**, with named contacts and agreed response windows.
+- Label cartons and parts by building, floor, room and item so site crews can assemble without opening every carton.
+
+### 8.5 Factory-direct scope boundary
+
+| Stage | Responsibility |
+| --- | --- |
+| Shop-drawing detailing from client or architect drawings | Factory |
+| Sample or mock-up production and approval support | Factory, with buyer approval |
+| Mass production | Factory |
+| 100% pre-shipment factory QC (internal inspection; third-party inspection if agreed) | Factory; buyer or third-party inspector as agreed |
+| Export packing and ISPM 15 crating where required | Factory |
+| Container loading, FOB or CIF as contracted | Factory, under the agreed Incoterm |
+| Sea freight, customs clearance and destination delivery | As contracted under the agreed Incoterm |
+| On-site installation | Buyer's local contractor or project agent |
+
+The factory supports installation with drawings, videos and remote technical support, but on-site installation is handled by the buyer's local contractor or project agent unless a separate installation agreement is made.
+
+---
+
+## 9. Related documents
 
 - [Pre-shipment QC and loading guide](pre-shipment-qc-and-loading-guide.md)
 - [Pre-shipment QC checklist (CSV)](pre-shipment-qc-checklist.csv)
 - [Office workstations and partitions](../specs-by-sector/office-workstations-and-partitions.md)
 - [Hotel guestroom and lobby FF&E](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md)
 - [School classroom and dormitory](../specs-by-sector/school-classroom-and-dormitory.md)
+- [Hospitality and commercial dimensions](../specs-by-sector/hospitality-and-commercial-dimensions.md)
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.1.
+
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.

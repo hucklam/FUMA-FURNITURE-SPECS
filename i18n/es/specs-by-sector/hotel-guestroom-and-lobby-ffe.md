@@ -18,7 +18,10 @@ Ficha de especificación sectorial para FF&E hotelero: mobiliario de madera de h
 10. [Referencias de práctica de fábrica de FUMA para mobiliario de habitación](#10-referencias-de-práctica-de-fábrica-de-fuma-para-mobiliario-de-habitación)
 11. [Proyectos hoteleros en EE. UU.: notas de cumplimiento y medidas](#11-proyectos-hoteleros-en-ee-uu-notas-de-cumplimiento-y-medidas)
 12. [Embalaje, carga y plazos para FF&E hotelero](#12-embalaje-carga-y-plazos-para-ffe-hotelero)
-
+13. [Construcción del lavabo de hotel: cómo evitar fallos por ingeniería de valor](#13-construcción-del-lavabo-de-hotel-cómo-evitar-fallos-por-ingeniería-de-valor)
+14. [Detalles ergonómicos y funcionales de la habitación](#14-detalles-ergonómicos-y-funcionales-de-la-habitación)
+15. [Selección de FF&E de zonas públicas del hotel y operaciones de limpieza](#15-selección-de-ffe-de-zonas-públicas-del-hotel-y-operaciones-de-limpieza)
+16. [Trampas de ingeniería de valor componente por componente: construcción hotelera duradera frente a sustituciones de bajo costo](#16-trampas-de-ingeniería-de-valor-componente-por-componente-construcción-hotelera-duradera-frente-a-sustituciones-de-bajo-costo)
 ---
 
 ## 1. Alcance y tipos de mobiliario
@@ -233,4 +236,80 @@ La clase de emisión (E0/E1, TSCA Title VI) no indica resistencia a la humedad. 
 
 Las cantidades de habitaciones por contenedor dependen del alcance de la habitación (solo mobiliario de madera o FF&E completo de habitación con colchones y tapizados), del tamaño de los artículos y del método de embalaje. Utilice los rangos de planificación basados en CBM por alcance de habitación de [Embalaje de exportación, carga y plazos](../qa-and-logistics/export-packing-loading-and-lead-times.md) y confirme después con la lista de embalaje y el plan de carga del BOM aprobado.
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.1.
+---
+
+## 13. Construcción del lavabo de hotel: cómo evitar fallos por ingeniería de valor
+
+Los muebles de lavabo de baño están entre los artículos de FF&E más propensos a fallos, porque están junto al agua, el vapor y la limpieza diaria. En los proyectos hoteleros se comparan habitualmente dos enfoques constructivos. Las diferencias son decisiones estructurales y de materiales, y deben indicarse en la especificación en lugar de dejarse a la interpretación.
+
+| Elemento | Construcción de bajo costo (modo de fallo habitual) | Construcción hotelera duradera |
+| --- | --- | --- |
+| **Cuerpo** | Tablero de partículas o MDF | Contrachapado multicapa, de grado resistente a la humedad cuando se especifica |
+| **Espejo y panel decorativo** | Espejo o panel decorativo pegado o adherido directamente sobre el tablero | Espejo y panel decorativo encastrados en un marco perimetral completo de acero inoxidable que los sujeta mecánicamente |
+| **Marco perimetral** | Ninguno, o solo canteado ordinario | Marco completo de acero inoxidable alrededor del frente del lavabo |
+| **Iluminación** | Sin iluminación integrada | Tira LED oculta bajo el marco, cableada según las normas eléctricas del país de destino |
+| **Encimera** | No definida, o una encimera menos duradera | Encimera de piedra sinterizada |
+| **Almacenaje** | Estante abierto o cajón básico | Cajones con cierre amortiguado para el secador de pelo y los artículos de aseo |
+| **Riesgo con el tiempo** | Mayor riesgo de hinchazón por humedad en cantos y cortes expuestos; el espejo no está retenido mecánicamente y puede combarse o desprenderse | El marco retiene el espejo y el panel decorativo; el contrachapado mejora la sujeción de tornillos y la tolerancia a la humedad; la iluminación y el detalle mejoran el aspecto final |
+
+Comprobaciones prácticas en la fase de muestra o habitación modelo:
+
+- Identifique el tablero del cuerpo por un canto cortado o por el registro de la muestra aprobada; el tablero de partículas, el MDF y el contrachapado multicapa tienen núcleos visiblemente distintos.
+- Compruebe que el espejo y el panel decorativo están alojados en el marco y no solo adheridos al tablero.
+- Compruebe el sellado de todos los cantos expuestos, los taladros y la cara inferior de la encimera alrededor de los cortes de fontanería.
+- Accione los cajones repetidamente y compruebe el cierre amortiguado y la capacidad nominal de las guías.
+- Confirme que la tira LED, el driver y el enchufe o cableado cumplen los requisitos eléctricos del país de destino (véase [embalaje de exportación, carga y plazos, sección 8](../qa-and-logistics/export-packing-loading-and-lead-times.md#8-detalle-de-ingeniería-localización-eléctrica-y-límite-de-alcance)).
+
+**Nota de emisiones para proyectos en EE. UU.:** el contrachapado multicapa utilizado en lavabos de hotel suele ser contrachapado de madera dura u otro producto de madera compuesta regulado. El contrachapado de madera dura **sí está regulado por EPA TSCA Title VI (40 CFR 770.10)**, con un límite de emisión de **0,05 ppm**, más estricto que el límite de 0,09 ppm del tablero de partículas. El contrachapado se elige para lavabos y climas húmedos por su tolerancia a la humedad, su sujeción de tornillos y su durabilidad estructural, **no porque esté exento** de las normas de emisión. Los lavabos de contrachapado y otros productos acabados que contienen madera compuesta regulada siguen requiriendo cumplimiento y etiquetado TSCA Title VI cuando se suministran a EE. UU.
+
+## 14. Detalles ergonómicos y funcionales de la habitación
+
+| Detalle | Práctica habitual del proyecto | Por qué importa |
+| --- | --- | --- |
+| **Altura de la mesita de noche** | Superficie de la mesita unos 20–30 mm por debajo de la superficie superior del colchón | El huésped puede alcanzar el teléfono, las gafas o una bebida desde la cama sin levantar el brazo de forma incómoda |
+| **Esquinas y bordes de la base de cama** | Esquinas y bordes achaflanados o biselados en la base de cama | Reduce los golpes en espinillas y tobillos al caminar alrededor de la cama |
+| **Integración de escritorio y minibar** | Escritorio prolongado para unirse al minibar o a la estación de café | Ahorra superficie y ofrece una superficie continua de trabajo y refrigerio |
+| **Carga inalámbrica** | Huecos empotrados para carga inalámbrica en la superficie del escritorio o de la mesita | Mantiene la superficie despejada y evita bases de carga sueltas |
+| **Cabecero para leer** | Cabecero tapizado ligeramente inclinado con espuma de mayor densidad | Favorece una postura cómoda para leer y conserva la forma de la espuma durante más tiempo |
+| **Habitaciones twin frente a distribuciones zip-and-link o convertibles** | Las habitaciones twin suelen tener mesitas a ambos lados de cada cama; las distribuciones convertibles o zip-and-link, en las que dos camas pueden unirse, suelen usar una mesita central compartida | El número de mesitas, la posición de enchufes y USB y el ancho del cabecero cambian según la distribución; indique la distribución de cada tipo de habitación en la matriz de habitaciones |
+
+Compruebe cada detalle frente a la altura de cama aprobada, el espesor del colchón y la distribución de la habitación. El espesor del colchón cambia la relación entre la mesita y el colchón, así que confirme el colchón previsto antes de fijar la altura de la mesita.
+
+## 15. Selección de FF&E de zonas públicas del hotel y operaciones de limpieza
+
+Defina el estilo de diseño interior antes de seleccionar el FF&E de las zonas públicas, para que materiales, acabados y proporciones del mobiliario sigan una única dirección de diseño aprobada.
+
+| Zona | Selección habitual de FF&E | Puntos de especificación |
+| --- | --- | --- |
+| **Lobby** | Mesas con sobre de piedra sinterizada combinadas con chapa de madera y bases metálicas; asientos de lounge | Acuerde primero el estilo interior; compruebe la protección de cantos de la piedra, la estabilidad de la base y la correspondencia de acabados |
+| **Lounge y zonas de estar** | Polipiel técnica resistente a las manchas o tejido contract de alta resistencia a la abrasión; configuraciones de sofá modulares | Indique la clasificación de abrasión, el método de limpieza y el requisito de fuego; las piezas modulares permiten reconfigurar |
+| **Sala de desayunos y comedor** | Sobres de piedra sinterizada o HPL | Durabilidad frente al calor, las manchas y la limpieza frecuente; sellado de cantos; deslizadores de silla |
+| **Pasillos** | Consolas o mesas auxiliares duraderas y piezas decorativas | Dimensione las piezas para mantener el ancho libre de evacuación exigido (véase [dimensiones hoteleras y comerciales](hospitality-and-commercial-dimensions.md#3-pasillos-puertas-ascensores-y-holguras-de-entrega)) |
+
+Limpieza y mantenimiento:
+
+- **Fundas de tapicería desmontables y lavables:** permiten limpiar o sustituir fundas manchadas o desgastadas sin cambiar todo el asiento, lo que puede reducir el esfuerzo de limpieza y sustitución.
+- **Stock de reserva del mismo lote y repuestos:** acuerde tela, fundas, herrajes, paneles o piezas completas de repuesto del mismo lote de producción, para poder cambiar un único componente dañado sin sustituir conjuntos completos y sin diferencias visibles de color entre lotes.
+- Registre las cantidades de stock de reserva y la responsabilidad de almacenamiento en el programa de FF&E o en el contrato.
+
+Para dimensiones de planificación de habitaciones, pasillos, comedores, lounges y salas de reuniones, véase [Dimensiones hoteleras y comerciales](hospitality-and-commercial-dimensions.md).
+
+## 16. Trampas de ingeniería de valor componente por componente: construcción hotelera duradera frente a sustituciones de bajo costo
+
+El FF&E hotelero y la carpintería interior pueden parecer similares en la entrega y diferir tras meses de uso por los huéspedes. La tabla compara una construcción hotelera duradera con sustituciones habituales de bajo costo para cuatro componentes, junto con la comparación de lavabos de la [sección 13](#13-construcción-del-lavabo-de-hotel-cómo-evitar-fallos-por-ingeniería-de-valor). Las diferencias son decisiones estructurales y de materiales. Indíquelas en la especificación, el BOQ y el registro de la muestra aprobada para comparar las cotizaciones sobre la misma construcción.
+
+| Componente | Construcción hotelera duradera | Sustitución de bajo costo y su riesgo | Comprobación en muestra o inspección |
+| --- | --- | --- | --- |
+| **Puertas acústicas de entrada a la habitación** | Ancho de hoja de al menos 900 mm y altura de hasta 2.400 mm (normalmente unos 2.350 mm); espesor de hoja de 55 mm; perfil de doble rebaje con juntas acústicas perimetrales en la parte superior, ambos laterales del marco y una junta de umbral; núcleo acústico de tablero de partículas tubular (con canales huecos), con pieles de contrachapado de 9 mm y chapa de madera; cuatro bisagras reforzadas de acero inoxidable 304; mirilla y pestillo de seguridad | Núcleo de algodón acústico, con peor aislamiento acústico y resistencia al alabeo; pieles finas o de compuesto decorativo; perfil de rebaje simple, o juntas solo en los laterales izquierdo y derecho sin la junta superior; bisagras finas de acero inoxidable 201, con menor resistencia a la corrosión que el 304 | Mida el espesor de la hoja; inspeccione el perfil de rebaje y las juntas en los cuatro lados, incluido el umbral; compruebe pieles y núcleo en una sección cortada o en el registro de la muestra aprobada; compruebe grado, espesor y número de bisagras; confirme la clasificación acústica exigida por el operador con un informe de ensayo cuando se especifique |
+| **Paneles murales con chapa de madera** | Contrachapado ignífugo de 12 mm (clase de fuego según exija el código de incendios del proyecto, por ejemplo en sótanos y vías de evacuación) con chapa de madera y una capa protectora de melamina o mate | Panel no ignífugo de 9 mm con papel decorativo aplicado directamente; más difícil mantener las juntas a plomo, niveladas y enrasadas; puede mostrar ondulaciones o marcas del soporte bajo iluminación rasante de pared | Mida el espesor del panel; revise la documentación ignífuga de la clase de fuego especificada; inspeccione los paneles con luz rasante para detectar ondulaciones; compruebe la alineación y el enrasado de las juntas |
+| **Bases de cama y cabeceros** | Núcleo estructural de contrachapado multicapa tanto en la base de cama como en el cabecero, que resiste el aflojamiento y los crujidos a largo plazo mejor que confiar solo en los herrajes; base inferior tapizada curva o redondeada opcional con la tela del cabecero para reducir golpes en las espinillas | Base de cama de tablero de partículas que puede aflojarse bajo cargas repetidas de los huéspedes y producir chirridos o crujidos con el tiempo | Identifique el material del núcleo por un canto cortado o el registro de la muestra; compruebe uniones y fijaciones; haga una prueba de carga sentándose y cambiando el peso, y escuche ruidos; compruebe los bordes redondeados de la base cuando se especifiquen |
+| **Mesitas de noche** | Cuerpo de contrachapado multicapa, chapa de madera con acabado lacado, sobre de piedra sinterizada o vidrio templado y estructura de soporte de acero inoxidable | Cuerpo de MDF con papel decorativo impreso y estructura pintada de acero dulce o hierro; mayor riesgo de cantos astillados y óxido en entornos húmedos de limpieza | Identifique los materiales del cuerpo y la superficie; inspeccione cantos y esquinas en busca de astillas; compruebe el material y el recubrimiento de la estructura; busque corrosión temprana en soldaduras y pies |
+
+Notas:
+
+- Las dimensiones y los requisitos de fuego de las puertas de entrada los fijan los planos del proyecto, el código local y los estándares del operador. Confirme el ancho libre de paso por separado del ancho de hoja.
+- Las clases ignífugas difieren entre normas nacionales. Indique la norma y la clase exigidas por el código de destino en lugar de basarse solo en una letra de clase.
+- Los núcleos de contrachapado multicapa y de tablero de partículas son productos de madera compuesta. Para proyectos en EE. UU., el contrachapado de madera dura está regulado por EPA TSCA Title VI a 0,05 ppm y el tablero de partículas a 0,09 ppm, y los productos acabados requieren etiquetado.
+- Compare las cotizaciones línea por línea con esta tabla y registre cualquier sustitución en la lista de comparación de ofertas.
+
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.

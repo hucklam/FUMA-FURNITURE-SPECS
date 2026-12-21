@@ -19,7 +19,7 @@ Fiche de spécifications sectorielle pour l'aménagement de bureaux : benching e
 11. [Références de pratique d'usine FUMA pour les postes de travail et les cloisons](#11-références-de-pratique-dusine-fuma-pour-les-postes-de-travail-et-les-cloisons)
 12. [Projets aux États-Unis : conformité, dimensions et facteurs d'écart de coût](#12-projets-aux-états-unis--conformité-dimensions-et-facteurs-décart-de-coût)
 13. [Emballage, chargement et délais pour le mobilier de bureau](#13-emballage-chargement-et-délais-pour-le-mobilier-de-bureau)
-
+14. [Références de durabilité et d'émissions des sièges de bureau (ANSI/BIFMA X5.1, X7.1 et M7.1)](#14-références-de-durabilité-et-démissions-des-sièges-de-bureau-ansibifma-x51-x71-et-m71)
 ---
 
 ## 1. Périmètre et types de mobilier
@@ -251,4 +251,37 @@ FUMA ne publie pas de listes de prix. Le tableau montre **quels choix de spécif
 
 Voir [Emballage export, chargement et délais](../qa-and-logistics/export-packing-loading-and-lead-times.md) pour l'emballage KD en trois couches, la matrice de décision KD / semi-KD / monté, les plages de planification de chargement des conteneurs et les délais de production après approbation des échantillons.
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.1.
+---
+
+## 14. Références de durabilité et d'émissions des sièges de bureau (ANSI/BIFMA X5.1, X7.1 et M7.1)
+
+Les sièges de travail, les sièges visiteurs et les tabourets sont souvent chiffrés dans le même BOQ de bureau que les postes de travail. Les références ci-dessous résument les essais de la norme **ANSI/BIFMA X5.1-2017 (R2022)**, *General-Purpose Office Chairs – Tests*, et les normes de faibles émissions **ANSI/BIFMA X7.1** et **ANSI/BIFMA M7.1**. Ce sont des résumés destinés à la spécification et à la comparaison des offres ; le texte officiel de la norme fait foi. Fin 2026, une édition révisée de X5.1 était soumise à consultation publique ; les rapports d'essai doivent donc indiquer l'édition utilisée.
+
+### 14.1 Essais de sièges ANSI/BIFMA X5.1 couramment demandés
+
+| Essai (section de X5.1) | Ce qu'il évalue | Condition d'essai vérifiée (X5.1-2017) |
+| --- | --- | --- |
+| **Résistance du dossier, statique** (sections 5 et 6) | Résistance du dossier à une force vers l'arrière | Charge fonctionnelle de 667 N (150 lbf) et charge d'épreuve de 1 001 N (225 lbf), maintenues 1 minute chacune ; non applicable aux dossiers de moins de 200 mm |
+| **Durabilité du dossier, cyclique** (sections 14 et 15) | Fatigue du dossier et de ses assemblages sous charges répétées vers l'arrière | 120 000 cycles pour des points de charge de dossier étroit, ou 80 000 cycles pour des points de charge de dossier large, selon le type de siège |
+| **Essai de chute, dynamique** (section 7) | Capacité de l'assise et de la structure à supporter un choc important | Charge fonctionnelle de 102 kg (225 lb) et charge d'épreuve de 136 kg (300 lb) lâchées une fois d'une hauteur de 152 mm (6 in), à la hauteur d'assise maximale et minimale |
+| **Durabilité de l'assise, choc cyclique** (section 10) | Fatigue de l'assise et du piètement sous des chocs répétés en position assise | Sac de 57 kg (125 lb) lâché de 36 mm (1,4 in) pendant 100 000 cycles, suivi de l'essai cyclique de charge sur l'angle avant sur le même échantillon |
+| **Pivotement, cyclique** (section 8) | Usure du mécanisme de pivotement et de la colonne | Charge de 122 kg (270 lb), 120 000 cycles au total (60 000 à la hauteur d'assise maximale et 60 000 à la hauteur minimale) |
+| **Mécanisme d'inclinaison, cyclique** (section 9) | Fatigue et usure du mécanisme d'inclinaison | Charge de 109 kg (240 lb) sur l'assise, 300 000 cycles ; s'applique aux sièges de type I et de type II à dossier inclinable |
+| **Durabilité des roulettes et du piètement, cyclique** (section 16) | Usure des roulettes et du piètement au roulement | 2 000 cycles sur obstacles plus 98 000 cycles sur une surface dure et lisse |
+| **Essai de piètement, statique** (Annexe C, informative) | Capacité de charge verticale d'un piètement à colonne en tant que composant | 11 120 N (2 500 lbf) appliqués deux fois pendant 1 minute chacun ; essai informatif de contrôle qualité de composant, et non essai obligatoire du siège |
+| **Stabilité** (section 11) | Résistance au basculement vers l'avant, l'arrière et les côtés | La charge et la position dépendent du type de siège et du réglage |
+
+Note de spécification : demandez un rapport d'essai pour le **modèle et la construction réels du siège**, établi par un laboratoire accrédité ISO/IEC 17025 lorsque l'acheteur l'exige, et vérifiez que le rapport mentionne les essais et l'édition. Un rapport portant sur un autre piètement, un autre mécanisme ou un autre vérin à gaz ne couvre pas le siège proposé.
+
+### 14.2 Mobilier de bureau à faibles émissions : ANSI/BIFMA X7.1 et M7.1
+
+| Document | Rôle |
+| --- | --- |
+| **ANSI/BIFMA M7.1** | Méthode d'essai normalisée pour mesurer les émissions de COV et d'aldéhydes des systèmes, composants et sièges de mobilier de bureau en chambre d'essai (mesures après 3 et 7 jours) |
+| **ANSI/BIFMA X7.1** | Critères d'acceptation des émissions de formaldéhyde et de COVT qui déterminent si le mobilier et les sièges de bureau sont considérés comme à faibles émissions |
+
+Les éditions approuvées le 17 novembre 2026 (M7.1-2026 et X7.1-2026) ont clarifié le cadre d'essai et étendu le champ d'application aux cabines acoustiques. Selon les critères largement utilisés avant les éditions 2026, les systèmes de postes de travail étaient limités à 0,05 ppm (50 ppb) de formaldéhyde et 0,5 mg/m³ de COVT, et les sièges à 0,025 ppm (25 ppb) de formaldéhyde et 0,25 mg/m³ de COVT. Comme les éditions diffèrent, indiquez l'édition et la catégorie de produit dans la spécification et demandez le rapport d'essai d'émissions ou le certificat de faibles émissions pour cette édition.
+
+X7.1 est un critère d'émissions du produit. Il ne remplace pas les exigences relatives aux bois composites de l'EPA TSCA Title VI (contreplaqué de feuillus 0,05 ppm, panneau de particules 0,09 ppm, MDF 0,11 ppm, MDF mince 0,13 ppm, avec étiquetage) pour les produits vendus aux États-Unis.
+
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.

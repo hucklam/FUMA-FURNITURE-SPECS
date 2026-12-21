@@ -18,7 +18,10 @@ Sector specification sheet for hospitality FF&E: guestroom casegoods (headboards
 10. [FUMA factory-practice baselines for hotel casegoods](#10-fuma-factory-practice-baselines-for-hotel-casegoods)
 11. [US hotel projects: compliance and sizing notes](#11-us-hotel-projects-compliance-and-sizing-notes)
 12. [Packing, loading and lead time for hotel FF&E](#12-packing-loading-and-lead-time-for-hotel-ffe)
-
+13. [Hospitality vanity construction: avoiding value-engineering failures](#13-hospitality-vanity-construction-avoiding-value-engineering-failures)
+14. [Guestroom ergonomic and functional details](#14-guestroom-ergonomic-and-functional-details)
+15. [Hotel public-area FF&E selection and housekeeping operations](#15-hotel-public-area-ffe-selection-and-housekeeping-operations)
+16. [Component-by-component value-engineering traps: durable hospitality build vs low-cost substitutions](#16-component-by-component-value-engineering-traps-durable-hospitality-build-vs-low-cost-substitutions)
 ---
 
 ## 1. Scope and furniture types
@@ -233,4 +236,82 @@ Emission class (E0/E1, TSCA Title VI) does not indicate moisture resistance. Moi
 
 Hotel guestroom quantities per container depend on room scope (casegoods only vs full-room FF&E including mattresses and upholstery), item sizes and packing method. Use CBM-based planning ranges by room scope in [Export packing, loading and lead times](../qa-and-logistics/export-packing-loading-and-lead-times.md), then confirm with the packing list and loading plan for the approved BOM.
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.1.
+---
+
+## 13. Hospitality vanity construction: avoiding value-engineering failures
+
+Bathroom vanities are among the most failure-prone FF&E items because they sit next to water, steam and daily cleaning. Two construction approaches are commonly compared in hotel projects. The differences are structural and material choices, and they should be stated in the specification rather than left to interpretation.
+
+| Element | Low-cost construction (common failure mode) | Durable hospitality construction |
+| --- | --- | --- |
+| **Carcass** | Particleboard or MDF | Multi-layer plywood, with moisture-resistant grade where specified |
+| **Mirror and decorative panel** | Mirror or decorative panel glued or bonded directly onto the board | Mirror and decorative panel inlaid into a full stainless-steel perimeter frame that holds them mechanically |
+| **Perimeter frame** | None, or ordinary edge banding only | Full stainless-steel frame around the vanity front |
+| **Lighting** | No integrated lighting | Concealed LED strip under the frame, wired to the destination country's electrical standards |
+| **Countertop** | Not defined, or a lower-durability top | Sintered-stone countertop |
+| **Storage** | Open shelf or basic drawer | Soft-close drawers for the hairdryer and toiletries |
+| **Risk over time** | Higher risk of moisture swelling at exposed edges and cut-outs; the mirror is not mechanically retained and may sag or detach | Frame retains the mirror and decorative panel; plywood improves screw holding and moisture tolerance; lighting and detailing improve the finished appearance |
+
+Practical checks at sample or mock-up stage:
+
+- Identify the carcass board from a cut edge or the approved sample record; particleboard, MDF and multi-layer plywood have visibly different cores.
+- Check that the mirror and decorative panel are seated in the frame, not only bonded to the board.
+- Check sealing of all exposed edges, drilled holes and the underside of the countertop around plumbing cut-outs.
+- Operate drawers repeatedly and check soft-close action and slide rating.
+- Confirm the LED strip, driver and plug or wiring comply with the destination country's electrical requirements (see [export packing, loading and lead times, section 8](../qa-and-logistics/export-packing-loading-and-lead-times.md#8-engineering-detailing-electrical-localization-and-scope-boundary)).
+
+**Emissions note for US projects:** multi-layer plywood used in hotel vanities is typically hardwood plywood or another regulated composite wood product. Hardwood plywood **is regulated under EPA TSCA Title VI (40 CFR 770.10)** with an emission limit of **0.05 ppm**, which is stricter than the 0.09 ppm limit for particleboard. Plywood is chosen for vanities and humid climates because of its moisture tolerance, screw holding and structural durability, **not because it is exempt** from emission rules. Plywood vanities and other finished goods containing regulated composite wood still require TSCA Title VI compliance and labeling when supplied to the US.
+
+## 14. Guestroom ergonomic and functional details
+
+| Detail | Common project practice | Why it matters |
+| --- | --- | --- |
+| **Nightstand height** | Nightstand top about 20–30 mm below the top surface of the mattress | Guests can reach a phone, glasses or a drink from bed without lifting the arm awkwardly |
+| **Bed-base corners and edges** | Chamfered or beveled corners and edges on the bed base | Reduces shin and ankle impact when walking around the bed |
+| **Desk and minibar integration** | Desk extended to connect with the minibar or coffee station | Saves floor area and gives a continuous work and refreshment surface |
+| **Wireless charging** | Recessed wireless-charging cut-outs in the desk or nightstand top | Keeps the top clear and avoids loose charging pads |
+| **Headboard for reading** | Slightly angled upholstered headboard with higher-density foam | Supports a comfortable reading posture and keeps the foam shape longer |
+| **Twin vs zip-and-link / convertible layouts** | Twin rooms usually have flanking nightstands beside each bed; convertible or zip-and-link layouts, where two beds can be joined, often use a shared center nightstand | Nightstand count, power and USB positions and headboard width change with the layout; state the layout per room type in the room matrix |
+
+Check each detail against the approved bed height, mattress thickness and room layout. Mattress thickness changes the nightstand-to-mattress relationship, so confirm the planned mattress before fixing nightstand height.
+
+## 15. Hotel public-area FF&E selection and housekeeping operations
+
+Lock the interior design style before selecting public-area FF&E, so materials, finishes and furniture proportions follow one approved design direction.
+
+| Area | Common FF&E selection | Specification points |
+| --- | --- | --- |
+| **Lobby** | Sintered-stone tabletops paired with wood veneer and metal bases; lounge seating | Agree the interior style first; check stone edge protection, base stability and finish matching |
+| **Lounge and seating areas** | Stain-resistant performance faux leather or high-abrasion contract fabric; modular sofa configurations | State abrasion rating, cleaning method and fire requirement; modular pieces allow reconfiguration |
+| **Breakfast room and dining** | Sintered-stone or HPL tabletops | Heat, stain and frequent wipe-down durability; edge sealing; chair glides |
+| **Corridors** | Durable console or side tables and accent pieces | Size pieces to keep the required clear egress width (see [hospitality and commercial dimensions](hospitality-and-commercial-dimensions.md#3-corridors-doors-elevators-and-delivery-clearances)) |
+
+Housekeeping and maintenance:
+
+- **Removable, washable upholstery covers** allow stained or worn covers to be cleaned or replaced without replacing the whole seat, which can reduce housekeeping and replacement effort.
+- **Same-batch attic stock and spare-parts buffer:** agree spare fabric, covers, hardware, panels or complete spare pieces from the same production batch, so a single damaged component can be swapped without replacing an entire set and without visible batch color differences.
+- Record attic-stock quantities and storage responsibility in the FF&E schedule or contract.
+
+For planning dimensions of guestrooms, corridors, dining areas, lounges and meeting rooms, see [Hospitality and commercial dimensions](hospitality-and-commercial-dimensions.md).
+
+---
+
+## 16. Component-by-component value-engineering traps: durable hospitality build vs low-cost substitutions
+
+Hotel FF&E and interior joinery can look similar at handover and differ after months of guest use. The table compares a durable hospitality build with common low-cost substitutions for four components, alongside the vanity comparison in [section 13](#13-hospitality-vanity-construction-avoiding-value-engineering-failures). Differences are structural and material choices. State them in the specification, BOQ and approved sample record so quotations can be compared on the same build.
+
+| Component | Durable hospitality build | Low-cost substitution and its risk | Check at sample or inspection |
+| --- | --- | --- | --- |
+| **Guestroom acoustic entry doors** | Door leaf width at least 900 mm and height up to 2,400 mm (typically about 2,350 mm); leaf thickness 55 mm; double-rebate profile with acoustic perimeter seals on the top, both jamb sides and a threshold seal strip; tubular (hollow-core channel) particleboard acoustic core with 9 mm plywood skins and wood veneer; four heavy-duty 304 stainless-steel hinges; door viewer and security latch | Acoustic cotton core, with poorer sound insulation and warp resistance; thin or decorative composite skins; single-rebate profile, or seals only on the left and right jambs with the top seal omitted; thin hinges in 201 stainless steel, which has lower corrosion resistance than 304 | Measure leaf thickness; inspect the rebate profile and seals on all four sides including the threshold; check skin and core from a cut section or approved sample record; check hinge grade, thickness and count; confirm the acoustic rating required by the operator with a test report where specified |
+| **Wood-veneer wall panels** | 12 mm flame-retardant plywood (fire class as required by the project fire code, for example in basements and egress routes) with wood veneer and a protective melamine or matte overcoat | 9 mm non-flame-retardant panel with decorative paper applied directly; harder to keep seams plumb, level and flush; can show waviness or substrate telegraphing under grazing wall-wash lighting | Measure panel thickness; review flame-retardant documentation for the specified fire class; inspect panels under wall-wash or grazing light for waviness; check seam alignment and flushness |
+| **Bed bases and headboards** | Multi-layer plywood structural core for both bed base and headboard, which resists long-term loosening and creaking better than relying on hardware alone; optional curved or rounded upholstered lower base in the headboard fabric to reduce shin impact | Particleboard bed base that can loosen under repeated guest loads and develop squeaks or creaks over time | Identify the core material from a cut edge or sample record; check joints and fixings; load-test by sitting and shifting weight and listen for noise; check rounded base edges where specified |
+| **Nightstands** | Multi-layer plywood carcass, wood veneer with lacquered finish, sintered-stone or tempered-glass top, and stainless-steel support frame | MDF carcass with printed decorative paper and a painted mild-steel or iron frame; higher risk of chipped edges and rust in humid housekeeping environments | Identify carcass and surface materials; inspect edges and corners for chips; check frame material and coating; look for early corrosion at welds and feet |
+
+Notes:
+
+- Door sizes and fire requirements for entry doors are set by the project drawings, local code and operator standards. Confirm clear opening width separately from leaf width.
+- Flame-retardant classes differ between national standards. Name the standard and class required by the destination code instead of relying on a class letter alone.
+- Multi-layer plywood and particleboard cores are composite wood products. For US projects, hardwood plywood is regulated under EPA TSCA Title VI at 0.05 ppm and particleboard at 0.09 ppm, and finished goods require labeling.
+- Compare quotations line by line against this table and record any substitution in the quote-comparison checklist.
+
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.

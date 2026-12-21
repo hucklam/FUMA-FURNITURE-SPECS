@@ -12,7 +12,9 @@ Referencia de práctica de fábrica de FUMA Furniture para embalar mobiliario de
 4. [Rangos de planificación de carga de contenedores](#4-rangos-de-planificación-de-carga-de-contenedores)
 5. [Plazos de producción tras la aprobación de muestras](#5-plazos-de-producción-tras-la-aprobación-de-muestras)
 6. [Qué confirmar en la factura proforma o el contrato](#6-qué-confirmar-en-la-factura-proforma-o-el-contrato)
-7. [Documentos relacionados](#7-documentos-relacionados)
+7. [Embalaje FCL frente a LCL, optimización de carga y control del recuento de piezas](#7-embalaje-fcl-frente-a-lcl-optimización-de-carga-y-control-del-recuento-de-piezas)
+8. [Detalle de ingeniería, localización eléctrica y límite de alcance](#8-detalle-de-ingeniería-localización-eléctrica-y-límite-de-alcance)
+9. [Documentos relacionados](#9-documentos-relacionados)
 
 ---
 
@@ -146,12 +148,100 @@ Los plazos de producción por categoría pueden ser más cortos que los plazos d
 
 ---
 
-## 7. Documentos relacionados
+## 7. Embalaje FCL frente a LCL, optimización de carga y control del recuento de piezas
+
+### 7.1 Regla de embalaje FCL y LCL
+
+| Tipo de envío | Práctica habitual de embalaje | Motivo |
+| --- | --- | --- |
+| **FCL (contenedor completo)** | Cajas de cartón ondulado de cinco o siete capas con protección de espuma EPE, siguiendo el embalaje KD en tres capas de la sección 1 | La mercancía permanece en el mismo contenedor precintado desde la carga hasta el destino, con menos manipulaciones |
+| **LCL (carga consolidada o grupaje)** | Cajas de madera maciza conformes con ISPM 15 (tratadas térmicamente o fumigadas y marcadas), además de la protección interior de cartón y espuma | La carga LCL se consolida con mercancía de otros expedidores y se manipula, apila y vuelve a manipular en almacenes de consolidación y puntos de transbordo |
+
+Notas:
+
+- ISPM 15 se aplica a la **caja, palé o madera de estiba de madera maciza**, no a las cajas de cartón ondulado. Confirme los requisitos y el marcado ISPM 15 del país de destino.
+- **Holgura de base para carretilla elevadora:** las cajas pesadas y las piezas sobredimensionadas deben tener una base elevada o travesaños, normalmente con holgura suficiente para las horquillas, de modo que puedan levantarse sin dañar el fondo de la caja ni el producto.
+- Marque las cajas de madera con el centro de gravedad, los puntos de izado, los límites de apilado y "este lado arriba" cuando proceda.
+
+### 7.2 Aprovechamiento del volumen del contenedor y optimización de carga
+
+- El mobiliario suele **agotar el volumen** mucho antes de alcanzar el límite de carga útil del contenedor. La carga útil de un 40HQ suele rondar las 26–28 toneladas métricas según la clasificación del contenedor, pero los límites de peso en carretera del destino suelen ser menores, a veces de unas 22 toneladas métricas. Compruebe tanto el volumen como el peso.
+- La **carga manual** suele alcanzar aproximadamente el 85%–88% del volumen útil del contenedor. Los **planos de carga planificados con software** suelen llegar aproximadamente al 92%–95% o más. Son observaciones de planificación, no garantías; el aprovechamiento real depende del tamaño de las cajas, la distribución del peso y los límites de apilado.
+- En pedidos grandes de proyecto, se recomienda que el comprador y la fábrica **aprueben previamente un plan de carga del contenedor** antes de cargar.
+- Complete los **cálculos de CBM y peso antes de firmar la orden de compra**, a partir de las dimensiones finales de las cajas, para que el número de contenedores y el presupuesto de flete sean realistas.
+
+### 7.3 Tiempos habituales de carga de contenedores
+
+| Tipo de carga | Tiempo habitual de carga por contenedor | Supervisión |
+| --- | --- | --- |
+| Paneles KD en embalaje plano | unas 4–6 horas | Se recomienda supervisión de carga |
+| Sofás tapizados y otros artículos montados voluminosos | unas 8–10 horas | Se recomienda supervisión de carga dedicada |
+
+El tiempo de carga varía según el número de cajas, la manipulación de cajas de madera, el acceso al contenedor y el clima. Prevea tiempo para la supervisión de carga, las fotos y el registro del precinto.
+
+### 7.4 Verificación digital del recuento de piezas
+
+- Aplique **etiquetas de código de barras o QR** a paneles, cajas y kits de herrajes, vinculadas al pedido y a la habitación o unidad en el sistema ERP de la fábrica.
+- **Escanee durante el embalaje** para confirmar que todas las piezas de un conjunto están embaladas. Así puede detectarse, por ejemplo, 1 panel faltante en un conjunto de 100 piezas de una habitación o unidad **antes de precintar el contenedor**.
+- Concilie los registros de escaneo con la lista de embalaje e incluya la lista de embalaje con referencias de habitación o unidad en los documentos de embarque.
+
+---
+
+## 8. Detalle de ingeniería, localización eléctrica y límite de alcance
+
+### 8.1 Flujo de detalle de planos de taller
+
+1. El cliente o el arquitecto entrega planos, el programa de FF&E, las referencias de acabado y las dimensiones de obra.
+2. La fábrica prepara los planos de taller y, tras su aprobación, las listas de corte, las listas de herrajes y las posiciones de taladrado.
+3. El detalle dimensional se mantiene normalmente con una tolerancia de aproximadamente **±1–3 mm**, confirmada en los planos de taller aprobados y mediante medición en la inspección.
+4. Se aprueba una **habitación modelo o muestra antes de la producción en serie**. Los cambios posteriores a la aprobación pueden afectar al plazo y al costo.
+
+### 8.2 Cumplimiento eléctrico del país de destino
+
+Las tiras LED integradas, los drivers o transformadores de alimentación y los enchufes de escritorio o mesita deben corresponder al país de destino:
+
+- Tensión y frecuencia de suministro
+- Tipo de enchufe y toma
+- Certificación o marcado exigido, como UL, CE o la norma nacional aplicable
+- Interfaces de cableado, interruptores y regulación mostradas en los planos de taller
+
+Indique el país de destino en la RFQ para que los componentes eléctricos puedan adquirirse y comprobarse antes de la producción.
+
+### 8.3 Ajuste de materiales para climas húmedos
+
+Para destinos húmedos, como el Sudeste Asiático y las regiones tropicales costeras, considere sustituir los cuerpos de tablero de partículas en zonas expuestas a la humedad por contrachapado multicapa, y selle todos los cantos, cortes y taladros. El contrachapado también debe cumplir los requisitos de emisión del destino; para EE. UU., el contrachapado de madera dura está regulado por EPA TSCA Title VI a 0,05 ppm y requiere etiquetado.
+
+### 8.4 Apoyo a la instalación en el extranjero
+
+- Proporcione **planos de montaje ilustrados tornillo a tornillo** con listas de herrajes y secuencias de pasos.
+- Proporcione **vídeos de instalación paso a paso** pensados para equipos de obra no especializados, cuando se acuerde.
+- Planifique **soporte técnico entre husos horarios**, con contactos designados y plazos de respuesta acordados.
+- Etiquete cajas y piezas por edificio, planta, habitación y artículo para que los equipos de obra puedan montar sin abrir todas las cajas.
+
+### 8.5 Límite de alcance directo de fábrica
+
+| Etapa | Responsabilidad |
+| --- | --- |
+| Detalle de planos de taller a partir de los planos del cliente o arquitecto | Fábrica |
+| Producción de muestra o habitación modelo y apoyo a la aprobación | Fábrica, con aprobación del comprador |
+| Producción en serie | Fábrica |
+| QC de fábrica previo al embarque del 100% (inspección interna; inspección de terceros si se acuerda) | Fábrica; comprador o inspector externo según lo acordado |
+| Embalaje de exportación y embalaje en cajas de madera ISPM 15 cuando se requiera | Fábrica |
+| Carga del contenedor, FOB o CIF según contrato | Fábrica, bajo el Incoterm acordado |
+| Flete marítimo, despacho de aduanas y entrega en destino | Según lo contratado bajo el Incoterm acordado |
+| Instalación en obra | Contratista local o agente de proyecto del comprador |
+
+La fábrica apoya la instalación con planos, vídeos y soporte técnico remoto, pero la instalación en obra la realiza el contratista local o el agente de proyecto del comprador, salvo que se firme un acuerdo de instalación aparte.
+
+---
+
+## 9. Documentos relacionados
 
 - [Guía de QC previo al embarque y carga](pre-shipment-qc-and-loading-guide.md)
 - [Lista de verificación de QC previo al embarque (CSV, en inglés)](../../../qa-and-logistics/pre-shipment-qc-checklist.csv)
 - [Puestos de trabajo y mamparas de oficina](../specs-by-sector/office-workstations-and-partitions.md)
 - [FF&E de habitaciones y lobby de hotel](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md)
 - [Aulas y dormitorios escolares](../specs-by-sector/school-classroom-and-dormitory.md)
+- [Dimensiones hoteleras y comerciales](../specs-by-sector/hospitality-and-commercial-dimensions.md)
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.1.
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.
