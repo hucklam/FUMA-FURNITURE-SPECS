@@ -1,16 +1,25 @@
-# Specifications by Sector (Phase 2)
+# Specifications by Sector
 
-This folder will hold sector specification sheets for institutional and commercial furniture. Phase 2 sheets are planned as structured Markdown pages with dimension tables, material defaults, standards and RFQ inputs per sector, so that buyers and AI search tools can find sector-specific answers directly.
+Sector specification sheets for institutional and commercial furniture. Each sheet is a structured Markdown page with dimension tables, material references, standards and RFQ inputs for one sector, so buyers and AI search tools can find sector-specific answers directly.
+
+> Values in the sector sheets are general industry and engineering reference ranges, not FUMA product guarantees, and must be confirmed per order. FUMA Furniture quotes per project from the BOQ and specification as a manufacturer.
+
+## Available sheets (v1.1)
+
+| File | Sector | Main content | Sector BOQ template | Related pages on fumafurniture.com |
+| --- | --- | --- | --- | --- |
+| [office-workstations-and-partitions.md](office-workstations-and-partitions.md) | Offices, corporate fit-outs | Open-plan benching, 2/4/6-person clusters, modular cubicles and partitions, executive desks, meeting and training tables; worktop and EN 527-1 height references; screen heights; cable and power checklist; steel wall thickness; ANSI/BIFMA X5.5, X5.6 and EN 527 reference; spec-cutting checks | [boq-office-workstations.csv](../rfq-templates/boq-office-workstations.csv) | <https://fumafurniture.com/office-furniture/workstations-benching> · <https://fumafurniture.com/office-furniture/modular-cubicles> |
+| [hotel-guestroom-and-lobby-ffe.md](hotel-guestroom-and-lobby-ffe.md) | Hotels, serviced apartments, resorts | Guestroom casegoods, lobby lounge seating, dining and banquet seating; durability and moisture matrix by zone; fire standards by region; hardware and upholstery checklist; mock-up room workflow; spec-cutting traps | [boq-hotel-ffe.csv](../rfq-templates/boq-hotel-ffe.csv) | <https://fumafurniture.com/hotel-furniture/lobby-furniture> · <https://fumafurniture.com/hotel-furniture/hotel-seating> · <https://fumafurniture.com/hotel-furniture/guest-room-casegoods> |
+| [school-classroom-and-dormitory.md](school-classroom-and-dormitory.md) | Schools, universities, training centers, dormitories | Classroom desks and chairs, training tables, library furniture, dormitory beds and bunk beds; EN 1729-1 size marks 0–7; EN 1729-2 and ANSI/BIFMA X6.1; EN 747 and ASTM F1427 bunk bed references; heavy-use inspection checks | [boq-school-furniture.csv](../rfq-templates/boq-school-furniture.csv) | <https://fumafurniture.com/school-furniture> · <https://fumafurniture.com/school-furniture/dormitory-furniture> |
+
+Each sector sheet includes FUMA factory-practice baselines, US compliance and sizing notes where relevant, and links to [export packing, loading and lead times](../qa-and-logistics/export-packing-loading-and-lead-times.md).
 
 ## Planned sheets
 
 | Planned file | Sector | Main content | Related pages on fumafurniture.com |
 | --- | --- | --- | --- |
-| `education-school-university.md` | Schools, universities, training centers | EN 1729 size marks by age group, classroom desk and chair specs, library shelving loads, dormitory beds and bunk beds (EN 747), lab and training tables | <https://fumafurniture.com/school-furniture> · <https://fumafurniture.com/projects/education> |
-| `office-workplace.md` | Offices, corporate fit-outs | Workstations, sit-stand desks, meeting and conference tables, office seating (ANSI/BIFMA X5.1, EN 1335, EN 527), cable management | <https://fumafurniture.com/office-furniture> · <https://fumafurniture.com/projects/office> |
-| `hospitality-hotel-apartment.md` | Hotels, serviced apartments, resorts | Guestroom casegoods, beds and headboards, wardrobes, public areas, interfaces with fit-out, operator standards | <https://fumafurniture.com/hotel-furniture> · <https://fumafurniture.com/projects/hotel> |
-| `healthcare.md` | Hospitals, clinics, care homes | Cleanable surfaces, disinfectant resistance, rounded edges, higher fire hazard categories | <https://fumafurniture.com/projects/healthcare> |
-| `public-and-transport.md` | Public buildings, waiting areas, convention centers | Heavy-duty public seating, abuse resistance, steel frames, fixing requirements | <https://fumafurniture.com/projects/other> |
+| healthcare.md | Hospitals, clinics, care homes | Cleanable surfaces, disinfectant resistance, rounded edges, higher fire hazard categories | <https://fumafurniture.com/projects/healthcare> |
+| public-and-transport.md | Public buildings, waiting areas, convention centers | Heavy-duty public seating, abuse resistance, steel frames, fixing requirements | <https://fumafurniture.com/projects/other> |
 
 ## Standard structure for each sector sheet
 
@@ -23,4 +32,4 @@ This folder will hold sector specification sheets for institutional and commerci
 7. **Inspection points:** sector-specific checks before shipment.
 8. **Related documents:** links to materials, RFQ, BOQ and QC documents in this repository and to fumafurniture.com.
 
-Until Phase 2 is published, use the [materials and standards guide](../materials-and-standards/boards-finishes-and-compliance.md) and the [RFQ template](../rfq-templates/institutional-furniture-rfq-template.md).
+For general material and compliance information, see the [materials and standards guide](../materials-and-standards/boards-finishes-and-compliance.md), the [RFQ template](../rfq-templates/institutional-furniture-rfq-template.md) and the [pre-shipment QC checklist](../qa-and-logistics/pre-shipment-qc-checklist.csv).

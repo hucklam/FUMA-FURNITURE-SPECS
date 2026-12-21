@@ -1,0 +1,157 @@
+# Embalaje de exportación, carga de contenedores y plazos para mobiliario de proyecto
+
+Referencia de práctica de fábrica de FUMA Furniture para embalar mobiliario de proyecto desmontable (KD) para exportación, elegir entre envío KD, semi-KD y montado, planificar la carga de contenedores 20GP y 40HQ y planificar los plazos de producción tras la aprobación de muestras.
+
+> Todas las cifras de este documento son **rangos de planificación de ingeniería** basados en la práctica habitual del clúster de fabricación de mobiliario de Guangdong y en la orientación de proyecto publicada por FUMA. No son garantías. Los tamaños de cartón, las cantidades de carga y los plazos se confirman por pedido a partir de los planos de taller aprobados, el BOM final y las dimensiones reales de los cartones. FUMA Furniture cotiza por proyecto como fabricante, no a partir de una lista de precios.
+
+**Contenido**
+
+1. [Embalaje KD de exportación en tres capas](#1-embalaje-kd-de-exportación-en-tres-capas)
+2. [Humedad, herrajes, manuales y marcas de embarque](#2-humedad-herrajes-manuales-y-marcas-de-embarque)
+3. [KD frente a semi-KD frente a montado: matriz de decisión](#3-kd-frente-a-semi-kd-frente-a-montado-matriz-de-decisión)
+4. [Rangos de planificación de carga de contenedores](#4-rangos-de-planificación-de-carga-de-contenedores)
+5. [Plazos de producción tras la aprobación de muestras](#5-plazos-de-producción-tras-la-aprobación-de-muestras)
+6. [Qué confirmar en la factura proforma o el contrato](#6-qué-confirmar-en-la-factura-proforma-o-el-contrato)
+7. [Documentos relacionados](#7-documentos-relacionados)
+
+---
+
+## 1. Embalaje KD de exportación en tres capas
+
+El mobiliario flat-pack de exportación se protege en tres capas: la superficie del panel, las esquinas y cantos, y el cartón exterior. Los espesores siguientes son práctica habitual de embalaje de exportación, no normas obligatorias. El embalaje final se define según el peso del producto, el material del canto y las comprobaciones de caída o apilado del cartón embalado.
+
+| Capa | Práctica habitual | Mejora / notas |
+| --- | --- | --- |
+| **1. Superficie del panel** | Cada panel envuelto en bolsa de PE o film protector antiarañazos; lámina de espuma EPE o plástico de burbujas en caras acabadas, normalmente de unos 3–10 mm | Separe las caras acabadas que se tocan; proteja chapa y superficies de alto brillo con intercalado suave |
+| **2. Esquinas y cantos** | Cantoneras moldeadas de EPE: unos 15 mm para productos de menos de 10 kg, unos 20 mm para 10–25 kg, unos 30 mm por encima de 25 kg | Cantoneras más gruesas en las esquinas más expuestas; protectores de canto de nido de abeja o de cartón para paneles grandes; bastidores o cajas de madera para paneles pesados, vidrio o superficies de piedra |
+| **3. Cartón exterior** | Cartón corrugado de cinco capas (doble pared, canal AB) para mobiliario de panel mediano | Cartón corrugado de siete capas (triple pared), panel de nido de abeja o cajas de madera para artículos pesados, apilado alto o superficies largas de piedra |
+
+Comprobaciones de embalaje:
+
+- Las cantoneras deben ajustarse a la pared del cartón y formar un apoyo continuo; más grueso no siempre es mejor si la cantonera no encaja.
+- Las patas y estructuras de acero deben agruparse por separado o separarse de los paneles para que el acero no presione los cantos.
+- Herrajes, tornillos y fijaciones se embolsan, etiquetan y fijan dentro del cartón, a menudo en una caja interior separada.
+- Registre el método de embalaje aprobado junto con la muestra aprobada para poder comprobar el embalaje de serie frente a él.
+- Los ensayos de transporte (por ejemplo, procedimientos ISTA) se utilizan cuando el comprador los especifica.
+
+### Embalaje de madera e ISPM 15
+
+El marcado de tratamiento térmico o fumigación ISPM 15 se aplica al **embalaje de madera maciza**, como palés, cajas y bastidores de madera. No se aplica a los cartones flat-pack de cartón corrugado. Si se usa embalaje de madera, confirme los requisitos ISPM 15 del país de destino.
+
+---
+
+## 2. Humedad, herrajes, manuales y marcas de embarque
+
+| Control | Práctica habitual | Por qué importa |
+| --- | --- | --- |
+| Protección contra la humedad | Bolsa de PE alrededor de paneles o cartones; bolsas desecantes dentro de los cartones cuando se requiera | El transporte marítimo expone los cartones a cambios de humedad; los cantos hinchados y el moho son reclamaciones habituales |
+| Kits de herrajes | Completos, embolsados, etiquetados por código de artículo; tornillos de fijación incluidos | La falta de herrajes detiene la instalación en obra |
+| Manual de montaje | Manual de montaje en inglés (o en el idioma de destino) con planos, lista de herrajes y secuencia de pasos | Los equipos de obra montan el mobiliario KD sin apoyo de fábrica |
+| Marcas de embarque | Proyecto, edificio/planta, habitación o zona, código de artículo, número de cartón (x de y), peso bruto/neto, dimensiones, marcas de manipulación, país de origen | Permite clasificar por habitación sin abrir cartones |
+| Datos del cartón | Largo x ancho x alto del cartón, peso bruto, piezas por cartón, cartones por juego | Necesarios para el plan de carga y la reserva de flete |
+| Repuestos | Herrajes, frentes, tela o materiales de retoque de repuesto si se acuerdan (a menudo se habla de un pequeño porcentaje, por ejemplo 3–5%) | Permite reparaciones posteriores con acabados coincidentes |
+
+---
+
+## 3. KD frente a semi-KD frente a montado: matriz de decisión
+
+| Forma de envío | Categorías típicas | Motivo y límites |
+| --- | --- | --- |
+| **KD (desmontado, flat-pack)** | Puestos con pantallas, cubículos, estructuras de escritorio de acero y panel; armarios, mesitas de noche, escritorios, portaequipajes, muebles de TV y de minibar de hotel de panel; pupitres y sillas de estudiante; literas y camas altas de acero | Los paneles se apilan planos, las estructuras se agrupan, los herrajes van aparte; reduce notablemente el volumen. Habitual en pedidos de exportación |
+| **Semi-KD** | Sillas operativas de oficina (asiento, respaldo, mecanismo, pistón y base embalados por separado); algunas camas y taburetes tapizados con patas desmontables; algunos módulos de sofá | Equilibrio entre volumen y esfuerzo de montaje; el montaje en obra solo requiere pocas conexiones |
+| **Montado** | Pupitres y sillas de estudiante totalmente soldados; sofás tapizados; colchones; cabeceros totalmente tapizados; encimeras de piedra o piedra sinterizada con lavabo; piezas grandes fijas chapadas | Proteger la tapicería acabada y las piezas grandes terminadas puede importar más que el volumen; el desmontaje puede aumentar el riesgo de daños |
+
+Factores de decisión:
+
+- **Categoría y construcción:** los productos de panel y estructura de acero se prestan al KD; los productos soldados o totalmente tapizados suelen enviarse montados.
+- **Capacidad de instalación en destino:** el KD requiere mano de obra de montaje en obra, herramientas e instrucciones. Donde la mano de obra local de instalación es cara o limitada, puede preferirse el envío semi-KD o montado para algunos artículos.
+- **Tránsito y manipulación:** rutas más largas y más manipulaciones aumentan la importancia de la protección de esquinas y la resistencia del cartón.
+- **Equipo de instalación del proyecto:** los proyectos de hotel y escuela con equipos de instalación designados suelen aceptar KD si el etiquetado por habitación es claro.
+- **Efecto en el volumen:** el embalaje KD puede aumentar la carga por contenedor frente al embalaje montado; una referencia del sector cita alrededor de un 25–30% más de unidades, pero el efecto varía por categoría. Confirme con la lista de embalaje.
+
+No existe una proporción KD única para todo el mobiliario. Pida una lista de embalaje por SKU que indique KD, semi-KD o montado, dimensiones de cartón y peso bruto antes de reservar contenedores.
+
+---
+
+## 4. Rangos de planificación de carga de contenedores
+
+### 4.1 Volumen útil del contenedor
+
+| Contenedor | Volumen interno aprox. | Volumen práctico de carga de cartones usado para planificar |
+| --- | --- | --- |
+| 20GP | unos 33 m³ | unos 26–28 m³ |
+| 40HQ | unos 76 m³ | unos 66–68 m³ (los planes conservadores pueden usar unos 60–65 m³) |
+
+Estos valores coinciden con la [guía de QC previo al embarque y carga](pre-shipment-qc-and-loading-guide.md). El volumen práctico es menor que el interno por la forma de los cartones, los huecos, los palés y el patrón de carga.
+
+### 4.2 Rangos de planificación por categoría
+
+> Solo rangos de planificación. La "unidad" se define en la tabla. Las cantidades reales dependen del tamaño del producto, las pantallas, el espesor del embalaje y el patrón de carga. Confirme con las dimensiones de cartón y un plan de carga.
+
+| Categoría | Definición de unidad | CBM embalado por unidad (rango implícito) | Unidades por 20GP | Unidades por 40HQ |
+| --- | --- | --- | --- | --- |
+| Puesto de trabajo de oficina, KD, con pantallas | Un puesto (no un grupo) | unos 0.24–0.37 | unos 70–115 puestos | unos 180–280 puestos |
+| Grupo de puestos de 4 personas, KD | Un grupo de 4 puestos | unos 0.95–1.5 | unos 17–29 grupos | unos 45–70 grupos |
+| Solo mobiliario de madera de habitación de hotel (base de cama, cabecero, mesitas, armario, escritorio, portaequipajes) | Un juego de habitación | unos 3.0–4.5 | unas 6–9 habitaciones | unas 15–22 habitaciones |
+| FF&E completo de habitación de hotel (incluidos colchones, tapizados y otros artículos de la habitación) | Un juego de habitación | unos 4.7–6.8 | unas 4–6 habitaciones | unas 10–14 habitaciones |
+| Juego de pupitre y silla de estudiante, KD | Un pupitre individual + una silla | unos 0.11–0.17 | unos 150–250 juegos | unos 400–600 juegos |
+| Litera de dormitorio, KD | Una litera | unos 0.25–0.45 | unas 58–110 camas | unas 145–260 camas |
+
+Comprobación aritmética: unidades por contenedor = volumen útil ÷ CBM embalado por unidad. Por ejemplo, 66–68 m³ ÷ 0.24–0.37 m³ da unos 180–280 puestos por 40HQ, y 26–28 m³ ÷ 0.24–0.37 m³ da unos 70–115 puestos por 20GP.
+
+Notas:
+
+- Los puestos pesados en L, las pantallas altas, las cajoneras móviles o las pantallas de vidrio pueden reducir la carga de puestos a unos 150–180 puestos por 40HQ; las unidades pequeñas sin pantallas pueden cargar más.
+- El número de habitaciones de hotel varía según el tipo de habitación, los armarios altos y si se incluyen camas y colchones. Indique el alcance de la habitación al pedir una estimación de carga.
+- Los juegos ligeros fijos de pupitre y silla pueden llegar a unos 500–700 juegos por 40HQ; los juegos regulables en altura o más pesados cargan menos. Trate con cautela las cifras muy altas.
+- El volumen y el peso limitan la carga. Los límites de peso en carretera en destino y el mobiliario escolar pesado de estructura de acero pueden limitar la carga antes que el volumen.
+- Para reservar, solicite por SKU: dimensiones del cartón, peso bruto y neto, piezas por cartón, cartones por juego y límites de apilado.
+
+---
+
+## 5. Plazos de producción tras la aprobación de muestras
+
+El plazo comienza cuando la muestra aprobada, los planos de taller, los acabados y los herrajes están confirmados y se ha recibido el depósito. El transporte marítimo, el despacho de aduanas y la entrega en destino son adicionales.
+
+| Categoría / pedido | Referencia de producción (días) | Margen sugerido (días) | Plazo de planificación sin flete (días) |
+| --- | --- | --- | --- |
+| Puestos de trabajo de oficina, estándar o con personalización ligera | 15–25 (especificaciones complejas 25–35) | 5–10 (personalizado 7–15) | unos 25–40 (personalizado complejo 35–50) |
+| Pupitres y sillas de estudiante | 15–30 | 7–15 (límite superior antes de los picos de inicio de curso y antes del Año Nuevo chino) | unos 30–45 |
+| Literas / camas altas de acero para dormitorio | 25–35 | 7–10 | unos 35–45 |
+| Mobiliario de madera de hotel, proyecto estándar | 35–45 | 10–20 | unos 45–60 |
+| Habitación de hotel completa, habitación modelo, varios materiales y rondas de aprobación | 45–60 | 10–20 | unos 60–80 o más |
+
+Referencia de plazos de proyecto publicada por FUMA según la escala del pedido (producción más margen, sin transporte marítimo ni aduanas):
+
+| Escala del pedido | Producción | Margen | Rango total de planificación |
+| --- | --- | --- | --- |
+| Pedido pequeño, menos de un contenedor de 20 ft | 30–45 días | +10–15 días | 40–60 días |
+| Alrededor de un contenedor de 20 ft | 45–60 días | +15–20 días | 60–80 días |
+| Contenedor de 40 ft / proyecto completo | 60–90 días | +20–30 días | 80–120 días |
+
+Los plazos de producción por categoría pueden ser más cortos que los plazos de proyecto completo, porque los proyectos combinan categorías, aprobaciones, habitaciones modelo, inspección y embalaje. No considere un plazo corto de producción de fábrica como el plazo de entrega en destino. Los márgenes cubren retrasos de proveedores, reprocesos, inspección, temporadas altas y el Año Nuevo chino.
+
+---
+
+## 6. Qué confirmar en la factura proforma o el contrato
+
+- Condición de inicio del plazo: depósito recibido y muestra aprobada, planos, muestras de acabado y herrajes firmados
+- Días de producción y días de margen
+- Forma de embalaje por SKU (KD, semi-KD, montado), especificación del cartón y protección
+- Quién organiza y paga el flete marítimo, el seguro y el despacho de aduanas
+- Dimensiones de cartón, peso bruto y plan de carga basados en el BOM final
+- Temporada alta, Año Nuevo chino y calendario de inspección
+- Proporción de repuestos, si se acuerda
+- Marcas de embarque y etiquetado por edificio, planta y habitación
+
+---
+
+## 7. Documentos relacionados
+
+- [Guía de QC previo al embarque y carga](pre-shipment-qc-and-loading-guide.md)
+- [Lista de verificación de QC previo al embarque (CSV, en inglés)](../../../qa-and-logistics/pre-shipment-qc-checklist.csv)
+- [Puestos de trabajo y mamparas de oficina](../specs-by-sector/office-workstations-and-partitions.md)
+- [FF&E de habitaciones y lobby de hotel](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md)
+- [Aulas y dormitorios escolares](../specs-by-sector/school-classroom-and-dormitory.md)
+
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.1.

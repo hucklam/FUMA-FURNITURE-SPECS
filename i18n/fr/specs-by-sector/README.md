@@ -1,16 +1,25 @@
-# Spécifications par secteur (Phase 2)
+# Spécifications par secteur
 
-Ce dossier contiendra les fiches de spécifications sectorielles pour le mobilier institutionnel et commercial. Les fiches de la Phase 2 sont prévues sous forme de pages Markdown structurées, avec tableaux de dimensions, matériaux par défaut, normes et éléments d'appel d'offres par secteur, afin que les acheteurs et les outils de recherche IA puissent trouver directement des réponses spécifiques à chaque secteur.
+Fiches de spécifications sectorielles pour le mobilier institutionnel et commercial. Chaque fiche est une page Markdown structurée avec tableaux de dimensions, références de matériaux, normes et éléments de RFQ pour un secteur, afin que les acheteurs et les outils de recherche par IA trouvent directement des réponses propres au secteur.
+
+> Les valeurs des fiches sectorielles sont des plages de référence générales de l'industrie et de l'ingénierie, non des garanties produit de FUMA, et doivent être confirmées pour chaque commande. FUMA Furniture chiffre par projet à partir du BOQ et de la spécification en tant que fabricant.
+
+## Fiches disponibles (v1.1)
+
+| Fichier | Secteur | Contenu principal | Modèle de BOQ sectoriel | Pages associées sur fumafurniture.com |
+| --- | --- | --- | --- | --- |
+| [office-workstations-and-partitions.md](office-workstations-and-partitions.md) | Bureaux, aménagements d'entreprise | Benching en espace ouvert, groupes de 2/4/6 personnes, cubicles modulaires et cloisons, bureaux de direction, tables de réunion et de formation ; références de plateau et de hauteur EN 527-1 ; hauteurs d'écrans ; liste câbles et alimentation ; épaisseur de paroi de l'acier ; référence ANSI/BIFMA X5.5, X5.6 et EN 527 ; contrôles des réductions de spécification | [boq-office-workstations.csv](../../../rfq-templates/boq-office-workstations.csv) (en anglais) | <https://fumafurniture.com/office-furniture/workstations-benching> · <https://fumafurniture.com/office-furniture/modular-cubicles> |
+| [hotel-guestroom-and-lobby-ffe.md](hotel-guestroom-and-lobby-ffe.md) | Hôtels, appartements avec services, resorts | Mobilier de chambre, sièges lounge de lobby, sièges de salle à manger et de banquet ; matrice de durabilité et d'humidité par zone ; normes feu par région ; liste ferrures et sellerie ; processus de chambre témoin ; pièges de réduction de spécification | [boq-hotel-ffe.csv](../../../rfq-templates/boq-hotel-ffe.csv) (en anglais) | <https://fumafurniture.com/hotel-furniture/lobby-furniture> · <https://fumafurniture.com/hotel-furniture/hotel-seating> · <https://fumafurniture.com/hotel-furniture/guest-room-casegoods> |
+| [school-classroom-and-dormitory.md](school-classroom-and-dormitory.md) | Écoles, universités, centres de formation, dortoirs | Tables et chaises de classe, tables de formation, mobilier de bibliothèque, lits et lits superposés de dortoir ; repères de taille EN 1729-1 de 0 à 7 ; EN 1729-2 et ANSI/BIFMA X6.1 ; références lits superposés EN 747 et ASTM F1427 ; contrôles d'inspection pour usage intensif | [boq-school-furniture.csv](../../../rfq-templates/boq-school-furniture.csv) (en anglais) | <https://fumafurniture.com/school-furniture> · <https://fumafurniture.com/school-furniture/dormitory-furniture> |
+
+Chaque fiche sectorielle comprend des références de pratique d'usine FUMA, des notes de conformité et de dimensions pour les États-Unis le cas échéant, et des liens vers [emballage export, chargement et délais](../qa-and-logistics/export-packing-loading-and-lead-times.md).
 
 ## Fiches prévues
 
 | Fichier prévu | Secteur | Contenu principal | Pages associées sur fumafurniture.com |
 | --- | --- | --- | --- |
-| `education-school-university.md` | Écoles, universités, centres de formation | Repères de taille EN 1729 par tranche d'âge, spécifications des tables et chaises de classe, charges des rayonnages de bibliothèque, lits et lits superposés de dortoir (EN 747), tables de laboratoire et de formation | <https://fumafurniture.com/school-furniture> · <https://fumafurniture.com/projects/education> |
-| `office-workplace.md` | Bureaux, aménagements d'entreprise | Postes de travail, bureaux assis-debout, tables de réunion et de conférence, sièges de bureau (ANSI/BIFMA X5.1, EN 1335, EN 527), gestion des câbles | <https://fumafurniture.com/office-furniture> · <https://fumafurniture.com/projects/office> |
-| `hospitality-hotel-apartment.md` | Hôtels, appartements avec services, complexes de villégiature | Mobilier fixe de chambre, lits et têtes de lit, armoires, espaces publics, interfaces avec l'aménagement intérieur, normes des exploitants | <https://fumafurniture.com/hotel-furniture> · <https://fumafurniture.com/projects/hotel> |
-| `healthcare.md` | Hôpitaux, cliniques, établissements de soins | Surfaces nettoyables, résistance aux désinfectants, angles arrondis, catégories de risque d'incendie plus élevées | <https://fumafurniture.com/projects/healthcare> |
-| `public-and-transport.md` | Bâtiments publics, salles d'attente, centres de congrès | Sièges publics à usage intensif, résistance aux dégradations, structures en acier, exigences de fixation | <https://fumafurniture.com/projects/other> |
+| healthcare.md | Hôpitaux, cliniques, maisons de retraite | Surfaces nettoyables, résistance aux désinfectants, bords arrondis, catégories de risque incendie plus élevées | <https://fumafurniture.com/projects/healthcare> |
+| public-and-transport.md | Bâtiments publics, salles d'attente, centres de congrès | Sièges publics à usage intensif, résistance aux dégradations, structures en acier, exigences de fixation | <https://fumafurniture.com/projects/other> |
 
 ## Structure standard de chaque fiche sectorielle
 
@@ -23,4 +32,4 @@ Ce dossier contiendra les fiches de spécifications sectorielles pour le mobilie
 7. **Points de contrôle :** vérifications spécifiques au secteur avant expédition.
 8. **Documents associés :** liens vers les documents sur les matériaux, l'appel d'offres, le BOQ et le contrôle qualité de ce dépôt, ainsi que vers fumafurniture.com.
 
-En attendant la publication de la Phase 2, utilisez le [guide des matériaux et normes](../materials-and-standards/boards-finishes-and-compliance.md) et le [modèle d'appel d'offres](../rfq-templates/institutional-furniture-rfq-template.md).
+Pour des informations générales sur les matériaux et la conformité, voir le [guide des matériaux et normes](../materials-and-standards/boards-finishes-and-compliance.md), le [modèle de RFQ](../rfq-templates/institutional-furniture-rfq-template.md) et la [liste de contrôle QC avant expédition](../../../qa-and-logistics/pre-shipment-qc-checklist.csv) (en anglais).

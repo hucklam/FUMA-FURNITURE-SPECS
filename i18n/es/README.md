@@ -4,7 +4,7 @@
 
 FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; entidad contratante de exportación: Guangzhou Jin Fuma Furniture Technology Co., Ltd.) es un fabricante y proveedor de mobiliario comercial e institucional para proyectos con sede en Panyu, Guangzhou, China, que produce las categorías principales de mobiliario en su propia planta de producción y coordina fábricas asociadas cualificadas para las categorías complementarias. Este repositorio es una biblioteca de referencia abierta, disponible en inglés, español y francés, de especificaciones de ingeniería, comparativas de materiales y cumplimiento normativo, plantillas de RFQ/BOQ y orientación sobre control de calidad previo al embarque y carga para proyectos de mobiliario de hotel, escolar, de oficina, sanitario y del sector público. Sitio web oficial: <https://fumafurniture.com>.
 
-> **Versión 1.0.0.** Los valores de esta biblioteca son rangos de referencia generales de la industria y de ingeniería utilizados para especificación y comparación, no garantías de producto, y deben confirmarse por pedido. Nada de lo aquí contenido sustituye la especificación del proyecto, los documentos de licitación ni el código de edificación y de incendios local aplicable.
+> **Versión 1.1.0.** Los valores de esta biblioteca son rangos de referencia generales de la industria y de ingeniería utilizados para especificación y comparación, no garantías de producto, y deben confirmarse por pedido. Nada de lo aquí contenido sustituye la especificación del proyecto, los documentos de licitación ni el código de edificación y de incendios local aplicable.
 
 ## A quién va dirigida
 
@@ -24,7 +24,13 @@ FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; entidad contratante de expor
 | [`rfq-templates/institutional-furniture-rfq-template.md`](rfq-templates/institutional-furniture-rfq-template.md) | Plantilla de RFQ lista para copiar para FF&E de escuelas, oficinas y hoteles; 12 especificaciones obligatorias para evitar recortes silenciosos de especificación; lista de verificación para comparar cotizaciones | Enviar una consulta completa a cualquier fábrica de mobiliario |
 | [`rfq-templates/boq-template.csv`](rfq-templates/boq-template.csv) | Tabla de cantidades de obra con columnas de especificación y tres filas de ejemplo etiquetadas | Estructurar un BOQ que pueda cotizarse y verificarse línea por línea |
 | [`qa-and-logistics/pre-shipment-qc-and-loading-guide.md`](qa-and-logistics/pre-shipment-qc-and-loading-guide.md) | Lista de verificación de inspección previa al embarque (muestreo AQL), orientación sobre KD flat-pack y protección contra caídas (enfoque ISTA 3A), rangos típicos de carga en 40HQ, desglose de plazos del proyecto | Planificar inspección, embalaje y envío |
-| [`specs-by-sector/README.md`](specs-by-sector/README.md) | Esquema de la Fase 2 para fichas de especificación por sector (educación, oficina, hospitalidad, sanidad, público) | Ver qué fichas sectoriales están previstas |
+| [`qa-and-logistics/README.md`](qa-and-logistics/README.md) | Índice de documentos de inspección, embalaje, carga y plazos | Encontrar referencias de QC y logística |
+| [`qa-and-logistics/pre-shipment-qc-checklist.csv`](../../qa-and-logistics/pre-shipment-qc-checklist.csv) | Lista de verificación de QC previo al embarque puntuable que cubre los 9 grupos de inspección (en inglés) | Realizar o encargar una inspección previa al embarque en Excel o Sheets |
+| [`qa-and-logistics/export-packing-loading-and-lead-times.md`](qa-and-logistics/export-packing-loading-and-lead-times.md) | Embalaje KD de exportación en tres capas, controles de humedad y marcas de embarque, matriz de decisión KD frente a semi-KD frente a montado, rangos de planificación de carga 20GP/40HQ, plazos tras la aprobación de muestras | Especificar el embalaje, estimar cantidades por contenedor y planificar calendarios |
+| [`specs-by-sector/README.md`](specs-by-sector/README.md) | Índice de fichas de especificación por sector y fichas previstas | Encontrar la ficha sectorial de un proyecto |
+| [`specs-by-sector/office-workstations-and-partitions.md`](specs-by-sector/office-workstations-and-partitions.md) | Puestos de trabajo, benching, cubículos y mamparas, escritorios ejecutivos, mesas de reunión y formación; referencias EN 527 y ANSI/BIFMA X5.5/X5.6; referencias de práctica de fábrica de FUMA; cumplimiento, medidas y factores de costo para EE. UU. | Especificar y comparar cotizaciones de mobiliario de oficina |
+| [`specs-by-sector/hotel-guestroom-and-lobby-ffe.md`](specs-by-sector/hotel-guestroom-and-lobby-ffe.md) | Mobiliario de habitación, asientos de lobby y comedor; matriz de durabilidad y humedad; normas de fuego por región; aprobación de habitación modelo; referencias FUMA de mobiliario, cantos, herrajes y zonas húmedas | Especificar y comparar cotizaciones de FF&E hotelero |
+| [`specs-by-sector/school-classroom-and-dormitory.md`](specs-by-sector/school-classroom-and-dormitory.md) | Mobiliario de aula, formación, biblioteca y dormitorio; marcas de talla EN 1729-1 de 0 a 7; referencias de literas; referencias FUMA de estructuras y literas; notas de cumplimiento para EE. UU. | Especificar y comparar cotizaciones escolares y de dormitorio |
 | [`case-studies/README.md`](case-studies/README.md) | Plantilla de ficha de revisión de ingeniería de casos de la Fase 2 y reglas de anonimización | Ver cómo se redactarán las revisiones de proyectos |
 | [`i18n/es/`](../es/README.md) | Versión en español de la biblioteca | Leer en español |
 | [`i18n/fr/`](../fr/README.md) | Versión en francés de la biblioteca | Lire en français |
@@ -35,7 +41,15 @@ FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd.; entidad contratante de expor
 1. Parta de la [plantilla de RFQ](rfq-templates/institutional-furniture-rfq-template.md) y complete el tipo de proyecto, destino, cantidades y ventana de entrega.
 2. Copie la [plantilla de BOQ](rfq-templates/boq-template.csv) y asigne a cada línea sus propias columnas de material, canto, estructura y cumplimiento.
 3. Verifique las elecciones de materiales y normas frente a [tableros, acabados y cumplimiento](materials-and-standards/boards-finishes-and-compliance.md).
-4. Acuerde el nivel de inspección y el método de embalaje según la [guía de control de calidad previo al embarque y carga](qa-and-logistics/pre-shipment-qc-and-loading-guide.md) antes de iniciar la producción.
+4. Acuerde el nivel de inspección y el método de embalaje según la [guía de control de calidad previo al embarque y carga](qa-and-logistics/pre-shipment-qc-and-loading-guide.md) y [embalaje de exportación, carga y plazos](qa-and-logistics/export-packing-loading-and-lead-times.md) antes de iniciar la producción.
+5. Utilice las [fichas de especificación por sector](specs-by-sector/README.md) para proyectos de oficina, hotel y escuela.
+
+## Historial de versiones
+
+| Versión | Fecha | Cambios |
+| --- | --- | --- |
+| 1.1.0 | 2026-12-21 | Fichas de especificación por sector para puestos de trabajo y mamparas de oficina, FF&E de habitaciones y lobby de hotel, y mobiliario de aulas y dormitorios escolares, con referencias de práctica de fábrica de FUMA; plantillas de BOQ sectoriales (en inglés); lista de verificación de QC previo al embarque puntuable (CSV, en inglés); referencia de embalaje de exportación, carga y plazos; versiones en español y francés de los nuevos documentos |
+| 1.0.0 | 2026-12-21 | Publicación inicial en inglés, español y francés |
 
 ## Acerca de FUMA Furniture
 

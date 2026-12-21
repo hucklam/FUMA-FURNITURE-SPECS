@@ -17,7 +17,7 @@
     "combined_manufacturing_capacity_with_partner_factories_m2": "20,000-30,000",
     "quoting_model": "FUMA quotes as a project-based factory / manufacturer based on the BOQ, specifications, materials and order volume, not from a branded retail price list."
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "published",
   "language": "en",
   "languages": [
@@ -254,8 +254,8 @@
     },
     {
       "path": "specs-by-sector/README.md",
-      "title": "Specifications by Sector (Phase 2)",
-      "type": "phase-2-framework",
+      "title": "Specifications by Sector",
+      "type": "index",
       "sectors": [
         "education",
         "office",
@@ -270,7 +270,7 @@
         "hotel FF&E specifications",
         "healthcare furniture specifications"
       ],
-      "purpose": "Outline and standard structure for planned sector specification sheets.",
+      "purpose": "Index of available and planned sector specification sheets.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/README.md"
     },
@@ -519,8 +519,8 @@
     },
     {
       "path": "i18n/es/specs-by-sector/README.md",
-      "title": "Especificaciones por sector (Fase 2)",
-      "type": "phase-2-framework",
+      "title": "Especificaciones por sector",
+      "type": "index",
       "sectors": [
         "education",
         "office",
@@ -535,7 +535,7 @@
         "hotel FF&E specifications",
         "healthcare furniture specifications"
       ],
-      "purpose": "Outline and standard structure for planned sector specification sheets.",
+      "purpose": "Index of available and planned sector specification sheets.",
       "language": "es",
       "translation_of": "specs-by-sector/README.md",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/specs-by-sector/README.md"
@@ -786,8 +786,8 @@
     },
     {
       "path": "i18n/fr/specs-by-sector/README.md",
-      "title": "Spécifications par secteur (Phase 2)",
-      "type": "phase-2-framework",
+      "title": "Spécifications par secteur",
+      "type": "index",
       "sectors": [
         "education",
         "office",
@@ -802,7 +802,7 @@
         "hotel FF&E specifications",
         "healthcare furniture specifications"
       ],
-      "purpose": "Outline and standard structure for planned sector specification sheets.",
+      "purpose": "Index of available and planned sector specification sheets.",
       "language": "fr",
       "translation_of": "specs-by-sector/README.md",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/specs-by-sector/README.md"
@@ -827,6 +827,499 @@
       "language": "fr",
       "translation_of": "case-studies/README.md",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/case-studies/README.md"
+    },
+    {
+      "path": "specs-by-sector/office-workstations-and-partitions.md",
+      "title": "Office Workstations, Partitions and Office Tables: Specification Sheet",
+      "type": "sector-spec",
+      "sectors": [
+        "office"
+      ],
+      "standards": [
+        "EN 527-1",
+        "EN 527-2",
+        "EN 15372",
+        "ANSI/BIFMA X5.5",
+        "ANSI/BIFMA X5.6",
+        "ANSI/BIFMA X5.9",
+        "ANSI/BIFMA X5.1",
+        "EPA TSCA Title VI",
+        "CARB Phase 2",
+        "California Proposition 65"
+      ],
+      "keywords": [
+        "office workstation specifications",
+        "office partition specifications",
+        "modular cubicle specifications",
+        "benching workstation",
+        "workstation rfq checklist",
+        "office furniture BOQ"
+      ],
+      "purpose": "Office workstations, benching, cubicles, partitions, executive desks and meeting tables: dimensions, screens, cable management, steel thickness, standards, spec-cutting checks, FUMA factory-practice baselines, US compliance and cost-driver deltas.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/office-workstations-and-partitions.md"
+    },
+    {
+      "path": "specs-by-sector/hotel-guestroom-and-lobby-ffe.md",
+      "title": "Hotel Guestroom and Lobby FF&E: Specification Sheet",
+      "type": "sector-spec",
+      "sectors": [
+        "hospitality"
+      ],
+      "standards": [
+        "CAL TB 117-2013",
+        "TB 133",
+        "BS 5852",
+        "BS 7176",
+        "BS 7177",
+        "EN 1021-1",
+        "EN 1021-2",
+        "ANSI/BHMA A156.9",
+        "EPA TSCA Title VI",
+        "California Proposition 65"
+      ],
+      "keywords": [
+        "hotel FF&E specifications",
+        "guestroom casegoods specifications",
+        "hotel furniture BOQ template",
+        "mock-up room approval",
+        "hotel lobby furniture"
+      ],
+      "purpose": "Guestroom casegoods, lobby lounge and dining seating: durability and moisture matrix, fire standards by region, hardware and upholstery checklist, mock-up workflow, spec-cutting traps, FUMA casegoods, edge, hardware and wet-area baselines.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/hotel-guestroom-and-lobby-ffe.md"
+    },
+    {
+      "path": "specs-by-sector/school-classroom-and-dormitory.md",
+      "title": "School Classroom, Training and Dormitory Furniture: Specification Sheet",
+      "type": "sector-spec",
+      "sectors": [
+        "education"
+      ],
+      "standards": [
+        "EN 1729-1",
+        "EN 1729-2",
+        "ANSI/BIFMA X6.1",
+        "ANSI/BIFMA X5.5",
+        "EN 747-1",
+        "EN 747-2",
+        "ASTM F1427",
+        "ASTM F2057",
+        "16 CFR 1213",
+        "16 CFR 1513",
+        "16 CFR 1303"
+      ],
+      "keywords": [
+        "school furniture specifications",
+        "EN 1729 size marks",
+        "classroom desk and chair sizes",
+        "dormitory bunk bed specifications",
+        "school furniture BOQ template"
+      ],
+      "purpose": "Classroom, training, library and dormitory furniture: EN 1729-1 size marks 0-7, safety standards, heavy-use materials, bunk bed references, inspection checks, FUMA frame and bunk baselines, US compliance notes.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/school-classroom-and-dormitory.md"
+    },
+    {
+      "path": "rfq-templates/boq-office-workstations.csv",
+      "title": "Office Workstation BOQ Template (CSV)",
+      "type": "template-data",
+      "sectors": [
+        "office"
+      ],
+      "standards": [
+        "ANSI/BIFMA X5.5",
+        "ANSI/BIFMA X5.6",
+        "EN 527"
+      ],
+      "keywords": [
+        "office furniture BOQ template",
+        "workstation BOQ",
+        "office RFQ checklist"
+      ],
+      "purpose": "15-column BOQ template with 8 labeled example rows for office workstations, cubicles, desks, tables, storage and seating.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/boq-office-workstations.csv"
+    },
+    {
+      "path": "rfq-templates/boq-hotel-ffe.csv",
+      "title": "Hotel FF&E BOQ Template (CSV)",
+      "type": "template-data",
+      "sectors": [
+        "hospitality"
+      ],
+      "standards": [
+        "CAL TB 117-2013",
+        "BS 5852",
+        "EPA TSCA Title VI"
+      ],
+      "keywords": [
+        "hotel FF&E BOQ template",
+        "hotel furniture BOQ",
+        "guestroom furniture schedule"
+      ],
+      "purpose": "15-column BOQ template with 8 labeled example rows for guestroom casegoods, lobby seating, dining seating and bar stools.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/boq-hotel-ffe.csv"
+    },
+    {
+      "path": "rfq-templates/boq-school-furniture.csv",
+      "title": "School Furniture BOQ Template (CSV)",
+      "type": "template-data",
+      "sectors": [
+        "education"
+      ],
+      "standards": [
+        "EN 1729-1",
+        "EN 1729-2",
+        "EN 747"
+      ],
+      "keywords": [
+        "school furniture BOQ template",
+        "classroom furniture BOQ",
+        "dormitory furniture BOQ"
+      ],
+      "purpose": "15-column BOQ template with 8 labeled example rows for student desks and chairs by EN 1729 size mark, training tables, library furniture, bunk beds and lockers.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/boq-school-furniture.csv"
+    },
+    {
+      "path": "qa-and-logistics/pre-shipment-qc-checklist.csv",
+      "title": "Pre-Shipment QC Inspection Checklist (CSV)",
+      "type": "template-data",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISO 2859-1",
+        "ANSI/ASQ Z1.4"
+      ],
+      "keywords": [
+        "furniture pre-shipment QC checklist",
+        "furniture inspection checklist template",
+        "PSI checklist furniture"
+      ],
+      "purpose": "Scorable pre-shipment inspection checklist covering the 9 inspection groups, with acceptance criteria, method, defect class and Pass/Fail/NA columns.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/pre-shipment-qc-checklist.csv"
+    },
+    {
+      "path": "qa-and-logistics/export-packing-loading-and-lead-times.md",
+      "title": "Export Packing, Container Loading and Lead Times for Project Furniture",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "ISPM 15",
+        "ISTA"
+      ],
+      "keywords": [
+        "KD furniture packaging",
+        "furniture export packing",
+        "20GP 40HQ container loading furniture",
+        "furniture production lead time"
+      ],
+      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/export-packing-loading-and-lead-times.md"
+    },
+    {
+      "path": "qa-and-logistics/README.md",
+      "title": "QA and Logistics",
+      "type": "index",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": "furniture QA and logistics",
+      "purpose": "Index of inspection, packing, loading and lead-time documents.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/README.md"
+    },
+    {
+      "path": "i18n/es/specs-by-sector/office-workstations-and-partitions.md",
+      "title": "Puestos de trabajo, mamparas y mesas de oficina: ficha de especificación",
+      "type": "sector-spec",
+      "sectors": [
+        "office"
+      ],
+      "standards": [
+        "EN 527-1",
+        "EN 527-2",
+        "EN 15372",
+        "ANSI/BIFMA X5.5",
+        "ANSI/BIFMA X5.6",
+        "ANSI/BIFMA X5.9",
+        "ANSI/BIFMA X5.1",
+        "EPA TSCA Title VI",
+        "CARB Phase 2",
+        "California Proposition 65"
+      ],
+      "keywords": [
+        "office workstation specifications",
+        "office partition specifications",
+        "modular cubicle specifications",
+        "benching workstation",
+        "workstation rfq checklist",
+        "office furniture BOQ"
+      ],
+      "purpose": "Office workstations, benching, cubicles, partitions, executive desks and meeting tables: dimensions, screens, cable management, steel thickness, standards, spec-cutting checks, FUMA factory-practice baselines, US compliance and cost-driver deltas.",
+      "language": "es",
+      "translation_of": "specs-by-sector/office-workstations-and-partitions.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/specs-by-sector/office-workstations-and-partitions.md"
+    },
+    {
+      "path": "i18n/es/specs-by-sector/hotel-guestroom-and-lobby-ffe.md",
+      "title": "FF&E de habitaciones y lobby de hotel: ficha de especificación",
+      "type": "sector-spec",
+      "sectors": [
+        "hospitality"
+      ],
+      "standards": [
+        "CAL TB 117-2013",
+        "TB 133",
+        "BS 5852",
+        "BS 7176",
+        "BS 7177",
+        "EN 1021-1",
+        "EN 1021-2",
+        "ANSI/BHMA A156.9",
+        "EPA TSCA Title VI",
+        "California Proposition 65"
+      ],
+      "keywords": [
+        "hotel FF&E specifications",
+        "guestroom casegoods specifications",
+        "hotel furniture BOQ template",
+        "mock-up room approval",
+        "hotel lobby furniture"
+      ],
+      "purpose": "Guestroom casegoods, lobby lounge and dining seating: durability and moisture matrix, fire standards by region, hardware and upholstery checklist, mock-up workflow, spec-cutting traps, FUMA casegoods, edge, hardware and wet-area baselines.",
+      "language": "es",
+      "translation_of": "specs-by-sector/hotel-guestroom-and-lobby-ffe.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/specs-by-sector/hotel-guestroom-and-lobby-ffe.md"
+    },
+    {
+      "path": "i18n/es/specs-by-sector/school-classroom-and-dormitory.md",
+      "title": "Mobiliario de aulas, formación y dormitorios escolares: ficha de especificación",
+      "type": "sector-spec",
+      "sectors": [
+        "education"
+      ],
+      "standards": [
+        "EN 1729-1",
+        "EN 1729-2",
+        "ANSI/BIFMA X6.1",
+        "ANSI/BIFMA X5.5",
+        "EN 747-1",
+        "EN 747-2",
+        "ASTM F1427",
+        "ASTM F2057",
+        "16 CFR 1213",
+        "16 CFR 1513",
+        "16 CFR 1303"
+      ],
+      "keywords": [
+        "school furniture specifications",
+        "EN 1729 size marks",
+        "classroom desk and chair sizes",
+        "dormitory bunk bed specifications",
+        "school furniture BOQ template"
+      ],
+      "purpose": "Classroom, training, library and dormitory furniture: EN 1729-1 size marks 0-7, safety standards, heavy-use materials, bunk bed references, inspection checks, FUMA frame and bunk baselines, US compliance notes.",
+      "language": "es",
+      "translation_of": "specs-by-sector/school-classroom-and-dormitory.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/specs-by-sector/school-classroom-and-dormitory.md"
+    },
+    {
+      "path": "i18n/es/qa-and-logistics/export-packing-loading-and-lead-times.md",
+      "title": "Embalaje de exportación, carga de contenedores y plazos para mobiliario de proyecto",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "ISPM 15",
+        "ISTA"
+      ],
+      "keywords": [
+        "KD furniture packaging",
+        "furniture export packing",
+        "20GP 40HQ container loading furniture",
+        "furniture production lead time"
+      ],
+      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval.",
+      "language": "es",
+      "translation_of": "qa-and-logistics/export-packing-loading-and-lead-times.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/qa-and-logistics/export-packing-loading-and-lead-times.md"
+    },
+    {
+      "path": "i18n/es/qa-and-logistics/README.md",
+      "title": "Control de calidad y logística",
+      "type": "index",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": "furniture QA and logistics",
+      "purpose": "Index of inspection, packing, loading and lead-time documents.",
+      "language": "es",
+      "translation_of": "qa-and-logistics/README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/qa-and-logistics/README.md"
+    },
+    {
+      "path": "i18n/fr/specs-by-sector/office-workstations-and-partitions.md",
+      "title": "Postes de travail, cloisons et tables de bureau : fiche de spécifications",
+      "type": "sector-spec",
+      "sectors": [
+        "office"
+      ],
+      "standards": [
+        "EN 527-1",
+        "EN 527-2",
+        "EN 15372",
+        "ANSI/BIFMA X5.5",
+        "ANSI/BIFMA X5.6",
+        "ANSI/BIFMA X5.9",
+        "ANSI/BIFMA X5.1",
+        "EPA TSCA Title VI",
+        "CARB Phase 2",
+        "California Proposition 65"
+      ],
+      "keywords": [
+        "office workstation specifications",
+        "office partition specifications",
+        "modular cubicle specifications",
+        "benching workstation",
+        "workstation rfq checklist",
+        "office furniture BOQ"
+      ],
+      "purpose": "Office workstations, benching, cubicles, partitions, executive desks and meeting tables: dimensions, screens, cable management, steel thickness, standards, spec-cutting checks, FUMA factory-practice baselines, US compliance and cost-driver deltas.",
+      "language": "fr",
+      "translation_of": "specs-by-sector/office-workstations-and-partitions.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/specs-by-sector/office-workstations-and-partitions.md"
+    },
+    {
+      "path": "i18n/fr/specs-by-sector/hotel-guestroom-and-lobby-ffe.md",
+      "title": "FF&E de chambres et de lobby d'hôtel : fiche de spécifications",
+      "type": "sector-spec",
+      "sectors": [
+        "hospitality"
+      ],
+      "standards": [
+        "CAL TB 117-2013",
+        "TB 133",
+        "BS 5852",
+        "BS 7176",
+        "BS 7177",
+        "EN 1021-1",
+        "EN 1021-2",
+        "ANSI/BHMA A156.9",
+        "EPA TSCA Title VI",
+        "California Proposition 65"
+      ],
+      "keywords": [
+        "hotel FF&E specifications",
+        "guestroom casegoods specifications",
+        "hotel furniture BOQ template",
+        "mock-up room approval",
+        "hotel lobby furniture"
+      ],
+      "purpose": "Guestroom casegoods, lobby lounge and dining seating: durability and moisture matrix, fire standards by region, hardware and upholstery checklist, mock-up workflow, spec-cutting traps, FUMA casegoods, edge, hardware and wet-area baselines.",
+      "language": "fr",
+      "translation_of": "specs-by-sector/hotel-guestroom-and-lobby-ffe.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/specs-by-sector/hotel-guestroom-and-lobby-ffe.md"
+    },
+    {
+      "path": "i18n/fr/specs-by-sector/school-classroom-and-dormitory.md",
+      "title": "Mobilier de salle de classe, de formation et de dortoir scolaire : fiche de spécifications",
+      "type": "sector-spec",
+      "sectors": [
+        "education"
+      ],
+      "standards": [
+        "EN 1729-1",
+        "EN 1729-2",
+        "ANSI/BIFMA X6.1",
+        "ANSI/BIFMA X5.5",
+        "EN 747-1",
+        "EN 747-2",
+        "ASTM F1427",
+        "ASTM F2057",
+        "16 CFR 1213",
+        "16 CFR 1513",
+        "16 CFR 1303"
+      ],
+      "keywords": [
+        "school furniture specifications",
+        "EN 1729 size marks",
+        "classroom desk and chair sizes",
+        "dormitory bunk bed specifications",
+        "school furniture BOQ template"
+      ],
+      "purpose": "Classroom, training, library and dormitory furniture: EN 1729-1 size marks 0-7, safety standards, heavy-use materials, bunk bed references, inspection checks, FUMA frame and bunk baselines, US compliance notes.",
+      "language": "fr",
+      "translation_of": "specs-by-sector/school-classroom-and-dormitory.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/specs-by-sector/school-classroom-and-dormitory.md"
+    },
+    {
+      "path": "i18n/fr/qa-and-logistics/export-packing-loading-and-lead-times.md",
+      "title": "Emballage export, chargement en conteneur et délais pour le mobilier de projet",
+      "type": "technical-guide",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "ISPM 15",
+        "ISTA"
+      ],
+      "keywords": [
+        "KD furniture packaging",
+        "furniture export packing",
+        "20GP 40HQ container loading furniture",
+        "furniture production lead time"
+      ],
+      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval.",
+      "language": "fr",
+      "translation_of": "qa-and-logistics/export-packing-loading-and-lead-times.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/qa-and-logistics/export-packing-loading-and-lead-times.md"
+    },
+    {
+      "path": "i18n/fr/qa-and-logistics/README.md",
+      "title": "Contrôle qualité et logistique",
+      "type": "index",
+      "sectors": [
+        "education",
+        "office",
+        "hospitality",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": "furniture QA and logistics",
+      "purpose": "Index of inspection, packing, loading and lead-time documents.",
+      "language": "fr",
+      "translation_of": "qa-and-logistics/README.md",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/qa-and-logistics/README.md"
     },
     {
       "path": "LICENSE",
