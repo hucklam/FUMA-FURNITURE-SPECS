@@ -95,14 +95,14 @@ Buyer guidance:
 
 ## 5. CAL TB 117-2013 upholstery flammability
 
-**Framework / requirement.** CAL TB 117-2013 is a smolder-resistance standard for upholstered furniture cover fabrics, barrier materials, resilient filling materials and decking materials. It is widely referenced across the US, including in hospitality specifications.
+**Framework / requirement.** CAL TB 117-2013 is a smolder-resistance standard for upholstered furniture cover fabrics, barrier materials, resilient filling materials and decking materials. It is not only a commonly referenced standard: federal [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (US exclusive) requires upholstered furniture manufactured, imported or reupholstered on or after 25 June 2021 to meet TB 117-2013. For items manufactured, imported or reupholstered on or after 25 June 2022, the product must carry a permanent label reading "Complies with U.S. CPSC requirements for upholstered furniture flammability" ([CPSC upholstered furniture FAQ](https://www.cpsc.gov/FAQ/Upholstered-Furniture)). Hospitality specifications may add further requirements.
 
 | Item | What to specify |
 | --- | --- |
 | Standard | CAL TB 117-2013, and any additional requirement from the operator or local code |
 | Components covered | Cover fabric, filling, barrier and decking, or the complete item as required |
 | Additional tests | NFPA 260 / ASTM E1353 component cigarette tests where specified; full-scale tests such as TB 133 only where the project or authority requires them |
-| Labeling | Label information as required by the applicable regulation |
+| Labeling | Permanent federal label "Complies with U.S. CPSC requirements for upholstered furniture flammability" (16 CFR 1640, US exclusive); California law label and TB 117-2013 flammability label for items sold in California (California exclusive) |
 
 **Factory-side capability.** FUMA records the specified fabric, foam and construction per upholstered item and checks that the documentation supplied matches the specified build. Fire performance is confirmed by test reports for the actual materials.
 

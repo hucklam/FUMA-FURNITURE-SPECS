@@ -81,7 +81,7 @@ Conseil de spécification : nommez la **surface, le support, la classe du suppor
 
 | Région | Norme | Ce qu'elle couvre | Pertinence hôtelière |
 | --- | --- | --- | --- |
-| **États-Unis** | CAL TB 117-2013 (California Technical Bulletin 117-2013) | Résistance à la combustion lente (cigarette) du tissu de revêtement, des matériaux barrières, des matériaux de rembourrage résilients et des matériaux de fond du mobilier rembourré | Largement citée dans les projets hôteliers américains ; ce n'est pas un essai à la flamme nue de l'article complet |
+| **États-Unis** | CAL TB 117-2013 (California Technical Bulletin 117-2013), exigée dans tout le pays par la réglementation fédérale [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (spécifique aux États-Unis) | Résistance à la combustion lente (cigarette) du tissu de revêtement, des matériaux barrières, des matériaux de rembourrage résilients et des matériaux de fond du mobilier rembourré | Exigence fédérale pour le mobilier rembourré fabriqué, importé ou retapissé à partir du 25 juin 2021, avec une étiquette permanente de conformité CPSC obligatoire à partir du 25 juin 2022 ; ce n'est pas un essai à la flamme nue de l'article complet |
 | **États-Unis** | TB 133 | Essai au feu en vraie grandeur des sièges | Encore citée dans certaines spécifications d'établissements recevant du public |
 | **États-Unis** | 16 CFR 1632 / 16 CFR 1633 | Inflammabilité des matelas (fédéral) | Matelas, généralement hors du lot de mobilier |
 | **Royaume-Uni** | BS 5852 | Allumabilité des sièges rembourrés par sources de combustion lente et de flamme | « Conforme BS 5852 » ne suffit pas ; nommez la source d'allumage (par exemple Crib 5) |
@@ -237,7 +237,7 @@ La classe d'émission (E0/E1, TSCA Title VI) n'indique pas la résistance à l'h
 | --- | --- |
 | Émissions des bois composites | Les projets américains exigent la conformité TSCA Title VI (contreplaqué de feuillus 0,05 ppm, panneau de particules 0,09 ppm, MDF 0,11 ppm, MDF mince 0,13 ppm) avec étiquetage du produit fini ; les limites CARB Phase 2 sont alignées |
 | California Proposition 65 | Vérifiez si des avertissements s'appliquent aux matériaux utilisés, tels que mousses, plastiques, revêtements et adhésifs |
-| Articles rembourrés | La résistance à la combustion lente CAL TB 117-2013 est largement citée ; les codes locaux ou les exploitants peuvent ajouter des exigences |
+| Articles rembourrés | La résistance à la combustion lente CAL TB 117-2013 est exigée dans tout le pays par la réglementation fédérale [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (spécifique aux États-Unis) ; les codes locaux ou les exploitants peuvent ajouter des exigences |
 | Tailles de lit | Le king américain fait généralement 76 x 80 in (environ 1 930 x 2 032 mm) et le queen 60 x 80 in (environ 1 524 x 2 032 mm) ; d'autres marchés utilisent des tailles « king » différentes. Indiquez longueur et largeur du matelas en mm et en pouces |
 | Dimensions du mobilier | Les plans américains peuvent utiliser les pouces ; indiquez les mm sur les plans d'exécution et montrez les deux unités si utile |
 

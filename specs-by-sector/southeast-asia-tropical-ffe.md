@@ -1,6 +1,6 @@
 # Southeast Asia Tropical Humidity and Termite-Resistant FF&E Specification Pack
 
-Engineering specification pack for hotel, office, school and residential-project FF&E in high-humidity tropical and coastal markets in Southeast Asia (Singapore, Malaysia, Thailand, Indonesia, Vietnam): moisture-resistant HMR MDF and multi-layer plywood substrate selection at E0/ENF emission grades, full-perimeter PUR sealing, stainless 304 and salt-spray-tested hinges and runners, anti-fungal and termite-resistant treatments, and container desiccant and site acclimatization guidelines.
+Engineering specification pack for hotel, office, school and residential-project FF&E in high-humidity tropical and coastal markets in Southeast Asia (Singapore, Malaysia, Thailand, Indonesia, Vietnam): moisture-resistant HMR MDF and multi-layer plywood substrate selection meeting the destination-market formaldehyde emission requirement, full-perimeter PUR sealing, stainless 304 and salt-spray-tested hinges and runners, anti-fungal and termite-resistant treatments, and container desiccant and site acclimatization guidelines.
 
 > All values in this pack are **general industry and engineering reference ranges** used for specification and bid comparison. They are not FUMA product guarantees and must be confirmed per order and against the project specification. Emission grades describe formaldehyde emissions, not moisture resistance.
 
@@ -8,7 +8,7 @@ Engineering specification pack for hotel, office, school and residential-project
 
 1. [Scope and tropical conditions](#1-scope-and-tropical-conditions)
 2. [Substrate selection: HMR MDF and multi-layer plywood](#2-substrate-selection-hmr-mdf-and-multi-layer-plywood)
-3. [Emission grades: E0 and ENF](#3-emission-grades-e0-and-enf)
+3. [Emission requirements by destination market](#3-emission-requirements-by-destination-market)
 4. [Full-perimeter PUR sealing](#4-full-perimeter-pur-sealing)
 5. [Stainless 304 and salt-spray-tested hinges and runners](#5-stainless-304-and-salt-spray-tested-hinges-and-runners)
 6. [Anti-fungal and mold prevention](#6-anti-fungal-and-mold-prevention)
@@ -53,15 +53,15 @@ Selection guidance:
 
 ---
 
-## 3. Emission grades: E0 and ENF
+## 3. Emission requirements by destination market
 
-| Grade | Reference | Note |
+| Requirement | Reference | Note |
 | --- | --- | --- |
-| **E1** | Common international emission class | Baseline in many markets |
-| **E0** | Lower-emission grade used in Chinese grading (GB/T 39600) and regional specifications | Often requested by premium projects |
-| **ENF** | Lowest-emission grade in GB/T 39600 | Requested where very low emissions are specified |
+| **TSCA Title VI / CARB Phase 2** | US federal formaldehyde emission standards for composite wood products; CARB Phase 2 limits are aligned with TSCA Title VI ([EPA formaldehyde standards](https://www.epa.gov/formaldehyde/formaldehyde-emission-standards-composite-wood-products); [CARB composite wood products program](https://ww2.arb.ca.gov/our-work/programs/composite-wood-products-program)) (US exclusive) | Applies to goods destined for the United States |
+| **EU REACH Annex XVII entry 77** | From 6 August 2026, formaldehyde released from furniture and wood-based articles is limited to 0.062 mg/m³ ([Commission Regulation (EU) 2023/1464](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1464)) (EU exclusive) | Applies to goods destined for the European Union |
+| **Project-specified emission limit** | The emission limit and test method named in the project specification | Use when the project sets its own limit, including Southeast Asia projects whose specification names one |
 
-Buyers should state the required grade and the test method, and request documentation for the production panel batch. Emission grade does not indicate moisture resistance or termite resistance; specify those separately.
+Buyers should state the destination-market regulation or project-specified emission limit and the test method, and request documentation for the production panel batch. Emission grade does not indicate moisture resistance or termite resistance; specify those separately.
 
 ---
 
@@ -165,7 +165,7 @@ State termite-resistance requirements in the RFQ, including any treatment and do
 1. Country, city and whether the site is coastal.
 2. Project type and FF&E scope.
 3. Substrate requirements by zone, including moisture-resistant grades.
-4. Emission grade required (E1, E0, ENF or other).
+4. Emission regulation or limit required for the destination market (e.g. TSCA Title VI / CARB Phase 2, EU REACH Annex XVII entry 77, or a project-specified emission limit).
 5. Edge banding, adhesive and sealing coverage.
 6. Hardware material and corrosion requirements.
 7. Anti-fungal or termite treatment requirements.

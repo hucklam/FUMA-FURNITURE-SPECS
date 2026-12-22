@@ -53,7 +53,7 @@ Complete per BOQ line where possible; use this section for project-wide defaults
 | Hardware | [Brand or grade], hinges [ ], slides [ ], locks [ ] | Name brand or equivalent grade |
 | Upholstery fabric | Composition [ ], abrasion [ ] Martindale cycles, fire standard [ ] | Attach fabric reference |
 | Foam | Density [ ] kg/m³, fire standard [ ] | |
-| Emission compliance | [TSCA Title VI / CARB P2 / E1 / ENF / other] | Depends on destination market |
+| Emission compliance | [TSCA Title VI / CARB P2 / EU REACH Annex XVII entry 77 / project-specified emission limit / other] | Depends on destination market |
 | Fire / flammability | [TB 117-2013 / BS 5852 Crib 5 / EN 1021-1/-2 / BS 7176 hazard level / other] | Name standard and ignition source |
 | Performance standard | [ANSI/BIFMA X5.x / EN 1729 / EN 527 / EN 16139 / other] | State whether a test report is required |
 | Color / finish references | [Finish codes, RAL, NCS, sample references] | |
@@ -142,7 +142,7 @@ Items that are often left vague in inquiries, which allows visually similar but 
 | 2 | **Substrate type and grade** | Particleboard / MDF / plywood, grade, density if relevant | Lower-density board with weaker screw holding and durability |
 | 3 | **Substrate thickness** | Thickness in mm for tops, sides, shelves, backs, drawer bottoms | Thinner panels that sag or loosen over time |
 | 4 | **Surface type and thickness** | HPL / MFC / veneer, surface thickness where relevant | Melamine substituted for HPL on high-wear tops |
-| 5 | **Emission class** | TSCA Title VI / CARB P2 / E1 / ENF, as required by destination | Higher-emission panels used without documentation |
+| 5 | **Emission class** | TSCA Title VI / CARB P2 / EU REACH Annex XVII entry 77, or a project-specified emission limit, as required by destination | Higher-emission panels used without documentation |
 | 6 | **Edge banding material and thickness** | ABS / PVC, 1.0 mm or 2.0 mm on visible edges, profile | Thin edges that chip, exposed cores, moisture swelling |
 | 7 | **Steel frame wall thickness and section** | Wall thickness in mm per component and tube section size | Thinner tubes, lighter frames, wobble under load |
 | 8 | **Metal finish and corrosion protection** | Powder coat thickness, pre-treatment, salt spray hours | Thin coating, rust in humid or coastal locations |

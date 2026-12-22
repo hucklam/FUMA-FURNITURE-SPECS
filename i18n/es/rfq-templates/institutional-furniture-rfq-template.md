@@ -53,7 +53,7 @@ Complete por línea de BOQ cuando sea posible; utilice esta sección para los va
 | Herrajes | [Marca o grado], bisagras [ ], guías [ ], cerraduras [ ] | Indique marca o grado equivalente |
 | Tejido de tapizado | Composición [ ], abrasión [ ] ciclos Martindale, norma de ignición [ ] | Adjunte referencia del tejido |
 | Espuma | Densidad [ ] kg/m³, norma de ignición [ ] | |
-| Cumplimiento de emisiones | [TSCA Title VI / CARB P2 / E1 / ENF / otro] | Depende del mercado de destino |
+| Cumplimiento de emisiones | [TSCA Title VI / CARB P2 / EU REACH Anexo XVII entrada 77 / límite de emisión indicado por el proyecto / otro] | Depende del mercado de destino |
 | Fuego / inflamabilidad | [TB 117-2013 / BS 5852 Crib 5 / EN 1021-1/-2 / BS 7176 nivel de riesgo / otro] | Indique norma y fuente de ignición |
 | Norma de prestaciones | [ANSI/BIFMA X5.x / EN 1729 / EN 527 / EN 16139 / otro] | Indique si se requiere informe de ensayo |
 | Referencias de color / acabado | [Códigos de acabado, RAL, NCS, referencias de muestras] | |
@@ -142,7 +142,7 @@ Partidas que a menudo quedan vagas en las consultas, lo que permite cotizar y en
 | 2 | **Tipo y grado de sustrato** | Aglomerado / MDF / contrachapado, grado, densidad si es relevante | Tablero de menor densidad con menor retención de tornillos y durabilidad |
 | 3 | **Espesor del sustrato** | Espesor en mm para tableros, laterales, estantes, traseras, fondos de cajón | Paneles más delgados que se comban o se aflojan con el tiempo |
 | 4 | **Tipo y espesor de superficie** | HPL / MFC / chapa, espesor de superficie cuando sea relevante | Melamina sustituida por HPL en tableros de alto desgaste |
-| 5 | **Clase de emisión** | TSCA Title VI / CARB P2 / E1 / ENF, según lo exija el destino | Paneles de mayor emisión utilizados sin documentación |
+| 5 | **Clase de emisión** | TSCA Title VI / CARB P2 / EU REACH Anexo XVII entrada 77, o un límite de emisión indicado por el proyecto, según lo exija el destino | Paneles de mayor emisión utilizados sin documentación |
 | 6 | **Material y espesor del canto** | ABS / PVC, 1,0 mm o 2,0 mm en cantos vistos, perfil | Cantos delgados que se astillan, núcleos expuestos, hinchazón por humedad |
 | 7 | **Espesor de pared y sección de la estructura de acero** | Espesor de pared en mm por componente y tamaño de sección de tubo | Tubos más delgados, estructuras más ligeras, tambaleo bajo carga |
 | 8 | **Acabado metálico y protección contra la corrosión** | Espesor de pintura en polvo, pretratamiento, horas de niebla salina | Recubrimiento delgado, óxido en ubicaciones húmedas o costeras |

@@ -113,8 +113,8 @@ Selection points:
 | --- | --- | --- | --- |
 | **United States** | CARB Phase 2 / EPA TSCA Title VI | Hardwood plywood, particleboard, MDF and finished goods containing them | TSCA Title VI compliance statement, labels, and third-party certification details for the panels used. Compliance documentation and third-party test reports are confirmed per project and panel batch before production. |
 | **Canada** | Formaldehyde Emissions from Composite Wood Products Regulations (aligned with TSCA Title VI limits) | Composite wood products | Same documentation as for the US, plus Canadian labeling where required |
-| **European Union** | E1 class under EN 13986; from 6 August 2026 the EU REACH restriction limits formaldehyde emissions from furniture and wood-based articles (Annex XVII, entry 77) | Wood-based panels, furniture | Emission test reports to the method named in the regulation (e.g. EN 717-1 chamber method) |
-| **United Kingdom** | UK requirements broadly follow the E1 class for panels; check current UK rules | Wood-based panels | Emission test report |
+| **European Union** | E1 class under EN 13986 is a panel class (0.124 mg/m³); from 6 August 2026 the EU REACH restriction limits formaldehyde released from furniture and wood-based articles to 0.062 mg/m³ (Annex XVII, entry 77, EU exclusive) ([Commission Regulation (EU) 2023/1464](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1464)) | Wood-based panels, furniture | Emission test reports to the method named in the regulation (e.g. EN 717-1 chamber method) |
+| **United Kingdom** | Great Britain: the EU REACH Annex XVII entry 77 formaldehyde restriction does not automatically apply; no equivalent GB furniture limit was identified. Northern Ireland: EU REACH is listed in Annex 2 of the Windsor Framework, so entry 77 applies there (Northern Ireland exclusive). Check current rules before specifying ([UK government explanatory memorandum](https://www.gov.uk/government/publications/em-on-the-eu-reach-regulation-19072006-c20234687)) | Wood-based panels, furniture | Emission test report |
 | **China (domestic / export reference)** | GB 18580 indoor decorating material limits; GB/T 39600 grading E1, E0, ENF | Wood-based panels and products | Test report stating the grade |
 | **Japan** | JIS/JAS formaldehyde emission classes, F☆☆☆☆ being the lowest-emission class | Panels and building materials | Emission class certificate |
 | **Green building projects** | LEED, WELL, BREEAM or local green labels may add low-emission requirements | Project-specific | Confirm the credit requirements in the project specification |
@@ -130,7 +130,7 @@ Notes:
 
 | Region | Standard | Scope | Commonly referenced for |
 | --- | --- | --- | --- |
-| **United States (California)** | TB 117-2013 (CAL 117) | Smolder resistance of upholstered furniture | Residential and general upholstered furniture; widely referenced across the US |
+| **United States** | TB 117-2013 (CAL 117), required nationwide by federal [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (US exclusive) | Smolder resistance of upholstered furniture | Residential and general upholstered furniture; federal rule with a permanent CPSC compliance label required from 25 June 2022 |
 | **United States** | TB 133 | Full-scale fire test of seating | Public occupancies; still named in some specifications and by some authorities, although largely replaced in California regulation |
 | **United States** | NFPA 260 / ASTM E1353 | Cigarette ignition resistance of upholstered furniture components | Component-level testing |
 | **United States** | NFPA 701 | Flame propagation of textiles and films | Curtains, draperies and hanging fabrics |
@@ -187,7 +187,7 @@ For each BOQ line, a complete material specification states:
 
 1. Substrate type, grade and thickness.
 2. Surface type (HPL, MFC, veneer, paint, laminate) and thickness where applicable.
-3. Emission class or regulation (e.g. TSCA Title VI, E1, ENF) required for the destination market.
+3. Emission regulation or limit required for the destination market (e.g. TSCA Title VI / CARB Phase 2, EU REACH Annex XVII entry 77, or a project-specified emission limit).
 4. Edge banding material, thickness and profile for visible and concealed edges.
 5. Frame material, tube section and wall thickness per component.
 6. Finish type, coating thickness and corrosion test requirement for metal parts.

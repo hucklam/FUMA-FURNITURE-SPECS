@@ -113,8 +113,8 @@ Puntos de selección:
 | --- | --- | --- | --- |
 | **Estados Unidos** | CARB Fase 2 / EPA TSCA Title VI | Contrachapado de madera dura, aglomerado, MDF y productos acabados que los contengan | Declaración de cumplimiento de TSCA Title VI, etiquetas y datos de certificación de terceros para los paneles utilizados. La documentación de cumplimiento y los informes de ensayo de terceros se confirman por proyecto y lote de paneles antes de la producción. |
 | **Canadá** | Reglamento sobre emisiones de formaldehído de productos de madera compuesta (alineado con los límites de TSCA Title VI) | Productos de madera compuesta | La misma documentación que para EE. UU., más el etiquetado canadiense cuando se requiera |
-| **Unión Europea** | Clase E1 según EN 13986; a partir del 6 de agosto de 2026, la restricción REACH de la UE limita las emisiones de formaldehído de muebles y artículos a base de madera (Anexo XVII, entrada 77) | Paneles a base de madera, muebles | Informes de ensayo de emisiones según el método indicado en el reglamento (p. ej., método de cámara EN 717-1) |
-| **Reino Unido** | Los requisitos del Reino Unido siguen en general la clase E1 para paneles; verificar la normativa vigente del Reino Unido | Paneles a base de madera | Informe de ensayo de emisiones |
+| **Unión Europea** | La clase E1 según EN 13986 es una clase de panel (0,124 mg/m³); a partir del 6 de agosto de 2026, la restricción REACH de la UE limita a 0,062 mg/m³ el formaldehído liberado por muebles y artículos a base de madera (Anexo XVII, entrada 77, exclusivo de la UE) ([Reglamento (UE) 2023/1464 de la Comisión](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1464)) | Paneles a base de madera, muebles | Informes de ensayo de emisiones según el método indicado en el reglamento (p. ej., método de cámara EN 717-1) |
+| **Reino Unido** | Gran Bretaña: la restricción de formaldehído del Anexo XVII, entrada 77, de REACH de la UE no se aplica automáticamente; no se identificó un límite británico equivalente para muebles. Irlanda del Norte: REACH de la UE figura en el Anexo 2 del Marco de Windsor, por lo que la entrada 77 se aplica allí (exclusivo de Irlanda del Norte). Verificar la normativa vigente antes de especificar ([memorando explicativo del Gobierno del Reino Unido](https://www.gov.uk/government/publications/em-on-the-eu-reach-regulation-19072006-c20234687)) | Paneles a base de madera | Informe de ensayo de emisiones |
 | **China (referencia nacional / de exportación)** | Límites de GB 18580 para materiales de decoración interior; clasificación GB/T 39600 E1, E0, ENF | Paneles y productos a base de madera | Informe de ensayo que indique la clase |
 | **Japón** | Clases de emisión de formaldehído JIS/JAS, siendo F☆☆☆☆ la clase de menor emisión | Paneles y materiales de construcción | Certificado de clase de emisión |
 | **Proyectos de construcción sostenible** | LEED, WELL, BREEAM o etiquetas ecológicas locales pueden añadir requisitos de baja emisión | Específico del proyecto | Confirmar los requisitos de crédito en la especificación del proyecto |
@@ -130,7 +130,7 @@ Notas:
 
 | Región | Norma | Alcance | Referenciada habitualmente para |
 | --- | --- | --- | --- |
-| **Estados Unidos (California)** | TB 117-2013 (CAL 117) | Resistencia a la combustión latente de mobiliario tapizado | Mobiliario tapizado residencial y general; ampliamente referenciada en todo EE. UU. |
+| **Estados Unidos** | TB 117-2013 (CAL 117), exigida en todo el país por la norma federal [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (exclusivo de EE. UU.) | Resistencia a la combustión latente de mobiliario tapizado | Mobiliario tapizado residencial y general; norma federal con etiqueta permanente de cumplimiento de la CPSC obligatoria desde el 25 de junio de 2022 |
 | **Estados Unidos** | TB 133 | Ensayo de fuego a escala real de asientos | Ocupaciones públicas; aún se cita en algunas especificaciones y por algunas autoridades, aunque en gran medida fue sustituida en la normativa de California |
 | **Estados Unidos** | NFPA 260 / ASTM E1353 | Resistencia a la ignición por cigarrillo de componentes de mobiliario tapizado | Ensayos a nivel de componente |
 | **Estados Unidos** | NFPA 701 | Propagación de llama de textiles y películas | Cortinas, visillos y tejidos colgantes |
@@ -187,7 +187,7 @@ Para cada línea del BOQ, una especificación completa de materiales indica:
 
 1. Tipo de sustrato, calidad y espesor.
 2. Tipo de superficie (HPL, MFC, chapa, pintura, laminado) y espesor cuando corresponda.
-3. Clase de emisión o reglamento (p. ej., TSCA Title VI, E1, ENF) requerido para el mercado de destino.
+3. Reglamento o límite de emisión requerido para el mercado de destino (p. ej., TSCA Title VI / CARB Phase 2, EU REACH Anexo XVII entrada 77 o un límite de emisión indicado por el proyecto).
 4. Material, espesor y perfil del canteado para cantos visibles y ocultos.
 5. Material de la estructura, sección del tubo y espesor de pared por componente.
 6. Tipo de acabado, espesor del recubrimiento y requisito de ensayo de corrosión para piezas metálicas.

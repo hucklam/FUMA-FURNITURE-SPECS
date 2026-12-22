@@ -55,7 +55,7 @@ Terms commonly used in FF&E procurement, furniture tenders, factory quotations a
 | **TSCA Title VI** | US Toxic Substances Control Act, Title VI | US federal formaldehyde emission standards for composite wood products, aligned with CARB Phase 2 limits. |
 | **EPA TSCA Title VI label / certificate** | — | Labeling and third-party certification (TPC) requirements for composite wood products sold in the US. |
 | **E0 / E1** | Formaldehyde emission grades | Emission grades used in China and Europe for wood-based panels; E1 is the common European reference class, E0 is a stricter grade used in China. |
-| **ENF** | Chinese formaldehyde emission grade (GB/T 39600) | Strictest formaldehyde emission grade in China's wood-based panel grading standard. |
+| **ENF** | Low-emission grade name on some panel reports | A formaldehyde emission grade name that appears on some wood-based panel reports. It does not replace the destination-market requirement: specify [TSCA Title VI / CARB Phase 2](https://www.epa.gov/formaldehyde/formaldehyde-emission-standards-composite-wood-products), [EU REACH Annex XVII entry 77](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1464), or a project-specified emission limit. |
 | **FSC** | Forest Stewardship Council | Certification of responsible forest management and chain of custody for wood products. |
 | **PEFC** | Program for the Endorsement of Forest Certification | Alternative forest certification scheme. |
 | **CAL 117 / TB 117-2013** | California Technical Bulletin 117-2013 | California smolder-resistance standard for upholstered furniture. |

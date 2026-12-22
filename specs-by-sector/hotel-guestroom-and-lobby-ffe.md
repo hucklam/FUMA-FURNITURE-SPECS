@@ -81,7 +81,7 @@ Specification tip: name the **surface, substrate, substrate grade, emission clas
 
 | Region | Standard | What it covers | Hotel relevance |
 | --- | --- | --- | --- |
-| **United States** | CAL TB 117-2013 (California Technical Bulletin 117-2013) | Smolder (cigarette) resistance of cover fabric, barrier materials, resilient filling materials and decking materials of upholstered furniture | Widely referenced by US hotel projects; it is not an open-flame test of the complete item |
+| **United States** | CAL TB 117-2013 (California Technical Bulletin 117-2013), required nationwide by federal [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (US exclusive) | Smolder (cigarette) resistance of cover fabric, barrier materials, resilient filling materials and decking materials of upholstered furniture | Federal requirement for upholstered furniture manufactured, imported or reupholstered on or after 25 June 2021, with a permanent CPSC compliance label required from 25 June 2022 ([CPSC upholstered furniture FAQ](https://www.cpsc.gov/FAQ/Upholstered-Furniture)); it is not an open-flame test of the complete item |
 | **United States** | TB 133 | Full-scale open-flame test of seating | Still named in some public-occupancy specifications |
 | **United States** | 16 CFR 1632 / 16 CFR 1633 | Mattress flammability (federal) | Mattresses, usually outside the casegoods package |
 | **United Kingdom** | BS 5852 | Ignitability of upholstered seating with smoldering and flaming sources | "BS 5852 compliant" is not enough; name the ignition source (for example Crib 5) |
@@ -237,7 +237,7 @@ Emission class (E0/E1, TSCA Title VI) does not indicate moisture resistance. Moi
 | --- | --- |
 | Composite wood emissions | US projects require TSCA Title VI compliance (hardwood plywood 0.05 ppm, particleboard 0.09 ppm, MDF 0.11 ppm, thin MDF 0.13 ppm) with finished-goods labeling; CARB Phase 2 limits are aligned |
 | California Proposition 65 | Check whether warnings apply to materials used, such as foams, plastics, coatings and adhesives |
-| Upholstered items | CAL TB 117-2013 smolder resistance is widely referenced; local codes or operators may add requirements |
+| Upholstered items | CAL TB 117-2013 smolder resistance is required nationwide by federal [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (US exclusive); local codes or operators may add requirements |
 | Bed sizes | US king is commonly 76 x 80 in (about 1,930 x 2,032 mm) and queen 60 x 80 in (about 1,524 x 2,032 mm); other markets use different "king" sizes. State mattress length and width in mm and inches |
 | Casegoods dimensions | US drawings may use inches; state mm on shop drawings and show both units where helpful |
 

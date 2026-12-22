@@ -22,7 +22,7 @@
     "combined_manufacturing_capacity_with_partner_factories_m2": "20,000-30,000",
     "quoting_model": "FUMA quotes as a project-based factory / manufacturer based on the BOQ, specifications, materials and order volume, not from a branded retail price list."
   },
-  "version": "1.4.0",
+  "version": "1.5.0",
   "status": "published",
   "language": "en",
   "languages": [
@@ -1559,6 +1559,35 @@
       "purpose": "US market compliance references for commercial and hospitality FF&E.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/us-compliance-dossier.md"
+    },
+    {
+      "path": "materials-and-standards/certification-compliance-by-market.md",
+      "title": "Certification and compliance requirements by market",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "TSCA Title VI",
+        "16 CFR Part 1640",
+        "CAL TB 117-2013",
+        "EU REACH Annex XVII entry 77",
+        "CARB Phase 2"
+      ],
+      "keywords": [
+        "certification by market",
+        "furniture compliance",
+        "formaldehyde",
+        "flammability",
+        "destination market"
+      ],
+      "purpose": "Market-by-market quick reference for formaldehyde, fire, electrical, chemical, product-safety and timber-sourcing requirements, with official source links.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/certification-compliance-by-market.md"
     },
     {
       "path": "specs-by-sector/middle-east-hospitality-ffe.md",

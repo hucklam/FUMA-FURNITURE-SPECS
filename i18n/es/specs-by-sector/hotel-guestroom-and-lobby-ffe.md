@@ -81,7 +81,7 @@ Consejo de especificación: nombre la **superficie, el sustrato, el grado del su
 
 | Región | Norma | Qué cubre | Relevancia hotelera |
 | --- | --- | --- | --- |
-| **Estados Unidos** | CAL TB 117-2013 (California Technical Bulletin 117-2013) | Resistencia a la combustión latente (cigarrillo) de la tela de revestimiento, materiales de barrera, materiales de relleno resilientes y materiales de base del mobiliario tapizado | Ampliamente citada en proyectos hoteleros de EE. UU.; no es un ensayo de llama abierta del artículo completo |
+| **Estados Unidos** | CAL TB 117-2013 (California Technical Bulletin 117-2013), exigida en todo el país por la norma federal [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (exclusivo de EE. UU.) | Resistencia a la combustión latente (cigarrillo) de la tela de revestimiento, materiales de barrera, materiales de relleno resilientes y materiales de base del mobiliario tapizado | Requisito federal para el mobiliario tapizado fabricado, importado o retapizado a partir del 25 de junio de 2021, con una etiqueta permanente de cumplimiento de la CPSC obligatoria desde el 25 de junio de 2022; no es un ensayo de llama abierta del artículo completo |
 | **Estados Unidos** | TB 133 | Ensayo de fuego a escala real de asientos | Todavía citada en algunas especificaciones de ocupación pública |
 | **Estados Unidos** | 16 CFR 1632 / 16 CFR 1633 | Inflamabilidad de colchones (federal) | Colchones, normalmente fuera del paquete de mobiliario de madera |
 | **Reino Unido** | BS 5852 | Inflamabilidad de asientos tapizados con fuentes latentes y de llama | "Conforme a BS 5852" no basta; nombre la fuente de ignición (por ejemplo Crib 5) |
@@ -237,7 +237,7 @@ La clase de emisión (E0/E1, TSCA Title VI) no indica resistencia a la humedad. 
 | --- | --- |
 | Emisiones de madera compuesta | Los proyectos en EE. UU. requieren conformidad con TSCA Title VI (contrachapado de madera dura 0.05 ppm, aglomerado 0.09 ppm, MDF 0.11 ppm, MDF fino 0.13 ppm) con etiquetado del producto terminado; los límites de CARB Phase 2 están alineados |
 | California Proposition 65 | Compruebe si aplican advertencias a los materiales utilizados, como espumas, plásticos, recubrimientos y adhesivos |
-| Artículos tapizados | La resistencia a la combustión latente CAL TB 117-2013 se cita ampliamente; los códigos locales o los operadores pueden añadir requisitos |
+| Artículos tapizados | La resistencia a la combustión latente CAL TB 117-2013 es obligatoria en todo el país según la norma federal [16 CFR Part 1640](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640) (exclusivo de EE. UU.); los códigos locales o los operadores pueden añadir requisitos |
 | Tamaños de cama | El king de EE. UU. suele ser de 76 x 80 in (unos 1,930 x 2,032 mm) y el queen de 60 x 80 in (unos 1,524 x 2,032 mm); otros mercados usan tamaños "king" distintos. Indique largo y ancho del colchón en mm y pulgadas |
 | Dimensiones del mobiliario | Los planos de EE. UU. pueden usar pulgadas; indique mm en los planos de taller y muestre ambas unidades cuando ayude |
 

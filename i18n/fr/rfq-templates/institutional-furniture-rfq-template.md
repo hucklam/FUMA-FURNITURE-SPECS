@@ -53,7 +53,7 @@ Une demande de devis prête à l'emploi pour du mobilier de projet sourcé aupr�
 | Ferrures | [Marque ou qualité], charnières [ ], coulisses [ ], serrures [ ] | Indiquer la marque ou une qualité équivalente |
 | Tissu de revêtement | Composition [ ], abrasion [ ] cycles Martindale, norme au feu [ ] | Joindre la référence du tissu |
 | Mousse | Densité [ ] kg/m³, norme au feu [ ] | |
-| Conformité en matière d'émissions | [TSCA Title VI / CARB P2 / E1 / ENF / autre] | Dépend du marché de destination |
+| Conformité en matière d'émissions | [TSCA Title VI / CARB P2 / REACH de l'UE, annexe XVII, entrée 77 / limite d'émission fixée par le projet / autre] | Dépend du marché de destination |
 | Réaction au feu / inflammabilité | [TB 117-2013 / BS 5852 Crib 5 / EN 1021-1/-2 / niveau de risque BS 7176 / autre] | Indiquer la norme et la source d'inflammation |
 | Norme de performance | [ANSI/BIFMA X5.x / EN 1729 / EN 527 / EN 16139 / autre] | Préciser si un rapport d'essai est exigé |
 | Références de couleur / finition | [Codes de finition, RAL, NCS, références d'échantillons] | |
@@ -142,7 +142,7 @@ Une demande de devis prête à l'emploi pour du mobilier de projet sourcé aupr�
 | 2 | **Type et classe de support** | Panneau de particules / MDF / contreplaqué, classe, densité le cas échéant | Un panneau de plus faible densité, avec une tenue des vis et une durabilité moindres |
 | 3 | **Épaisseur du support** | Épaisseur en mm pour plateaux, côtés, étagères, fonds, fonds de tiroir | Des panneaux plus fins qui fléchissent ou se desserrent avec le temps |
 | 4 | **Type et épaisseur de surface** | HPL / MFC / placage, épaisseur de surface le cas échéant | Du mélaminé substitué au HPL sur les plateaux très sollicités |
-| 5 | **Classe d'émission** | TSCA Title VI / CARB P2 / E1 / ENF, selon les exigences de la destination | Des panneaux à émissions plus élevées utilisés sans documentation |
+| 5 | **Classe d'émission** | TSCA Title VI / CARB P2 / REACH de l'UE, annexe XVII, entrée 77, ou une limite d'émission fixée par le projet, selon les exigences de la destination | Des panneaux à émissions plus élevées utilisés sans documentation |
 | 6 | **Matériau et épaisseur du chant** | ABS / PVC, 1,0 mm ou 2,0 mm sur les chants apparents, profil | Des chants fins qui s'écaillent, des âmes exposées, un gonflement à l'humidité |
 | 7 | **Épaisseur de paroi et section de la structure acier** | Épaisseur de paroi en mm par composant et dimensions de section du tube | Des tubes plus fins, des structures plus légères, un ballant sous charge |
 | 8 | **Finition métallique et protection contre la corrosion** | Épaisseur de peinture poudre, prétraitement, heures de brouillard salin | Un revêtement trop fin, de la rouille en milieu humide ou côtier |
