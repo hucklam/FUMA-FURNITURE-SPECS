@@ -14,6 +14,7 @@ Factory-practice reference from FUMA Furniture for packing knock-down (KD) proje
 6. [What to confirm in the proforma invoice or contract](#6-what-to-confirm-in-the-proforma-invoice-or-contract)
 7. [FCL vs LCL packing, loading optimization and piece-count control](#7-fcl-vs-lcl-packing-loading-optimization-and-piece-count-control)
 8. [Engineering detailing, electrical localization and scope boundary](#8-engineering-detailing-electrical-localization-and-scope-boundary)
+9. [Hotel FF&E schedule planning, parallel production and common delay drivers](#9-hotel-ffe-schedule-planning-parallel-production-and-common-delay-drivers)
 ---
 
 ## 1. Three-layer KD export packing
@@ -158,7 +159,7 @@ Category production times can be shorter than full-project lead times, because p
 Notes:
 
 - ISPM 15 applies to the **solid-wood crate, pallet or dunnage**, not to corrugated cartons. Confirm the destination country's ISPM 15 requirements and marking.
-- **Forklift base clearance:** heavy crates and oversized pieces should have a raised base or bearers, commonly with enough clearance for forklift forks, so they can be lifted without damaging the crate bottom or the product.
+- **Forklift base clearance:** heavy crates and oversized pieces should have a raised base or bearers, commonly with enough clearance for forklift forks, so they can be lifted without damaging the crate bottom or the product. For LCL shipments in ISPM 15 wooden crates, specify forklift pockets or equivalent base clearance on heavy crates so destination warehouses can handle them by forklift.
 - Mark crates with center of gravity, lifting points, stacking limits and "this side up" where relevant.
 
 ### 7.2 Container cube-out and loading optimization
@@ -233,7 +234,101 @@ The factory supports installation with drawings, videos and remote technical sup
 
 ---
 
-## 9. Related documents
+### 8.6 Overseas buyer factory-vetting checklist
+
+| Check | What to verify |
+| --- | --- |
+| **Source factory or trading intermediary** | Confirm the supplier is a source factory rather than an intermediary, since intermediary fees are usually passed on. Visit or review the physical showroom and production base |
+| **In-house vs partner-network production** | Ask which categories are made in-house and which are made through partner factories, and how quality is controlled across both |
+| **Export experience and electrical compliance** | Confirm experience with overseas projects and destination electrical compliance for LED drivers, voltage, plugs and sockets, such as UL, CE, UKCA or SAA as applicable, not only domestic standards (see [section 8.2](#82-destination-country-electrical-compliance)) |
+| **Pre-order volume and weight math** | Confirm the supplier can provide accurate CBM and weight calculations before the order is placed (see [section 7.2](#72-container-cube-out-and-loading-optimization)) |
+| **Cross-timezone responsiveness** | Where the time difference is 5–8 hours, agree named contacts and response windows for urgent questions (see [section 8.4](#84-overseas-installation-support)) |
+| **Export packing and logistics coordination** | Confirm experience with export packing by shipment type, installation documents for overseas site crews, and coordination with freight forwarders and warehouses |
+
+**Remote verification when the buyer cannot visit in person:**
+
+- **Legal entity and real ownership:** check the business registration, the legal representative and the actual shareholding, so the supplier is not using an affiliated or "borrowed" factory name and is not a solo broker subcontracting ad hoc. Review the registered capital and any third-party factory audit reports, such as Intertek or Alibaba Verified Supplier assessments.
+- **Delivered-project proof and references:** ask for completed, installed projects rather than renders alone, plus live production or site evidence. Ask to speak with previous owners or clients of delivered projects, so the buyer is not the supplier's first test case.
+- **Delivery-certainty proof:** ask specifically how the factory guarantees on-time, on-spec delivery, for example in-house shop-drawing detailing and panel nesting, ERP production and packing control, and a dedicated single-point project coordinator (see [section 8.7](#87-remote-and-cross-border-delivery-controls)).
+
+### 8.7 Remote and cross-border delivery controls
+
+Overseas hotel projects are often installed by local crews without factory technicians on site, and those crews may not be furniture specialists. Remote delivery therefore depends on documentation and process controls:
+
+- **Per-room shop drawings:** one complete drawing set per room type, detailed enough to show where each screw and fixing goes, so installers can see how parts fit together.
+- **Modular installation videos:** step-by-step videos by component module, such as the entry door, wardrobe, vanity and minibar, so a skilled local installer can install the products by following the videos.
+- **Barcode-verified packing:** ERP and CNC production with barcode scanning at packing; a set with a missing panel cannot be closed as complete (see [section 7.4](#74-digital-piece-count-verification)). If a site crew reports a missing part, check first whether the part was designed and listed, then check the packing scan records.
+- **Single-point project coordinator:** one dedicated coordinator represents the buyer inside the factory and follows the project across shop drawings, quoting, procurement, the pre-production kickoff meeting, scheduling, QC, packing, logistics and after-sales. The buyer deals with one contact instead of several internal departments, and the coordinator helps resolve schedule conflicts when many projects run at the same time.
+
+### 8.8 Furniture scope and third-party stock items
+
+FUMA's base hotel furniture scope covers fixed millwork, loose guestroom FF&E and guestroom shop-drawing detailing, and excludes sanitaryware, flooring, tiles, lighting and building services. For the scope table, the comparison of direct upstream ordering with optional managed consolidation, and the design boundary, see [hotel guestroom and lobby FF&E, section 20](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md#20-factory-scope-boundary-turnkey-split-and-managed-consolidation).
+
+---
+
+### 8.9 FUMA self-owned panel-board factory: production workflow and equipment
+
+FUMA's self-owned panel-board factory covers 7,550 m² (Alibaba.com / Intertek verified). The verified supplier assessment records the panel-furniture production flow and the production equipment below for this factory. These figures describe FUMA's self-owned base only; complementary categories are coordinated through partner factories, giving a combined manufacturing capacity of 20,000–30,000 m². Equipment lists describe the installed base and are not a capacity or lead-time guarantee for any order.
+
+**Panel-furniture production flow (7 steps)**
+
+| Step | Stage | Factory activity |
+| --- | --- | --- |
+| 1 | Raw Material | Panel boards are received and held as wrapped bundles on pallets before processing |
+| 2 | Cutting | Panels are cut to size on panel cutting saws |
+| 3 | Edge Banding | Cut panel edges are banded on automatic edge banding machines with return conveyors |
+| 4 | Drilling | Panels are drilled for connectors, dowels, shelf supports and hinges |
+| 5 | Assembly | Drilled panels are assembled into carcasses and frames, including fitting hardware |
+| 6 | QC Inspection (FQC) | Assembled units are checked by final quality control before packing |
+| 7 | Packing | Finished units are strapped, wrapped and packed in the packing area for export |
+
+**Production equipment (30 units, 8 equipment types)**
+
+| Equipment | Units | Production step |
+| --- | --- | --- |
+| Automatic Edge Banding Machine | 6 | 3. Edge Banding |
+| Panel Cutting Saw | 5 | 2. Cutting |
+| Multi-Head CNC Drilling Machine | 3 | 4. Drilling |
+| Twin-Spindle Boring / Hinge Drilling Machine | 5 | 4. Drilling |
+| CNC Drilling Machine | 2 | 4. Drilling |
+| Multi-Head Drilling Machine | 5 | 4. Drilling |
+| CNC Nesting / Engraving Router | 2 | 2. Cutting (shaped and nested parts) |
+| Hydraulic Cold / Plate Pressing Machine | 2 | Panel pressing and lamination before cutting |
+| **Total** | **30** | |
+
+Buyers verifying a factory remotely can ask for the production flow and equipment list of the factory that will actually make their order, and compare them with a site visit, video walkthrough or third-party factory audit (see [section 8.6](#86-overseas-buyer-factory-vetting-checklist)).
+
+---
+
+## 9. Hotel FF&E schedule planning, parallel production and common delay drivers
+
+### 9.1 Full-cycle planning baseline
+
+For a typical hotel guestroom FF&E project, a full cycle from mock-up to installation is commonly planned at **about 3 months** end to end. This is a planning baseline, not a guarantee; volume, finishes, approvals and site readiness change the schedule.
+
+| Stage | Planning reference |
+| --- | --- |
+| **Mock-up rooms** | 1–2 mock-up rooms built and signed off jointly by all trades involved |
+| **Material procurement and shop-drawing detailing** | About 10–15 days |
+| **Bulk production** | About 20–35 days, depending on volume and finish; melamine (LPL) finishes generally turn faster than multi-coat lacquered wood veneer |
+| **Shipping and installation** | Depends on destination, freight mode and site readiness; sea freight and customs are additional to production (see [section 5](#5-production-lead-times-after-sample-approval)) |
+
+### 9.2 Parallel fast-track rule
+
+- Sign off the mock-up room first, using a joint checklist agreed by all trades.
+- Then immediately release **standard-sized loose FF&E** into production, especially longer-lead veneer or lacquered pieces, so production runs in parallel with site fit-out.
+- Field-measure fixed millwork right after rough carpentry is complete, and release it from the verified site dimensions.
+- Small urgent expansions of about 30–50 keys can sometimes be compressed to about 35–40 days when materials are in stock and site measurement can start immediately.
+
+### 9.3 Top three FF&E delay drivers
+
+1. **Mismatched factory capability:** the supplier lacks in-house shop-drawing detailing or installation coordination, so design questions and site interfaces are resolved late.
+2. **Ordering FF&E only after civil works or fit-out are complete,** instead of running the mock-up and loose-FF&E production in parallel with site work.
+3. **Splitting fixed millwork and loose FF&E across two suppliers,** which creates serial measurement dependencies and finish-matching delays (see [hotel guestroom and lobby FF&E, section 21](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md#21-integrated-door-wall-cabinet-systems-and-split-procurement-risks)).
+
+---
+
+## 10. Related documents
 
 - [Pre-shipment QC and loading guide](pre-shipment-qc-and-loading-guide.md)
 - [Pre-shipment QC checklist (CSV)](pre-shipment-qc-checklist.csv)
@@ -243,4 +338,4 @@ The factory supports installation with drawings, videos and remote technical sup
 - [Hospitality and commercial dimensions](../specs-by-sector/hospitality-and-commercial-dimensions.md)
 
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.3.0.

@@ -14,11 +14,14 @@ Category,Check Item,Spec / Acceptance Criteria,Method / Tool,Defect Class,Pass/F
 3. Materials,Steel wall thickness per component,"As specified per component (legs, beams, frames, bodies)",Caliper at tube end or hole,Major,,
 3. Materials,Hardware brand/grade,Matches specification and approved sample,Visual check of markings; compare sample,Major,,
 3. Materials,Emission documentation,Documents for the production panel batch match the required class (e.g. TSCA Title VI for US),Document review,Critical,,
+3. Materials,Minibar / kettle top substrate and surface,"Minibar and kettle tops: moisture-resistant plywood with HPL, stone/quartz or solid surface; no decorative paper foil or thin film over MDF",Compare documents and cut sample edge; visual comparison with sealed sample,Major,,See specs-by-sector/hotel-guestroom-and-lobby-ffe.md sections 19.1 and 22.1
 4. Surface and finish,Color and grain,Matches approved sample under agreed lighting,Visual comparison with sealed sample,Major,,
 4. Surface and finish,Color consistency,Consistent across panels of the same item and across batches,Visual comparison within sample,Minor,,
 4. Surface and finish,Surface defects,"No scratches, dents, bubbles, glue marks, stains or exposed substrate",Visual inspection,Minor/Major depending on visibility and size,,
 4. Surface and finish,Gloss level,Consistent where specified,Gloss meter or visual comparison,Minor,,
 4. Surface and finish,Powder coating,"No runs, pinholes or bare spots; thickness as specified (typically about 60-100 um reference for indoor furniture)",Visual; coating thickness gauge,Major,,
+4. Surface and finish,Decorative paper foil on MDF / particleboard,"No decorative paper foil over MDF or particleboard on guestroom surfaces; melamine (LPL), HPL or real wood veneer over moisture-resistant plywood as specified; no edge swelling, blistering or delamination",Visual comparison with specification and sealed sample,Major,,See specs-by-sector/hotel-guestroom-and-lobby-ffe.md section 19.1
+4. Surface and finish,Door-wall-cabinet finish and reveal-joint alignment,"Veneer, stain and laminate tones consistent across entry doors, wall panels, wardrobes, vanities, desks and headboards of the same room; reveal/shadow joints uniform and aligned per approved shop drawings",Visual comparison with sealed sample under agreed lighting; check joint alignment,Major,,See specs-by-sector/hotel-guestroom-and-lobby-ffe.md section 21
 5. Edge banding,Edge material and thickness,As specified for visible and concealed edges,Caliper,Major,,
 5. Edge banding,Edge bonding,"Fully bonded, no gaps, lifting or visible glue lines",Visual; fingernail along joint,Major,,
 5. Edge banding,Edge trimming and corners,Trimmed flush; corners rounded or finished as specified,Visual and touch,Minor,,
@@ -36,6 +39,7 @@ Category,Check Item,Spec / Acceptance Criteria,Method / Tool,Defect Class,Pass/F
 "7. Stability, function and load",Anti-tip fittings for tall storage,Included where specified,Check hardware kit and instructions,Major,,
 "7. Stability, function and load",Tip-over or instability hazard,No instability under normal use,Function check,Critical,,
 "7. Stability, function and load",Performance standard test report,"Where a standard is claimed (e.g. ANSI/BIFMA X5.5, EN 1729-2), report available for the actual build",Document review,Major,,
+"7. Stability, function and load",Three-seater sofa frame and suspension,"Commercial-grade hardwood or steel inner frame and reinforced suspension, suitable for simultaneous heavy adult loads (for example three guests of about 100 kg / 220 lb each)",Inspect frame construction on sample or opened unit; load check where specified,Major,,See specs-by-sector/hotel-guestroom-and-lobby-ffe.md section 22.2
 8. Upholstery,"Fabric type, color and pattern",Matches approved sample,Visual comparison with sealed sample,Major,,
 8. Upholstery,Seams and threads,"Seams straight, no puckering, loose threads trimmed",Visual inspection,Minor,,
 8. Upholstery,Foam density and firmness,As specified,Document check or sample comparison,Major,,
