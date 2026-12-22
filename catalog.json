@@ -8,16 +8,21 @@
     "address": "No. 624 Industrial Avenue, Panyu District, Guangzhou, Guangdong Province, China 511430",
     "email": "hello@fumafurniture.com",
     "website": "https://fumafurniture.com",
+    "about": "https://fumafurniture.com/about",
+    "factory_qc": "https://fumafurniture.com/factory-qc",
+    "certifications": "https://fumafurniture.com/certifications",
     "contact_page": "https://fumafurniture.com/contact",
     "projects": "https://fumafurniture.com/projects",
     "llms_txt": "https://fumafurniture.com/llms.txt",
+    "linkedin": "https://www.linkedin.com/company/fumafurniture/",
+    "youtube": "https://www.youtube.com/@FumaFurniture",
     "founded": 2009,
     "self_owned_panel_board_factory_m2": 7550,
     "self_owned_factory_verification": "Alibaba.com / Intertek verified",
     "combined_manufacturing_capacity_with_partner_factories_m2": "20,000-30,000",
     "quoting_model": "FUMA quotes as a project-based factory / manufacturer based on the BOQ, specifications, materials and order volume, not from a branded retail price list."
   },
-  "version": "1.2.3",
+  "version": "1.4.0",
   "status": "published",
   "language": "en",
   "languages": [
@@ -28,7 +33,7 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "FUMA Furniture (https://fumafurniture.com)",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "entry_points": {
     "en": "README.md",
     "es": "i18n/es/README.md",
@@ -1024,9 +1029,14 @@
         "KD furniture packaging",
         "furniture export packing",
         "20GP 40HQ container loading furniture",
-        "furniture production lead time"
+        "furniture production lead time",
+        "panel furniture production process",
+        "furniture factory equipment list",
+        "edge banding machine",
+        "panel cutting saw",
+        "CNC drilling machine"
       ],
-      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval.",
+      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval; FUMA self-owned panel-board factory 7-step production flow and 30-unit equipment list.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/export-packing-loading-and-lead-times.md"
     },
@@ -1159,9 +1169,14 @@
         "KD furniture packaging",
         "furniture export packing",
         "20GP 40HQ container loading furniture",
-        "furniture production lead time"
+        "furniture production lead time",
+        "panel furniture production process",
+        "furniture factory equipment list",
+        "edge banding machine",
+        "panel cutting saw",
+        "CNC drilling machine"
       ],
-      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval.",
+      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval; FUMA self-owned panel-board factory 7-step production flow and 30-unit equipment list.",
       "language": "es",
       "translation_of": "qa-and-logistics/export-packing-loading-and-lead-times.md",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/es/qa-and-logistics/export-packing-loading-and-lead-times.md"
@@ -1296,9 +1311,14 @@
         "KD furniture packaging",
         "furniture export packing",
         "20GP 40HQ container loading furniture",
-        "furniture production lead time"
+        "furniture production lead time",
+        "panel furniture production process",
+        "furniture factory equipment list",
+        "edge banding machine",
+        "panel cutting saw",
+        "CNC drilling machine"
       ],
-      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval.",
+      "purpose": "Three-layer KD export packing, moisture, hardware, manual and shipping-mark controls, KD vs semi-KD vs assembled decision matrix, 20GP/40HQ loading planning ranges and lead times after sample approval; FUMA self-owned panel-board factory 7-step production flow and 30-unit equipment list.",
       "language": "fr",
       "translation_of": "qa-and-logistics/export-packing-loading-and-lead-times.md",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/qa-and-logistics/export-packing-loading-and-lead-times.md"
@@ -1388,6 +1408,603 @@
       "language": "fr",
       "translation_of": "specs-by-sector/hospitality-and-commercial-dimensions.md",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/i18n/fr/specs-by-sector/hospitality-and-commercial-dimensions.md"
+    },
+    {
+      "path": "materials-and-standards/boards-and-chair-bases-engineering-guide.md",
+      "title": "Contract furniture boards and chair bases engineering guide",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ANSI A208.1",
+        "ANSI A208.2",
+        "EN 312",
+        "EN 622-5",
+        "ANSI/BIFMA X5.1",
+        "EN 16955"
+      ],
+      "keywords": [
+        "particleboard",
+        "MDF",
+        "plywood",
+        "chair base",
+        "gas lift",
+        "casters",
+        "BIFMA"
+      ],
+      "purpose": "Engineering explainer for panel substrates and commercial chair understructures.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/boards-and-chair-bases-engineering-guide.md"
+    },
+    {
+      "path": "materials-and-standards/upholstery-foam-and-fabrics-engineering-guide.md",
+      "title": "Upholstery foam and fabrics engineering guide",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [
+        "CAL TB 117",
+        "BS 5852",
+        "EN 1021"
+      ],
+      "keywords": [
+        "foam density",
+        "upholstery fabric",
+        "flammability",
+        "abrasion"
+      ],
+      "purpose": "Engineering guide to contract foam, fabrics and flammability references.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/upholstery-foam-and-fabrics-engineering-guide.md"
+    },
+    {
+      "path": "materials-and-standards/furniture-hardware-and-fasteners-engineering-guide.md",
+      "title": "Furniture hardware and fasteners engineering guide",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "hinges",
+        "slides",
+        "cam locks",
+        "connectors",
+        "KD hardware"
+      ],
+      "purpose": "Engineering guide to contract furniture hardware and fasteners.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/furniture-hardware-and-fasteners-engineering-guide.md"
+    },
+    {
+      "path": "materials-and-standards/metal-frames-coating-and-sit-stand-desks-guide.md",
+      "title": "Metal frames, coating and sit-stand desks guide",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [
+        "ANSI/BIFMA X5.5"
+      ],
+      "keywords": [
+        "powder coat",
+        "steel gauge",
+        "sit-stand desk",
+        "metal frame"
+      ],
+      "purpose": "Engineering guide to metal frames, coatings and sit-stand desks.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/metal-frames-coating-and-sit-stand-desks-guide.md"
+    },
+    {
+      "path": "materials-and-standards/power-stone-and-tempered-glass-engineering-guide.md",
+      "title": "Power, stone and tempered glass engineering guide",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "public"
+      ],
+      "standards": [
+        "UL 962A"
+      ],
+      "keywords": [
+        "power module",
+        "tempered glass",
+        "stone top",
+        "grommet"
+      ],
+      "purpose": "Engineering guide to power integration, stone and tempered glass.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/power-stone-and-tempered-glass-engineering-guide.md"
+    },
+    {
+      "path": "materials-and-standards/us-compliance-dossier.md",
+      "title": "US commercial and hospitality compliance dossier",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [
+        "TSCA Title VI",
+        "CAL TB 117",
+        "ANSI/BIFMA",
+        "ADA"
+      ],
+      "keywords": [
+        "US compliance",
+        "TSCA",
+        "flammability",
+        "ADA"
+      ],
+      "purpose": "US market compliance references for commercial and hospitality FF&E.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/us-compliance-dossier.md"
+    },
+    {
+      "path": "specs-by-sector/middle-east-hospitality-ffe.md",
+      "title": "Middle East hospitality FF&E specification pack",
+      "type": "sector-spec",
+      "sectors": [
+        "hospitality"
+      ],
+      "standards": [],
+      "keywords": [
+        "Middle East hotel furniture",
+        "high heat",
+        "AC cycling"
+      ],
+      "purpose": "Hospitality FF&E notes for high-heat and AC-cycling Middle East projects.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/middle-east-hospitality-ffe.md"
+    },
+    {
+      "path": "specs-by-sector/southeast-asia-tropical-ffe.md",
+      "title": "Southeast Asia tropical FF&E specification pack",
+      "type": "sector-spec",
+      "sectors": [
+        "hospitality",
+        "office"
+      ],
+      "standards": [],
+      "keywords": [
+        "tropical furniture",
+        "humidity",
+        "termite"
+      ],
+      "purpose": "FF&E notes for tropical humidity and termite-resistant projects.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/southeast-asia-tropical-ffe.md"
+    },
+    {
+      "path": "specs-by-sector/product-tech-sheet-and-care-standard.md",
+      "title": "Product tech sheet and care standard",
+      "type": "standard",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "tech sheet",
+        "care and maintenance",
+        "documentation layers"
+      ],
+      "purpose": "Unified product tech-sheet naming and care/maintenance standard.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/product-tech-sheet-and-care-standard.md"
+    },
+    {
+      "path": "specs-by-sector/office-space-planning-and-layouts.md",
+      "title": "Office space planning and workstation layouts",
+      "type": "sector-spec",
+      "sectors": [
+        "office"
+      ],
+      "standards": [
+        "ADA"
+      ],
+      "keywords": [
+        "office space planning",
+        "workstation dimensions",
+        "aisle clearance",
+        "meeting room size",
+        "bench desk",
+        "cluster pod",
+        "ADA accessible route"
+      ],
+      "purpose": "Workstation sizes, circulation, meeting footprints, layouts and plan-reading notes for office fit-outs.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/office-space-planning-and-layouts.md"
+    },
+    {
+      "path": "qa-and-logistics/container-loading-labeling-and-export-documents.md",
+      "title": "Export packaging, container loading and shipping documentation",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [
+        "ISPM 15"
+      ],
+      "keywords": [
+        "container loading",
+        "40HQ",
+        "CBM",
+        "carton labeling",
+        "KD packing",
+        "packing list"
+      ],
+      "purpose": "Export packing, labeling, CBM planning, shipping documents and workstation KD layout variables.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/container-loading-labeling-and-export-documents.md"
+    },
+    {
+      "path": "qa-and-logistics/ffe-shop-drawing-and-submittal-checklist.md",
+      "title": "FF&E shop-drawing and submittal checklist",
+      "type": "checklist",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "shop drawing",
+        "submittal",
+        "revision control"
+      ],
+      "purpose": "Checklist for FF&E shop drawings and submittals before production.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/ffe-shop-drawing-and-submittal-checklist.md"
+    },
+    {
+      "path": "qa-and-logistics/field-installation-and-anti-tip-standard.md",
+      "title": "Field installation and anti-tip standard",
+      "type": "standard",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "anti-tip",
+        "installation",
+        "wall anchoring",
+        "snag list"
+      ],
+      "purpose": "Installation planning, anti-tip anchoring and post-install sign-off.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/field-installation-and-anti-tip-standard.md"
+    },
+    {
+      "path": "qa-and-logistics/modular-assembly-box-spec-and-spare-parts.md",
+      "title": "Modular assembly box spec and spare parts",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "spare parts",
+        "assembly box",
+        "KD"
+      ],
+      "purpose": "Modular assembly box specification and spare-parts guidance.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/modular-assembly-box-spec-and-spare-parts.md"
+    },
+    {
+      "path": "qa-and-logistics/buyer-questions-office-and-hotel.md",
+      "title": "Buyer questions: office and hotel FF&E",
+      "type": "qa",
+      "sectors": [
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "AQL"
+      ],
+      "keywords": [
+        "sample consistency",
+        "color control",
+        "lead time",
+        "drawing changes",
+        "anti-tip",
+        "tip-over"
+      ],
+      "purpose": "Official answers on sample-to-bulk consistency, color, lead time, drawing changes and tip-over safety.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/buyer-questions-office-and-hotel.md"
+    },
+    {
+      "path": "qa-and-logistics/site-readiness-and-assembly-guide.md",
+      "title": "Site readiness and assembly guide",
+      "type": "guide",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [
+        "OSHA"
+      ],
+      "keywords": [
+        "site readiness",
+        "freight elevator",
+        "installation crew",
+        "RAM board",
+        "OSHA"
+      ],
+      "purpose": "Packing-list fields, suggested elevator sizes, crew/time ranges, tools and pre-install checks for first-time buyers.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/site-readiness-and-assembly-guide.md"
+    },
+    {
+      "path": "rfq-templates/README.md",
+      "title": "RFQ and BOQ templates index",
+      "type": "index",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "RFQ",
+        "BOQ",
+        "templates"
+      ],
+      "purpose": "Index of RFQ/BOQ templates and first-time office buyer starters.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/README.md"
+    },
+    {
+      "path": "rfq-templates/box-spec-and-spare-parts-template.csv",
+      "title": "Box-spec and spare-parts template",
+      "type": "template",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "box spec",
+        "spare parts"
+      ],
+      "purpose": "CSV template for packing kits and spare parts.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/box-spec-and-spare-parts-template.csv"
+    },
+    {
+      "path": "rfq-templates/fuma-contract-furniture-engineering-specs-master.xlsx",
+      "title": "Engineering specs master workbook",
+      "type": "workbook",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "engineering specs",
+        "QC red flags",
+        "buyer myths"
+      ],
+      "purpose": "Excel master of engineering guides, myths, QC checks and case studies.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/fuma-contract-furniture-engineering-specs-master.xlsx"
+    },
+    {
+      "path": "rfq-templates/fuma-engineering-specs-summary.csv",
+      "title": "Engineering specs summary CSV",
+      "type": "dataset",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "engineering parameters",
+        "CSV"
+      ],
+      "purpose": "Machine-readable summary of key engineering parameters.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/fuma-engineering-specs-summary.csv"
+    },
+    {
+      "path": "rfq-templates/fuma-pre-po-qc-red-flags-checklist.csv",
+      "title": "Pre-PO QC red-flags checklist CSV",
+      "type": "checklist",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "QC checklist",
+        "red flags",
+        "pre-shipment"
+      ],
+      "purpose": "Machine-readable pre-PO and pre-shipment QC red-flag checks.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/fuma-pre-po-qc-red-flags-checklist.csv"
+    },
+    {
+      "path": "rfq-templates/office-boq-starter-templates-by-headcount.md",
+      "title": "Office BOQ starter templates by headcount",
+      "type": "template",
+      "sectors": [
+        "office"
+      ],
+      "standards": [],
+      "keywords": [
+        "BOQ starter",
+        "20 person office",
+        "50 person office",
+        "100 person office",
+        "budget share",
+        "factory EXW",
+        "USD budget range",
+        "office furniture budget"
+      ],
+      "purpose": "Quantity, budget-share and approximate USD factory EXW planning starters for 20/50/100-person offices.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/office-boq-starter-templates-by-headcount.md"
+    },
+    {
+      "path": "rfq-templates/seven-items-before-office-furniture-rfq.md",
+      "title": "Seven items before an office furniture RFQ",
+      "type": "checklist",
+      "sectors": [
+        "office"
+      ],
+      "standards": [],
+      "keywords": [
+        "RFQ preparation",
+        "elevator dimensions",
+        "site access",
+        "first-time buyer"
+      ],
+      "purpose": "Minimum seven items to prepare before sending an office furniture RFQ.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/seven-items-before-office-furniture-rfq.md"
+    },
+    {
+      "path": "case-studies/case-study-engineering-template.md",
+      "title": "Engineering case study template",
+      "type": "template",
+      "sectors": [
+        "office",
+        "hospitality",
+        "education",
+        "healthcare",
+        "public"
+      ],
+      "standards": [],
+      "keywords": [
+        "case study template",
+        "engineering review"
+      ],
+      "purpose": "Reusable template for engineering case reviews.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/case-studies/case-study-engineering-template.md"
+    },
+    {
+      "path": "case-studies/intercityhotel-guangzhou-hospitality-deliveries.md",
+      "title": "IntercityHotel Guangzhou hospitality deliveries",
+      "type": "case-study",
+      "sectors": [
+        "hospitality"
+      ],
+      "standards": [],
+      "keywords": [
+        "IntercityHotel",
+        "hotel FF&E",
+        "Guangzhou"
+      ],
+      "purpose": "Verified engineering case review of IntercityHotel Guangzhou deliveries.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/case-studies/intercityhotel-guangzhou-hospitality-deliveries.md"
+    },
+    {
+      "path": "case-studies/guangzhou-xingyue-experimental-school.md",
+      "title": "Guangzhou XINGYUE EXPERIMENTAL SCHOOL",
+      "type": "case-study",
+      "sectors": [
+        "education"
+      ],
+      "standards": [],
+      "keywords": [
+        "school furniture",
+        "Xingyue"
+      ],
+      "purpose": "Verified case review of the school furniture procurement.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/case-studies/guangzhou-xingyue-experimental-school.md"
+    },
+    {
+      "path": "case-studies/caida-securities-office-furniture.md",
+      "title": "CAIDA SECURITIES office furniture",
+      "type": "case-study",
+      "sectors": [
+        "office"
+      ],
+      "standards": [],
+      "keywords": [
+        "office furniture",
+        "corporate fit-out"
+      ],
+      "purpose": "Verified photo-backed corporate office furniture case review.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/case-studies/caida-securities-office-furniture.md"
+    },
+    {
+      "path": "specs-by-sector/first-time-office-buyer-selection-timeline-maintenance.md",
+      "title": "First-time office buyer: selection factors, project timeline and maintenance checks",
+      "type": "guide",
+      "sectors": [
+        "office"
+      ],
+      "standards": [
+        "ANSI/BIFMA X5.1",
+        "TSCA Title VI"
+      ],
+      "keywords": [
+        "office chair selection",
+        "material cheat sheet",
+        "project timeline",
+        "TCO",
+        "maintenance self-check",
+        "first-time buyer"
+      ],
+      "purpose": "Selection factors, lifecycle roadmap and maintenance self-check for first-time office furniture buyers, without SKU prices or invented savings.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/first-time-office-buyer-selection-timeline-maintenance.md"
     },
     {
       "path": "LICENSE",

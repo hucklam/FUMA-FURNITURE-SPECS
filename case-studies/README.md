@@ -1,6 +1,21 @@
-# Engineering Case Reviews (Phase 2)
+# Engineering Case Reviews
 
-This folder will hold anonymized engineering case reviews of furniture projects. The purpose is to show how specifications were selected and verified, not to publish marketing descriptions.
+This folder holds engineering case reviews of FUMA Furniture projects and a reusable template for writing new ones. The purpose is to show how specifications were selected and verified, not to publish marketing descriptions.
+
+## Contents
+
+| Document | Sector | What it covers |
+| --- | --- | --- |
+| [Engineering case study template](case-study-engineering-template.md) | All | Standardized engineering case-study format: document control, project brief, scope boundary, item schedule, substrate/hardware/finish schedule, performance requirements, site constraints and tolerances, engineering solution, QC/packing/loading notes, delivery and acceptance, lessons learned, evidence index and fact traceability |
+| [IntercityHotel Guangzhou: upper-midscale (4-star) guestroom FF&E deliveries](intercityhotel-guangzhou-hospitality-deliveries.md) | Hospitality | Four recorded IntercityHotel Guangzhou deliveries: guestroom counts, fixed millwork and loose FF&E scope, recorded delivery periods, and style engineering context |
+| [Guangzhou XINGYUE EXPERIMENTAL SCHOOL](guangzhou-xingyue-experimental-school.md) | Education | 2025 furniture procurement for a newly opened school plus a supplementary order |
+| [CAIDA SECURITIES](caida-securities-office-furniture.md) | Office / corporate | Photo-backed corporate office furniture case, documented by area from first-party photos |
+
+## How facts are handled
+
+- Every project fact in a case review comes from a FUMA project record or a public FUMA project page, listed in the review's fact traceability table.
+- Any engineering field that the records do not state is written as **Confirmed per project submittal**. Values that are not published are written as **Not disclosed**. Nothing is estimated.
+- Contract dates are signing dates, not confirmed completion dates, unless a record says the project was delivered or accepted.
 
 ## Publication rules
 
@@ -10,46 +25,15 @@ This folder will hold anonymized engineering case reviews of furniture projects.
 - State only facts supported by project records; do not estimate or embellish.
 - Link each review to the corresponding project page on fumafurniture.com where one exists. Project pages are under <https://fumafurniture.com/projects> (there is no `/case-studies` path on the website).
 
-## Case review card template
+## Adding a new case review
 
-```markdown
-# [Case title: sector + space type + region]
+1. Copy [the engineering case study template](case-study-engineering-template.md) to a new file named by project.
+2. Fill every field from project records; use **Confirmed per project submittal** where a record is missing.
+3. Complete the fact traceability table.
+4. Add the file to the contents table above.
 
-| Field | Value |
-| --- | --- |
-| Sector | [Education / Office / Hospitality / Healthcare / Public] |
-| Space types | [Classrooms / Dormitory / Guestrooms / Lobby / Open office ...] |
-| Location | [Country / region; city only if public] |
-| Scale | [Number of rooms, keys, classrooms or units, if publishable] |
-| Year | [YYYY] |
-| Scope supplied | [Item categories] |
-| Website project page | [https://fumafurniture.com/projects/...] |
+The earlier short case review card format is superseded by the engineering template, which keeps the same publication rules.
 
-## 1. Project context and problem
-[Site constraints, schedule, durability, compliance or coordination problems the project had to solve.]
+---
 
-## 2. Specification requirements
-| Requirement | Specified value | Source (tender / designer / operator standard) |
-| --- | --- | --- |
-| Substrate and surface | | |
-| Edge banding | | |
-| Frame / steel | | |
-| Hardware | | |
-| Emission / fire / performance standards | | |
-
-## 3. Specification selection
-[Why these materials, thicknesses, hardware and standards were chosen; alternatives considered.]
-
-## 4. Engineering solution
-[Construction details, interfaces with site dimensions, packing and labeling by room, QC checkpoints.]
-
-## 5. Acceptance result
-[Inspection results, delivery outcome, issues found and corrected. Facts only.]
-
-## 6. Lessons for similar projects
-[Reusable specification or procurement points.]
-```
-
-## Candidate project records
-
-No case review is published yet. Only project records that are already public and approved for reuse will be turned into anonymized case reviews; until then, see the project pages under <https://fumafurniture.com/projects>.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.3.0.
