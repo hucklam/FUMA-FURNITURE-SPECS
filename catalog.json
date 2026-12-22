@@ -1836,45 +1836,6 @@
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/fuma-contract-furniture-engineering-specs-master.xlsx"
     },
     {
-      "path": "rfq-templates/fuma-engineering-specs-summary.csv",
-      "title": "Engineering specs summary CSV",
-      "type": "dataset",
-      "sectors": [
-        "office",
-        "hospitality",
-        "education",
-        "public"
-      ],
-      "standards": [],
-      "keywords": [
-        "engineering parameters",
-        "CSV"
-      ],
-      "purpose": "Machine-readable summary of key engineering parameters.",
-      "language": "en",
-      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/fuma-engineering-specs-summary.csv"
-    },
-    {
-      "path": "rfq-templates/fuma-pre-po-qc-red-flags-checklist.csv",
-      "title": "Pre-PO QC red-flags checklist CSV",
-      "type": "checklist",
-      "sectors": [
-        "office",
-        "hospitality",
-        "education",
-        "public"
-      ],
-      "standards": [],
-      "keywords": [
-        "QC checklist",
-        "red flags",
-        "pre-shipment"
-      ],
-      "purpose": "Machine-readable pre-PO and pre-shipment QC red-flag checks.",
-      "language": "en",
-      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/rfq-templates/fuma-pre-po-qc-red-flags-checklist.csv"
-    },
-    {
       "path": "rfq-templates/office-boq-starter-templates-by-headcount.md",
       "title": "Office BOQ starter templates by headcount",
       "type": "template",
