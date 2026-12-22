@@ -24,6 +24,13 @@ Sector specification sheet for hospitality FF&E: guestroom casegoods (headboards
 16. [Component-by-component value-engineering traps: durable hospitality build vs low-cost substitutions](#16-component-by-component-value-engineering-traps-durable-hospitality-build-vs-low-cost-substitutions)
 17. [Hotel wall-panel and TV accent wall material comparison](#17-hotel-wall-panel-and-tv-accent-wall-material-comparison)
 18. [Upper-midscale Bauhaus-minimalist guestroom FF&E benchmark](#18-upper-midscale-bauhaus-minimalist-guestroom-ffe-benchmark)
+19. [Guestroom FF&E tiered cost-driver matrix](#19-guestroom-ffe-tiered-cost-driver-matrix)
+20. [Factory scope boundary, turnkey split and managed consolidation](#20-factory-scope-boundary-turnkey-split-and-managed-consolidation)
+21. [Integrated door-wall-cabinet systems and split-procurement risks](#21-integrated-door-wall-cabinet-systems-and-split-procurement-risks)
+22. [Durability failure modes by zone and user load](#22-durability-failure-modes-by-zone-and-user-load)
+23. [Early shop-drawing intervention and 4×8 ft panel-yield optimization](#23-early-shop-drawing-intervention-and-48-ft-panel-yield-optimization)
+24. [Serviced-apartment and long-stay FF&E vs hotel guestroom FF&E](#24-serviced-apartment-and-long-stay-ffe-vs-hotel-guestroom-ffe)
+25. [Phased renovation of operating hotels: three-rule protocol](#25-phased-renovation-of-operating-hotels-three-rule-protocol)
 ---
 
 ## 1. Scope and furniture types
@@ -330,6 +337,8 @@ Measure the finished wall thickness, including backing and finishes on both side
 | Desk top and support | Pre-finished top over a veneer-wrapped plywood pedestal: higher finish; steel frame support: lower cost | State top finish, support type and fixing method in the specification |
 | Guestroom task chair durability | Focus on the chair base, casters and height-adjustment gas lift | Check base and caster quality and smooth height adjustment, not only the backrest and upholstery |
 
+The widths above are for compact freestanding guestroom writing desks (600–900 mm / 23.6–35.4 in wide). Full-length built-in or executive guestroom desks (1,100–1,500 mm / 43.3–59.1 in wide) are listed in [hospitality and commercial dimensions, section 2.3](hospitality-and-commercial-dimensions.md#23-guestroom-furniture-and-clearances).
+
 
 Notes:
 
@@ -351,6 +360,16 @@ Guestroom wall finishes affect flatness, seam alignment, odor, moisture resistan
 | **SPC (stone-plastic composite) panels** | Midscale | Click or adhesive installation depending on system | Waterproof; mature for hotel bathrooms and high-traffic public areas | Rarely used to wrap entire guestroom walls; appearance and joint detailing differ from wood paneling |
 | **12 mm multi-layer plywood wall panels** | Higher cost | Requires wall sub-framing or backing to hold plumb corners and flat planes | Highest flatness, seam alignment and durability | Higher material and installation effort; sub-framing must be set out accurately |
 | **9 mm plywood wall panels** | Lower than 12 mm plywood | Same sub-framing approach | Saves material cost compared with 12 mm | Warps more easily and makes straight, flush seams difficult |
+
+### 17.1 Carbon-crystal composite panels vs edge-bandable wood panels
+
+| Factor | Carbon-crystal / polymer-composite wall panels | MDF, particleboard and plywood panels |
+| --- | --- | --- |
+| **Typical use** | Budget-sensitive or fast-turnaround renovations, including older hotels where cost and schedule matter most | New-build hotels and higher-tier finishes where detailing matters |
+| **Edge treatment** | Cannot be conventionally edge-banded. Exposed edges need metal trim strips, which leave visible joints and a budget "quick-install" look, or full film wrapping (encapsulation), which narrows the cost advantage over standard panel-board systems | Support clean edge banding on exposed edges |
+| **Shaping** | Limited for profiled or curved work | MDF is commonly used for CNC profiling and curved or radiused shapes; plywood supports durable flat paneling |
+
+Choose the edge detail together with the panel: a composite panel with metal trim strips and a wood panel with banded or veneered edges can look very different even when the face finish is similar.
 
 Surface finish options for plywood wall panels:
 
@@ -400,4 +419,110 @@ The deliveries below were delivered through FUMA Furniture's Guangzhou manufactu
 
 Project scope, quantities and schedules for new orders are confirmed from the BOQ, drawings and contract.
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.3.
+---
+
+## 19. Guestroom FF&E tiered cost-driver matrix
+
+Per-room FF&E quotations can differ sharply between hotel tiers, even for rooms of similar size. The differences come mainly from materials, joinery details, the amount of wall paneling, door construction and installation precision. This matrix compares **engineering cost drivers only**; it lists no prices. FUMA Furniture quotes each project from its BOQ, drawings and finish schedule.
+
+| Engineering driver | Economy tier | Standardized midscale tier | Upper-midscale / 4-star design-led tier (for example the IntercityHotel Bauhaus benchmark, see [section 18](#18-upper-midscale-bauhaus-minimalist-guestroom-ffe-benchmark)) |
+| --- | --- | --- | --- |
+| **Boards and surfaces** | Particleboard with melamine or pre-finished laminate | Composite decorative finishes with standardized hardware | Wood veneer over plywood for casegoods and wall paneling |
+| **Wall paneling** | Minimal or no decorative wall paneling | Composite decorative wall panels (for example carbon-crystal or polymer-composite panels), see [section 17](#17-hotel-wall-panel-and-tv-accent-wall-material-comparison) | Extensive wood-veneer plywood wall paneling with deliberate shadow or reveal joints, which requires higher fabrication precision and more site-installation labor |
+| **Guestroom entry doors** | Standard single-rebate doors | Standardized doors and hardware | Double- or triple-rebate acoustic entry doors with perimeter seals |
+| **Casegoods form** | Straight, rectangular casegoods | Modular, simplified profiles | Curved or rounded casegoods, such as curved wardrobes and vanities and round nightstands |
+| **Specialty detailing** | Plain finishes | Standardized finishes | Specialty finishes, for example distressed or antique-style minibar detailing; wardrobes and vanities with more complex detailing |
+
+Room size, design style, material choice and the split between fixed millwork and loose FF&E all change the package. Compare quotations against the same tier definition and the same item list.
+
+### 19.1 Decorative paper foil: moisture-failure warning
+
+Avoid decorative paper foil over MDF or particleboard in hospitality guestrooms. Under ambient humidity, paper-foil surfaces over these substrates tend to swell at edges, blister and delaminate. Specify **melamine (LPL)**, **high-pressure laminate (HPL)**, or **real wood veneer over moisture-resistant plywood** instead. For minibar and kettle tops, see [section 22.1](#221-kettle-minibar-and-high-humidity-zones).
+
+---
+
+## 20. Factory scope boundary, turnkey split and managed consolidation
+
+### 20.1 Core FUMA factory scope
+
+FUMA Furniture's core hotel scope is **custom fixed millwork and loose guestroom FF&E**, together with **guestroom shop-drawing detailing** and production engineering. Typical items include entry doors, wall paneling, wardrobes, vanity cabinets, minibars, desks and chairs, headboards, bed bases, nightstands and lounge seating.
+
+Base furniture quotations **exclude** sanitaryware (basins, faucets, toilets and shower sets), flooring, tiles, lighting, HVAC, fire protection, and civil or MEP renovation works, unless a separate scope is agreed in writing.
+
+### 20.2 Why splitting furniture from stock building materials can save 20%–30%
+
+General contractors and turnkey intermediaries commonly add margin to commodity stock items such as tiles, flooring and sanitaryware that specialist factories already ship from stock. Comparing a turnkey package with direct supply from those factories often shows a difference on the order of **20%–30%** on these stock items. This is a commercial markup on pass-through goods, not a furniture specification difference, and it varies by project.
+
+| Option | How it works | When it fits |
+| --- | --- | --- |
+| **Option A: direct upstream factory ordering** | FUMA can connect the buyer with specialized upstream factories for sanitaryware, flooring or tiles, so the buyer orders these stock items directly from the source | The buyer wants to avoid pass-through markups and can coordinate those suppliers, directly or through its freight forwarder |
+| **Option B: managed consolidated sourcing (optional add-on)** | If the buyer prefers FUMA to procure, inspect and consolidate third-party items, such as basins, faucets, other sanitaryware or kitchenware, with the furniture shipment, instead of coordinating them separately through a freight forwarder, FUMA can do so under a **transparent, separately quoted sourcing and handling fee** | The buyer wants one consolidation point and wants to compare that fee directly with ordering the items standalone |
+
+### 20.3 Design scope boundary
+
+FUMA executes guestroom shop-drawing detailing and production adaptation in-house. For flagship lobby concept design, the buyer should engage a dedicated hospitality interior designer; FUMA then handles engineering detailing and fabrication based on the approved design.
+
+For export logistics responsibilities by stage, see [export packing, loading and lead times, section 8.5](../qa-and-logistics/export-packing-loading-and-lead-times.md#85-factory-direct-scope-boundary).
+
+---
+
+## 21. Integrated door-wall-cabinet systems and split-procurement risks
+
+In integrated door-wall-cabinet systems, the entry door, wall panels, wardrobe, vanity cabinet, TV surround and curtain pelmet connect in sequence and share uniform reveal or shadow joints. Fixed millwork and loose guestroom FF&E also share finishes, veneers and stains.
+
+Where finishes or adjacent tolerances must match, avoid splitting fixed millwork and loose guestroom furniture across unrelated suppliers:
+
+| Risk | What happens |
+| --- | --- |
+| **Finish and color consistency** | Different factories rarely match wood-veneer lots, stains or laminate tones across doors, wall panels, wardrobes, desks and headboards |
+| **Interlocking tolerances** | Sizes that look separate are often connected. Without unified shop drawings, the two suppliers must agree who leaves which allowance, one must wait for the other, or site cutting and adjustment follow. Site-cutting causes repeated tear-down and rework and visible alignment defects at reveal joints |
+| **Accountability** | When each supplier's drawings look correct but the installed assembly does not fit, responsibility is disputed |
+
+Practical options: place the full scope with a general contractor as a turnkey package, or consolidate fixed millwork and loose FF&E with one manufacturer that coordinates directly with the site general contractor. Agree tolerances, reveal-joint widths and alignment references in one set of shop drawings, and check them at the mock-up room.
+
+---
+
+## 22. Durability failure modes by zone and user load
+
+### 22.1 Kettle, minibar and high-humidity zones
+
+MDF surfaced with decorative paper foil or a thin film swells and blisters quickly on minibar and kettle tops exposed to electric-kettle steam and spills, and in seasonally humid coastal or monsoon climates. For minibar counters and wet-adjacent zones, specify **moisture-resistant plywood with HPL**, **stone or quartz**, or **solid-surface tops**. See also [section 10.4](#104-wet-area-and-moisture-exposed-substrates) and [section 19.1](#191-decorative-paper-foil-moisture-failure-warning).
+
+### 22.2 Commercial load sizing for three-seater sofas
+
+Commercial three-seater sofas for North American, European or other heavy-use hospitality markets must withstand simultaneous heavy adult loads, for example three guests of about 100 kg (220 lb) each. Specify commercial-grade hardwood or steel inner frames and reinforced suspension, rather than undersized frames chosen only to reduce cost. Check frame and suspension construction at the sample or mock-up stage.
+
+---
+
+## 23. Early shop-drawing intervention and 4×8 ft panel-yield optimization
+
+**Panel sheet size and wall-panel height.** Standard decorative panel sheets are **4×8 ft (1,220 × 2,440 mm)**. After edge trimming, this gives a practical finished wall-panel height limit of **about 2,420 mm (about 95.3 in) or less**. Designing wall panels even slightly taller, for example 2,450 mm, forces a step up to oversized **4×9 ft (about 2,744 mm)** sheets. That wastes **about 10% or more** of the material, roughly a 300 mm offcut per sheet, for a negligible visual difference. Where the design calls for taller walls, consider a horizontal joint or a separate top panel within the standard sheet size instead of oversizing the sheet.
+
+**Early coordination with site services.** Bringing the furniture shop drawings in early lets the project align electrical outlets, switches and plumbing rough-ins for fixed millwork and loose FF&E before site MEP work is closed. This prevents field rework such as relocating outlets, cutting finished panels or adjusting casegoods around services that were installed in the wrong position.
+
+---
+
+## 24. Serviced-apartment and long-stay FF&E vs hotel guestroom FF&E
+
+Serviced apartments and long-stay units are lived in for longer periods than typical hotel stays, so their FF&E priorities differ. Use this comparison as a planning reference; the operator's brief and the approved design govern.
+
+| Aspect | Hotel guestroom | Serviced apartment / long-stay unit |
+| --- | --- | --- |
+| **Primary priority** | Visual design, sleep comfort and acoustic comfort | Functional storage, daily durability, and safety for children and older residents |
+| **Storage and utility** | Open or compact hanging space plus a luggage rack | Full closed storage wardrobe; integrated washer or laundry cabinet; drying provision; kitchen cabinetry coordinated with the exhaust |
+| **Bed and lighting** | Elevated sleep system with bedside reading lights | Practical, durable bed with task lighting |
+| **Bathroom layout** | Three-zone wet/dry separation: external vanity, separate toilet and separate shower | Practical full bathroom with laundry or utility integration |
+
+For bathroom and wardrobe clearances, see [hospitality and commercial dimensions, section 2.4](hospitality-and-commercial-dimensions.md#24-bathroom-and-wardrobe-functional-clearances).
+
+---
+
+## 25. Phased renovation of operating hotels: three-rule protocol
+
+When a hotel is renovated in phases, often while other floors stay in operation, follow three rules before ordering custom millwork:
+
+1. **Audit and retain what is viable.** Inspect existing doors, wall panels and casegoods, and refinish or recolor viable items where feasible, rather than automatically ripping everything out.
+2. **Build one mock-up room in the most common layout first.** Start with the most common room layout, especially when converting to a three-zone separated bathroom with an external vanity, and use the mock-up to confirm the new layout, finishes and interfaces.
+3. **Do not place bulk custom millwork orders before full demolition of the phase.** Demolition exposes hidden risers, plumbing chases and structural columns that can change dimensions. Complete demolition and re-measure before releasing bulk custom millwork.
+
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.3.0.

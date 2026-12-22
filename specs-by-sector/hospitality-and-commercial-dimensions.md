@@ -59,6 +59,8 @@ Always check the US or EU mattress size actually specified before fixing bed bas
 | Luggage bench | about 910–1,070 × 500 × 400 mm (W × D × H) | 35.8–42.1 × 19.7 × 15.7 in | Check load-bearing top and retainer |
 | Clear circulation around bed | at least 800 mm | at least 31.5 in | Allows guests and housekeeping to pass and make the bed |
 
+The guestroom desk row above covers full-length built-in or executive guestroom desks (1,100–1,500 mm wide). Compact freestanding guestroom writing desks (600–900 mm wide) are covered in [hotel guestroom and lobby FF&E, section 16.2](hotel-guestroom-and-lobby-ffe.md#162-guestroom-writing-desk-width-options-and-desk-chair-durability).
+
 ### 2.4 Bathroom and wardrobe functional clearances
 
 | Item | Reference dimension (mm) | Approx. equivalent (in) | Planning note |
@@ -161,4 +163,4 @@ Table spacing is measured to allow chair pull-out and a service aisle. Match bar
 
 FUMA Furniture hotel categories: [Hotel furniture](https://fumafurniture.com/hotel-furniture) · [Lobby furniture](https://fumafurniture.com/hotel-furniture/lobby-furniture) · [Hotel seating](https://fumafurniture.com/hotel-furniture/hotel-seating)
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.2.3.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.3.0.
