@@ -24,6 +24,13 @@ Fiche de spécifications sectorielle pour le FF&E hôtelier : mobilier de chambr
 16. [Pièges d'optimisation des coûts composant par composant : construction hôtelière durable et substitutions économiques](#16-pièges-doptimisation-des-coûts-composant-par-composant--construction-hôtelière-durable-et-substitutions-économiques)
 17. [Comparaison des matériaux de panneaux muraux d'hôtel et de mur TV](#17-comparaison-des-matériaux-de-panneaux-muraux-dhôtel-et-de-mur-tv)
 18. [Référence FF&E de chambre haut de milieu de gamme minimaliste Bauhaus](#18-référence-ffe-de-chambre-haut-de-milieu-de-gamme-minimaliste-bauhaus)
+19. [Matrice des facteurs de coût du FF&E de chambre par gamme](#19-matrice-des-facteurs-de-coût-du-ffe-de-chambre-par-gamme)
+20. [Limite de périmètre d'usine, séparation par rapport au clé en main et consolidation gérée](#20-limite-de-périmètre-dusine-séparation-par-rapport-au-clé-en-main-et-consolidation-gérée)
+21. [Systèmes intégrés porte-mur-armoire et risques d'un achat fractionné](#21-systèmes-intégrés-porte-mur-armoire-et-risques-dun-achat-fractionné)
+22. [Modes de défaillance de durabilité par zone et charge d'utilisation](#22-modes-de-défaillance-de-durabilité-par-zone-et-charge-dutilisation)
+23. [Intervention précoce sur les plans d'exécution et optimisation du rendement des panneaux 4×8 ft](#23-intervention-précoce-sur-les-plans-dexécution-et-optimisation-du-rendement-des-panneaux-48-ft)
+24. [FF&E des résidences avec services et séjours longue durée et FF&E de chambre d'hôtel](#24-ffe-des-résidences-avec-services-et-séjours-longue-durée-et-ffe-de-chambre-dhôtel)
+25. [Rénovation par phases d'hôtels en exploitation : protocole en trois règles](#25-rénovation-par-phases-dhôtels-en-exploitation--protocole-en-trois-règles)
 ---
 
 ## 1. Périmètre et types de mobilier
@@ -328,6 +335,8 @@ Mesurez l'épaisseur finie du mur, support et finitions des deux faces compris, 
 | Plateau et support du bureau | Plateau préfini sur piètement en contreplaqué plaqué : finition supérieure ; support en structure acier : coût inférieur | Indiquez la finition du plateau, le type de support et le mode de fixation dans la spécification |
 | Durabilité de la chaise de travail de chambre | À axer sur le piètement, les roulettes et le vérin à gaz de réglage en hauteur | Vérifiez la qualité du piètement et des roulettes et un réglage en hauteur fluide, pas seulement le dossier et le revêtement |
 
+Les largeurs ci-dessus concernent les bureaux de chambre compacts et autonomes (600–900 mm / 23,6–35,4 in de large). Les bureaux de chambre pleine longueur, intégrés ou de direction (1 100–1 500 mm / 43,3–59,1 in de large), figurent dans [dimensions hôtelières et commerciales, section 2.3](hospitality-and-commercial-dimensions.md#23-mobilier-de-chambre-et-dégagements).
+
 
 Notes :
 
@@ -349,6 +358,16 @@ Les finitions murales de la chambre influent sur la planéité, l'alignement des
 | **Panneaux SPC (composite pierre-plastique)** | Milieu de gamme | Pose clipsée ou collée selon le système | Étanches ; solution éprouvée pour les salles de bain d'hôtel et les espaces publics à fort passage | Rarement utilisés pour habiller tous les murs d'une chambre ; l'aspect et le détail des joints diffèrent des panneaux bois |
 | **Panneaux muraux en contreplaqué multicouche de 12 mm** | Coût plus élevé | Nécessite une ossature ou un support mural pour garder les angles d'aplomb et les plans droits | Planéité, alignement des joints et durabilité maximaux | Effort de matériau et de pose plus important ; l'ossature doit être implantée avec précision |
 | **Panneaux muraux en contreplaqué de 9 mm** | Inférieur au contreplaqué de 12 mm | Même principe d'ossature | Économise du matériau par rapport au 12 mm | Se déforme plus facilement et rend difficiles des joints droits et affleurants |
+
+### 17.1 Panneaux composites cristal de carbone et panneaux bois pouvant recevoir des chants
+
+| Facteur | Panneaux muraux cristal de carbone / composites polymères | Panneaux MDF, panneaux de particules et contreplaqué |
+| --- | --- | --- |
+| **Usage typique** | Rénovations sensibles au coût ou à exécution rapide, y compris les hôtels anciens où le coût et le délai priment | Hôtels neufs et finitions haut de gamme où le détail compte |
+| **Traitement des chants** | Ne peuvent pas être chantournés de façon conventionnelle. Les chants apparents nécessitent des profilés métalliques, qui laissent des joints visibles et un aspect économique de « pose rapide », ou un enrobage complet par film (encapsulage), qui réduit l'avantage de coût par rapport aux systèmes de panneaux standard | Permettent des chants nets sur les bords apparents |
+| **Façonnage** | Limité pour les travaux profilés ou cintrés | Le MDF est couramment utilisé pour le profilage CNC et les formes cintrées ou arrondies ; le contreplaqué offre un habillage plat durable |
+
+Choisissez le détail de chant en même temps que le panneau : un panneau composite avec profilés métalliques et un panneau bois à chants plaqués ou plaqués bois peuvent avoir un aspect très différent, même si la finition de face est similaire.
 
 Options de finition de surface pour les panneaux muraux en contreplaqué :
 
@@ -398,4 +417,110 @@ Les livraisons ci-dessous ont été réalisées par le réseau de fabrication de
 
 Le périmètre, les quantités et les calendriers des nouvelles commandes sont confirmés à partir du BOQ, des plans et du contrat.
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.3.
+---
+
+## 19. Matrice des facteurs de coût du FF&E de chambre par gamme
+
+Les devis de FF&E par chambre peuvent varier fortement d'une gamme hôtelière à l'autre, même pour des chambres de taille comparable. Les écarts viennent surtout des matériaux, des détails de menuiserie, de la quantité de panneaux muraux, de la construction des portes et de la précision de pose. Cette matrice compare **uniquement des facteurs techniques de coût** ; elle n'indique aucun prix. FUMA Furniture chiffre chaque projet à partir de son BOQ, de ses plans et de son nuancier de finitions.
+
+| Facteur technique | Gamme économique | Gamme milieu de gamme standardisée | Haut de milieu de gamme / 4 étoiles orienté design (par exemple la référence Bauhaus IntercityHotel ; voir la [section 18](#18-référence-ffe-de-chambre-haut-de-milieu-de-gamme-minimaliste-bauhaus)) |
+| --- | --- | --- | --- |
+| **Panneaux et surfaces** | Panneau de particules mélaminé ou stratifié préfini | Finitions décoratives composites avec ferrures standardisées | Placage bois sur contreplaqué pour le mobilier et les panneaux muraux |
+| **Panneaux muraux** | Habillage mural décoratif minimal ou absent | Panneaux muraux décoratifs composites (par exemple panneaux cristal de carbone ou composites polymères) ; voir la [section 17](#17-comparaison-des-matériaux-de-panneaux-muraux-dhôtel-et-de-mur-tv) | Habillage étendu en contreplaqué plaqué bois avec joints creux ou en retrait délibérés, ce qui exige une précision de fabrication plus élevée et davantage de main-d'œuvre de pose |
+| **Portes d'entrée de chambre** | Portes standard à simple feuillure | Portes et ferrures standardisées | Portes acoustiques à double ou triple feuillure avec joints périphériques |
+| **Forme du mobilier** | Mobilier droit et rectangulaire | Profils modulaires et simplifiés | Mobilier cintré ou arrondi, comme des armoires et meubles vasques cintrés et des tables de chevet rondes |
+| **Détails particuliers** | Finitions sobres | Finitions standardisées | Finitions particulières, par exemple détails vieillis ou de style ancien sur le minibar ; armoires et meubles vasques aux détails plus complexes |
+
+La taille de la chambre, le style de design, le choix des matériaux et la répartition entre menuiserie fixe et FF&E mobile modifient aussi l'ensemble. Comparez les devis sur la même définition de gamme et la même liste d'articles.
+
+### 19.1 Papier décoratif : mise en garde contre les défaillances dues à l'humidité
+
+Évitez le papier décoratif sur MDF ou panneau de particules dans les chambres d'hôtel. Sous l'effet de l'humidité ambiante, les surfaces en papier décoratif sur ces supports ont tendance à gonfler sur les chants, à cloquer et à se décoller. Spécifiez plutôt de la **mélamine (LPL)**, du **stratifié haute pression (HPL)** ou un **placage bois véritable sur contreplaqué résistant à l'humidité**. Pour les plateaux de minibar et de bouilloire, voir la [section 22.1](#221-zones-bouilloire-minibar-et-forte-humidité).
+
+---
+
+## 20. Limite de périmètre d'usine, séparation par rapport au clé en main et consolidation gérée
+
+### 20.1 Périmètre d'usine de base de FUMA
+
+Le périmètre hôtelier de base de FUMA Furniture comprend la **menuiserie fixe sur mesure et le FF&E mobile de chambre**, ainsi que la **conception des plans d'exécution de chambre** et l'ingénierie de production. Les articles typiques sont les portes d'entrée, les panneaux muraux, les armoires, les meubles vasques, les minibars, les bureaux et chaises, les têtes de lit, les sommiers, les tables de chevet et les sièges lounge.
+
+Les devis de mobilier de base **excluent** les appareils sanitaires (vasques, robinetterie, WC et ensembles de douche), les revêtements de sol, les carrelages, l'éclairage, le CVC, la protection incendie et les travaux de gros œuvre ou de lots techniques, sauf périmètre distinct convenu par écrit.
+
+### 20.2 Pourquoi séparer le mobilier des matériaux de construction sur stock peut faire économiser 20 % à 30 %
+
+Les entreprises générales et les intermédiaires clé en main ajoutent couramment une marge sur des articles courants sur stock, comme le carrelage, les sols et les appareils sanitaires, que les usines spécialisées livrent déjà depuis leur stock. Comparer un lot clé en main à l'approvisionnement direct auprès de ces usines fait souvent apparaître un écart de l'ordre de **20 % à 30 %** sur ces articles sur stock. Il s'agit d'une marge commerciale sur des biens de passage, et non d'une différence de spécification du mobilier, et cet écart varie selon le projet.
+
+| Option | Fonctionnement | Cas adapté |
+| --- | --- | --- |
+| **Option A : commande directe auprès des usines en amont** | FUMA peut mettre l'acheteur en relation avec des usines spécialisées en appareils sanitaires, sols ou carrelages, afin que l'acheteur commande ces articles sur stock directement à la source | L'acheteur veut éviter les marges d'intermédiation et peut coordonner ces fournisseurs, directement ou par l'intermédiaire de son transitaire |
+| **Option B : approvisionnement consolidé géré (option complémentaire)** | Si l'acheteur préfère que FUMA achète, inspecte et consolide des articles tiers, comme des vasques, de la robinetterie, d'autres appareils sanitaires ou des articles de cuisine, avec l'expédition du mobilier, au lieu de les coordonner séparément par un transitaire, FUMA peut s'en charger moyennant des **frais d'approvisionnement et de gestion transparents et chiffrés séparément** | L'acheteur veut un seul point de consolidation et souhaite comparer directement ces frais avec l'achat séparé des articles |
+
+### 20.3 Limite du périmètre de conception
+
+FUMA réalise en interne la conception des plans d'exécution de chambre et l'adaptation à la production. Pour la conception de principe des lobbys emblématiques, l'acheteur doit faire appel à un architecte d'intérieur spécialisé en hôtellerie ; FUMA assure ensuite la conception technique et la fabrication à partir du design approuvé.
+
+Pour les responsabilités logistiques d'export par étape, voir [emballage export, chargement et délais, section 8.5](../qa-and-logistics/export-packing-loading-and-lead-times.md#85-limite-de-périmètre-en-direct-dusine).
+
+---
+
+## 21. Systèmes intégrés porte-mur-armoire et risques d'un achat fractionné
+
+Dans les systèmes intégrés porte-mur-armoire, la porte d'entrée, les panneaux muraux, l'armoire, le meuble vasque, l'encadrement TV et le coffre à rideaux se raccordent en séquence et partagent des joints creux ou en retrait uniformes. La menuiserie fixe et le FF&E mobile de chambre partagent aussi finitions, placages et teintes.
+
+Lorsque les finitions ou les tolérances adjacentes doivent correspondre, évitez de répartir la menuiserie fixe et le mobilier mobile de chambre entre des fournisseurs sans lien :
+
+| Risque | Ce qui se passe |
+| --- | --- |
+| **Cohérence des finitions et des couleurs** | Des usines différentes font rarement correspondre les lots de placage bois, les teintes ou les tons de stratifié entre portes, panneaux muraux, armoires, bureaux et têtes de lit |
+| **Tolérances interdépendantes** | Des dimensions qui semblent séparées sont souvent liées. Sans plans d'exécution unifiés, les deux fournisseurs doivent convenir de la réserve laissée par chacun, l'un doit attendre l'autre, ou l'on recourt à des découpes et ajustements sur site. La découpe sur site entraîne des démontages et reprises répétés et des défauts d'alignement visibles au niveau des joints |
+| **Responsabilité** | Lorsque les plans de chaque fournisseur semblent corrects mais que l'ensemble posé ne s'ajuste pas, la responsabilité est contestée |
+
+Options pratiques : confier l'ensemble du périmètre à une entreprise générale sous forme de lot clé en main, ou regrouper menuiserie fixe et FF&E mobile chez un seul fabricant qui se coordonne directement avec l'entreprise générale du chantier. Convenez des tolérances, des largeurs de joints et des références d'alignement dans un seul jeu de plans d'exécution, et vérifiez-les sur la chambre témoin.
+
+---
+
+## 22. Modes de défaillance de durabilité par zone et charge d'utilisation
+
+### 22.1 Zones bouilloire, minibar et forte humidité
+
+Le MDF revêtu de papier décoratif ou d'un film mince gonfle et cloque rapidement sur les plateaux de minibar et de bouilloire exposés à la vapeur et aux éclaboussures des bouilloires électriques, ainsi que dans les climats côtiers ou de mousson à forte humidité saisonnière. Pour les plans de minibar et les zones proches de l'eau, spécifiez du **contreplaqué résistant à l'humidité avec HPL**, de la **pierre ou du quartz**, ou des **plateaux en surface solide**. Voir aussi la [section 10.4](#104-supports-des-zones-humides-et-exposées-à-lhumidité) et la [section 19.1](#191-papier-décoratif--mise-en-garde-contre-les-défaillances-dues-à-lhumidité).
+
+### 22.2 Dimensionnement de charge commerciale pour les canapés trois places
+
+Les canapés trois places à usage commercial destinés aux marchés hôteliers nord-américains, européens ou à usage intensif doivent supporter des charges simultanées d'adultes lourds, par exemple trois clients d'environ 100 kg (220 lb) chacun. Spécifiez des structures intérieures en bois dur ou en acier de qualité commerciale et une suspension renforcée, plutôt que des structures sous-dimensionnées choisies uniquement pour réduire le coût. Vérifiez la construction de la structure et de la suspension au stade de l'échantillon ou de la chambre témoin.
+
+---
+
+## 23. Intervention précoce sur les plans d'exécution et optimisation du rendement des panneaux 4×8 ft
+
+**Format de panneau et hauteur des panneaux muraux.** Les panneaux décoratifs standard mesurent **4×8 ft (1 220 × 2 440 mm)**. Après délignage des chants, cela donne une limite pratique de hauteur finie des panneaux muraux d'**environ 2 420 mm (environ 95,3 in) ou moins**. Concevoir des panneaux muraux même légèrement plus hauts, par exemple 2 450 mm, oblige à passer à des panneaux surdimensionnés de **4×9 ft (environ 2 744 mm)**. Cela gaspille **environ 10 % ou plus** du matériau, soit une chute d'environ 300 mm par panneau, pour une différence visuelle négligeable. Lorsque le design exige des murs plus hauts, envisagez un joint horizontal ou un panneau supérieur séparé dans le format standard, plutôt que de surdimensionner le panneau.
+
+**Coordination précoce avec les réseaux du chantier.** Intégrer tôt les plans d'exécution du mobilier permet au projet d'aligner les prises électriques, les interrupteurs et les attentes de plomberie pour la menuiserie fixe et le FF&E mobile avant la fermeture des lots techniques. Cela évite des reprises sur site, comme déplacer des prises, découper des panneaux finis ou ajuster le mobilier autour de réseaux posés au mauvais endroit.
+
+---
+
+## 24. FF&E des résidences avec services et séjours longue durée et FF&E de chambre d'hôtel
+
+Les résidences avec services et les logements longue durée sont habités plus longtemps qu'un séjour hôtelier typique, et leurs priorités de FF&E diffèrent donc. Utilisez cette comparaison comme référence de planification ; le programme de l'exploitant et le design approuvé prévalent.
+
+| Aspect | Chambre d'hôtel | Résidence avec services / logement longue durée |
+| --- | --- | --- |
+| **Priorité principale** | Design visuel, confort du sommeil et confort acoustique | Rangement fonctionnel, durabilité au quotidien et sécurité des enfants et des personnes âgées |
+| **Rangement et services** | Espace penderie ouvert ou compact, plus un porte-bagages | Armoire de rangement entièrement fermée ; lave-linge ou meuble buanderie intégré ; possibilité de séchage ; mobilier de cuisine coordonné avec l'extraction |
+| **Lit et éclairage** | Système de couchage surélevé avec liseuses de chevet | Lit pratique et durable avec éclairage de travail |
+| **Agencement de la salle de bain** | Séparation humide/sec en trois zones : vasque extérieure, WC séparé et douche séparée | Salle de bain complète et pratique avec intégration de la buanderie ou d'un espace technique |
+
+Pour les dégagements de salle de bain et d'armoire, voir [dimensions hôtelières et commerciales, section 2.4](hospitality-and-commercial-dimensions.md#24-dégagements-fonctionnels-de-la-salle-de-bain-et-de-larmoire).
+
+---
+
+## 25. Rénovation par phases d'hôtels en exploitation : protocole en trois règles
+
+Lorsqu'un hôtel est rénové par phases, souvent pendant que d'autres étages restent en exploitation, suivez trois règles avant de commander de la menuiserie sur mesure :
+
+1. **Auditez et conservez ce qui est viable.** Inspectez les portes, panneaux muraux et mobiliers existants, et rénovez la finition ou la couleur des éléments viables lorsque c'est possible, plutôt que de tout déposer systématiquement.
+2. **Réalisez d'abord une chambre témoin dans l'agencement le plus courant.** Commencez par l'agencement de chambre le plus courant, en particulier lors de la conversion en salle de bain séparée en trois zones avec vasque extérieure, et utilisez la chambre témoin pour confirmer le nouvel agencement, les finitions et les interfaces.
+3. **Ne passez pas de commandes en série de menuiserie sur mesure avant la démolition complète de la phase.** La démolition met au jour des colonnes montantes, des gaines de plomberie et des poteaux structurels cachés qui peuvent modifier les dimensions. Terminez la démolition et remesurez avant de lancer la menuiserie sur mesure en série.
+
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.3.0.
