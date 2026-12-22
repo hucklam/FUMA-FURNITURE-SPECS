@@ -59,6 +59,8 @@ Compruebe siempre la medida de colchón de EE. UU. o de la UE realmente especifi
 | Banco portaequipajes | unos 910–1.070 × 500 × 400 mm (An × P × Al) | 35,8–42,1 × 19,7 × 15,7 in | Compruebe el sobre portante y el tope de retención |
 | Circulación libre alrededor de la cama | al menos 800 mm | al menos 31,5 in | Permite pasar a huéspedes y personal de limpieza y hacer la cama |
 
+La fila del escritorio de habitación anterior corresponde a escritorios de habitación de longitud completa, empotrados o ejecutivos (1.100–1.500 mm de ancho). Los escritorios de habitación compactos e independientes (600–900 mm de ancho) se tratan en [FF&E de habitaciones y lobby de hotel, sección 16.2](hotel-guestroom-and-lobby-ffe.md#162-opciones-de-ancho-del-escritorio-de-habitación-y-durabilidad-de-la-silla-de-escritorio).
+
 ### 2.4 Holguras funcionales de baño y armario
 
 | Elemento | Dimensión de referencia (mm) | Equivalente aproximado (in) | Nota de planificación |
@@ -161,4 +163,4 @@ La separación entre mesas se mide para permitir retirar la silla y dejar un pas
 
 Categorías de hotel de FUMA Furniture: [Mobiliario de hotel](https://fumafurniture.com/hotel-furniture) · [Mobiliario de lobby](https://fumafurniture.com/hotel-furniture/lobby-furniture) · [Asientos de hotel](https://fumafurniture.com/hotel-furniture/hotel-seating)
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.3.
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.3.0.

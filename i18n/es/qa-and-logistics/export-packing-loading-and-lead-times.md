@@ -14,7 +14,8 @@ Referencia de práctica de fábrica de FUMA Furniture para embalar mobiliario de
 6. [Qué confirmar en la factura proforma o el contrato](#6-qué-confirmar-en-la-factura-proforma-o-el-contrato)
 7. [Embalaje FCL frente a LCL, optimización de carga y control del recuento de piezas](#7-embalaje-fcl-frente-a-lcl-optimización-de-carga-y-control-del-recuento-de-piezas)
 8. [Detalle de ingeniería, localización eléctrica y límite de alcance](#8-detalle-de-ingeniería-localización-eléctrica-y-límite-de-alcance)
-9. [Documentos relacionados](#9-documentos-relacionados)
+9. [Planificación del calendario de FF&E hotelero, producción en paralelo y causas habituales de retraso](#9-planificación-del-calendario-de-ffe-hotelero-producción-en-paralelo-y-causas-habituales-de-retraso)
+10. [Documentos relacionados](#10-documentos-relacionados)
 
 ---
 
@@ -160,7 +161,7 @@ Los plazos de producción por categoría pueden ser más cortos que los plazos d
 Notas:
 
 - ISPM 15 se aplica a la **caja, palé o madera de estiba de madera maciza**, no a las cajas de cartón ondulado. Confirme los requisitos y el marcado ISPM 15 del país de destino.
-- **Holgura de base para carretilla elevadora:** las cajas pesadas y las piezas sobredimensionadas deben tener una base elevada o travesaños, normalmente con holgura suficiente para las horquillas, de modo que puedan levantarse sin dañar el fondo de la caja ni el producto.
+- **Holgura de base para carretilla elevadora:** las cajas pesadas y las piezas sobredimensionadas deben tener una base elevada o travesaños, normalmente con holgura suficiente para las horquillas, de modo que puedan levantarse sin dañar el fondo de la caja ni el producto. En envíos LCL en cajas de madera ISPM 15, especifique entradas para horquillas o una holgura de base equivalente en las cajas pesadas, para que los almacenes de destino puedan manipularlas con carretilla elevadora.
 - Marque las cajas de madera con el centro de gravedad, los puntos de izado, los límites de apilado y "este lado arriba" cuando proceda.
 
 ### 7.2 Aprovechamiento del volumen del contenedor y optimización de carga
@@ -235,7 +236,101 @@ La fábrica apoya la instalación con planos, vídeos y soporte técnico remoto,
 
 ---
 
-## 9. Documentos relacionados
+### 8.6 Lista de verificación para compradores extranjeros al evaluar fábricas
+
+| Comprobación | Qué verificar |
+| --- | --- |
+| **Fábrica de origen o intermediario comercial** | Confirme que el proveedor es una fábrica de origen y no un intermediario, ya que las comisiones de intermediación suelen repercutirse. Visite o revise la sala de exposición y la base de producción físicas |
+| **Producción propia frente a red de socios** | Pregunte qué categorías se fabrican internamente y cuáles mediante fábricas asociadas, y cómo se controla la calidad en ambos casos |
+| **Experiencia exportadora y cumplimiento eléctrico** | Confirme experiencia en proyectos en el extranjero y el cumplimiento eléctrico del destino para drivers LED, tensión, enchufes y tomas, como UL, CE, UKCA o SAA según corresponda, no solo normas nacionales (véase la [sección 8.2](#82-cumplimiento-eléctrico-del-país-de-destino)) |
+| **Cálculo de volumen y peso antes del pedido** | Confirme que el proveedor puede facilitar cálculos precisos de CBM y peso antes de realizar el pedido (véase la [sección 7.2](#72-aprovechamiento-del-volumen-del-contenedor-y-optimización-de-carga)) |
+| **Capacidad de respuesta entre husos horarios** | Cuando la diferencia horaria es de 5–8 horas, acuerde contactos designados y plazos de respuesta para consultas urgentes (véase la [sección 8.4](#84-apoyo-a-la-instalación-en-el-extranjero)) |
+| **Embalaje de exportación y coordinación logística** | Confirme experiencia en embalaje de exportación según el tipo de envío, documentación de instalación para equipos de obra en el extranjero y coordinación con agentes de carga y almacenes |
+
+**Verificación remota cuando el comprador no puede visitar en persona:**
+
+- **Entidad legal y propiedad real:** compruebe el registro mercantil, el representante legal y la participación accionarial real, para confirmar que el proveedor no usa el nombre de una fábrica afiliada o "prestada" y no es un intermediario individual que subcontrata de forma puntual. Revise el capital registrado y los informes de auditoría de fábrica de terceros, como las evaluaciones de Intertek o Alibaba Verified Supplier.
+- **Pruebas de proyectos entregados y referencias:** pida proyectos terminados e instalados, no solo renders, además de pruebas en directo de producción o de obra. Pida hablar con propietarios o clientes anteriores de proyectos entregados, para que el comprador no sea el primer caso de prueba del proveedor.
+- **Prueba de certeza de entrega:** pregunte concretamente cómo garantiza la fábrica una entrega a tiempo y conforme a la especificación, por ejemplo con detalle de planos de taller y optimización de corte de paneles propios, control de producción y embalaje mediante ERP, y un coordinador de proyecto dedicado de punto único (véase la [sección 8.7](#87-controles-de-entrega-remota-y-transfronteriza)).
+
+### 8.7 Controles de entrega remota y transfronteriza
+
+Los proyectos hoteleros en el extranjero suelen ser instalados por equipos locales sin técnicos de fábrica en obra, y esos equipos pueden no ser especialistas en mobiliario. Por ello, la entrega remota depende de la documentación y de los controles de proceso:
+
+- **Planos de taller por habitación:** un juego completo de planos por tipo de habitación, lo bastante detallado para mostrar dónde va cada tornillo y fijación, de modo que los instaladores vean cómo encajan las piezas.
+- **Vídeos de instalación modulares:** vídeos paso a paso por módulo de componente, como la puerta de entrada, el armario, el mueble de lavabo y el minibar, para que un instalador local cualificado pueda instalar los productos siguiendo los vídeos.
+- **Embalaje verificado por código de barras:** producción con ERP y CNC y escaneo de códigos de barras en el embalaje; un conjunto al que le falta un panel no puede cerrarse como completo (véase la [sección 7.4](#74-verificación-digital-del-recuento-de-piezas)). Si un equipo de obra informa de una pieza faltante, compruebe primero si la pieza estaba diseñada y listada, y después revise los registros de escaneo del embalaje.
+- **Coordinador de proyecto de punto único:** un coordinador dedicado representa al comprador dentro de la fábrica y sigue el proyecto a lo largo de planos de taller, cotización, compras, reunión de lanzamiento previa a producción, programación, QC, embalaje, logística y posventa. El comprador trata con un solo contacto en lugar de varios departamentos internos, y el coordinador ayuda a resolver conflictos de calendario cuando se ejecutan muchos proyectos al mismo tiempo.
+
+### 8.8 Alcance del mobiliario y artículos de stock de terceros
+
+El alcance básico de mobiliario hotelero de FUMA cubre la carpintería fija, el FF&E suelto de habitación y el detalle de planos de taller de habitación, y excluye aparatos sanitarios, suelos, azulejos, iluminación e instalaciones del edificio. Para la tabla de alcance, la comparación entre el pedido directo a fábricas proveedoras y la consolidación gestionada opcional, y el límite de diseño, véase [FF&E de habitaciones y lobby de hotel, sección 20](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md#20-límite-de-alcance-de-fábrica-división-frente-al-llave-en-mano-y-consolidación-gestionada).
+
+---
+
+### 8.9 Fábrica propia de tableros de FUMA: flujo de producción y equipos
+
+La fábrica propia de tableros de FUMA ocupa 7.550 m² (verificada por Alibaba.com / Intertek). La evaluación de proveedor verificado registra para esta fábrica el flujo de producción de mobiliario de tablero y los equipos de producción que se indican a continuación. Estas cifras describen únicamente la base propia de FUMA; las categorías complementarias se coordinan mediante fábricas asociadas, lo que da una capacidad de fabricación combinada de 20.000–30.000 m². La lista de equipos describe la base instalada y no es una garantía de capacidad ni de plazo para ningún pedido.
+
+**Flujo de producción de mobiliario de tablero (7 pasos)**
+
+| Paso | Etapa | Actividad en fábrica |
+| --- | --- | --- |
+| 1 | Materia prima | Los tableros se reciben y se almacenan en fardos envueltos sobre palés antes de procesarlos |
+| 2 | Corte | Los tableros se cortan a medida en seccionadoras de paneles |
+| 3 | Canteado | Los cantos de los paneles cortados se aplican en canteadoras automáticas con transportadores de retorno |
+| 4 | Taladrado | Los paneles se taladran para conectores, espigas, soportes de estante y bisagras |
+| 5 | Montaje | Los paneles taladrados se montan en cuerpos y estructuras, incluido el montaje de herrajes |
+| 6 | Inspección de QC (FQC) | El control de calidad final revisa las unidades montadas antes del embalaje |
+| 7 | Embalaje | Las unidades terminadas se flejan, se envuelven y se embalan en la zona de embalaje para exportación |
+
+**Equipos de producción (30 unidades, 8 tipos de equipo)**
+
+| Equipo | Unidades | Paso de producción |
+| --- | --- | --- |
+| Canteadora automática | 6 | 3. Canteado |
+| Seccionadora de paneles | 5 | 2. Corte |
+| Taladradora CNC multicabezal | 3 | 4. Taladrado |
+| Taladradora de doble husillo / perforadora de bisagras | 5 | 4. Taladrado |
+| Taladradora CNC | 2 | 4. Taladrado |
+| Taladradora multicabezal | 5 | 4. Taladrado |
+| Fresadora CNC de nesting / grabado | 2 | 2. Corte (piezas conformadas y anidadas) |
+| Prensa hidráulica en frío / de placas | 2 | Prensado y laminado de paneles antes del corte |
+| **Total** | **30** | |
+
+Los compradores que evalúan una fábrica a distancia pueden pedir el flujo de producción y la lista de equipos de la fábrica que realmente fabricará su pedido, y compararlos con una visita, un recorrido en vídeo o una auditoría de fábrica de terceros (véase la [sección 8.6](#86-lista-de-verificación-para-compradores-extranjeros-al-evaluar-fábricas)).
+
+---
+
+## 9. Planificación del calendario de FF&E hotelero, producción en paralelo y causas habituales de retraso
+
+### 9.1 Referencia de planificación del ciclo completo
+
+En un proyecto típico de FF&E de habitación de hotel, el ciclo completo desde la habitación modelo hasta la instalación suele planificarse en **unos 3 meses** de principio a fin. Es una referencia de planificación, no una garantía; el volumen, los acabados, las aprobaciones y la disponibilidad de la obra cambian el calendario.
+
+| Etapa | Referencia de planificación |
+| --- | --- |
+| **Habitaciones modelo** | 1–2 habitaciones modelo construidas y aprobadas conjuntamente por todos los oficios implicados |
+| **Compra de materiales y detalle de planos de taller** | Unos 10–15 días |
+| **Producción en serie** | Unos 20–35 días, según el volumen y el acabado; los acabados de melamina (LPL) suelen ser más rápidos que la chapa de madera lacada en varias capas |
+| **Envío e instalación** | Depende del destino, el modo de transporte y la disponibilidad de la obra; el flete marítimo y las aduanas se suman a la producción (véase la [sección 5](#5-plazos-de-producción-tras-la-aprobación-de-muestras)) |
+
+### 9.2 Regla de vía rápida en paralelo
+
+- Apruebe primero la habitación modelo, con una lista de verificación conjunta acordada por todos los oficios.
+- Después libere de inmediato a producción el **FF&E suelto de medidas estándar**, especialmente las piezas chapadas o lacadas de mayor plazo, para que la producción avance en paralelo con el acondicionamiento de la obra.
+- Mida en obra la carpintería fija justo después de terminar la carpintería de base, y libérela a partir de las dimensiones de obra verificadas.
+- Las ampliaciones pequeñas y urgentes de unas 30–50 llaves a veces pueden comprimirse a unos 35–40 días cuando hay materiales en stock y la medición en obra puede empezar de inmediato.
+
+### 9.3 Las tres principales causas de retraso del FF&E
+
+1. **Capacidad de fábrica inadecuada:** el proveedor no tiene detalle de planos de taller propio ni coordinación de instalación, por lo que las dudas de diseño y las interfaces de obra se resuelven tarde.
+2. **Pedir el FF&E solo cuando terminan la obra civil o el acondicionamiento,** en lugar de ejecutar la habitación modelo y la producción del FF&E suelto en paralelo con los trabajos de obra.
+3. **Dividir la carpintería fija y el FF&E suelto entre dos proveedores,** lo que crea dependencias de medición en serie y retrasos por igualación de acabados (véase [FF&E de habitaciones y lobby de hotel, sección 21](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md#21-sistemas-integrados-de-puerta-pared-y-armario-y-riesgos-de-la-compra-dividida)).
+
+---
+
+## 10. Documentos relacionados
 
 - [Guía de QC previo al embarque y carga](pre-shipment-qc-and-loading-guide.md)
 - [Lista de verificación de QC previo al embarque (CSV, en inglés)](../../../qa-and-logistics/pre-shipment-qc-checklist.csv)
@@ -244,4 +339,4 @@ La fábrica apoya la instalación con planos, vídeos y soporte técnico remoto,
 - [Aulas y dormitorios escolares](../specs-by-sector/school-classroom-and-dormitory.md)
 - [Dimensiones hoteleras y comerciales](../specs-by-sector/hospitality-and-commercial-dimensions.md)
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.3.0.

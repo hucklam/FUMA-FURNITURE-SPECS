@@ -59,6 +59,8 @@ Vérifiez toujours la taille de matelas américaine ou européenne réellement s
 | Banc à bagages | environ 910–1 070 × 500 × 400 mm (l × P × H) | 35,8–42,1 × 19,7 × 15,7 in | Vérifiez le plateau porteur et la barre de retenue |
 | Circulation libre autour du lit | au moins 800 mm | au moins 31,5 in | Permet aux clients et au personnel d'étage de passer et de faire le lit |
 
+La ligne du bureau de chambre ci-dessus concerne les bureaux de chambre pleine longueur, intégrés ou de direction (1 100–1 500 mm de large). Les bureaux de chambre compacts et autonomes (600–900 mm de large) sont traités dans [FF&E de chambres et de lobby d'hôtel, section 16.2](hotel-guestroom-and-lobby-ffe.md#162-options-de-largeur-du-bureau-de-chambre-et-durabilité-de-la-chaise-de-bureau).
+
 ### 2.4 Dégagements fonctionnels de la salle de bain et de l'armoire
 
 | Élément | Dimension de référence (mm) | Équivalent approximatif (in) | Note de planification |
@@ -161,4 +163,4 @@ L'espacement entre tables est mesuré pour permettre le recul des chaises et une
 
 Catégories hôtelières de FUMA Furniture : [Mobilier d'hôtel](https://fumafurniture.com/hotel-furniture) · [Mobilier de lobby](https://fumafurniture.com/hotel-furniture/lobby-furniture) · [Sièges d'hôtel](https://fumafurniture.com/hotel-furniture/hotel-seating)
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.3.
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.3.0.

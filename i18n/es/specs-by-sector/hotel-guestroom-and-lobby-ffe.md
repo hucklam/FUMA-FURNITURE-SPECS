@@ -24,6 +24,13 @@ Ficha de especificación sectorial para FF&E hotelero: mobiliario de madera de h
 16. [Trampas de ingeniería de valor componente por componente: construcción hotelera duradera frente a sustituciones de bajo costo](#16-trampas-de-ingeniería-de-valor-componente-por-componente-construcción-hotelera-duradera-frente-a-sustituciones-de-bajo-costo)
 17. [Comparación de materiales de paneles murales de hotel y pared de TV](#17-comparación-de-materiales-de-paneles-murales-de-hotel-y-pared-de-tv)
 18. [Referencia de FF&E de habitación de gama media-alta minimalista Bauhaus](#18-referencia-de-ffe-de-habitación-de-gama-media-alta-minimalista-bauhaus)
+19. [Matriz de factores de costo de FF&E de habitación por gama](#19-matriz-de-factores-de-costo-de-ffe-de-habitación-por-gama)
+20. [Límite de alcance de fábrica, división frente al llave en mano y consolidación gestionada](#20-límite-de-alcance-de-fábrica-división-frente-al-llave-en-mano-y-consolidación-gestionada)
+21. [Sistemas integrados de puerta, pared y armario y riesgos de la compra dividida](#21-sistemas-integrados-de-puerta-pared-y-armario-y-riesgos-de-la-compra-dividida)
+22. [Modos de fallo de durabilidad por zona y carga de uso](#22-modos-de-fallo-de-durabilidad-por-zona-y-carga-de-uso)
+23. [Intervención temprana en planos de taller y optimización del rendimiento de paneles de 4×8 ft](#23-intervención-temprana-en-planos-de-taller-y-optimización-del-rendimiento-de-paneles-de-48-ft)
+24. [FF&E de apartamentos con servicios y estancias largas frente a FF&E de habitación de hotel](#24-ffe-de-apartamentos-con-servicios-y-estancias-largas-frente-a-ffe-de-habitación-de-hotel)
+25. [Renovación por fases de hoteles en funcionamiento: protocolo de tres reglas](#25-renovación-por-fases-de-hoteles-en-funcionamiento-protocolo-de-tres-reglas)
 ---
 
 ## 1. Alcance y tipos de mobiliario
@@ -328,6 +335,8 @@ Mida el espesor acabado de la pared, incluidos el soporte y los acabados de amba
 | Sobre y soporte del escritorio | Sobre preacabado sobre pedestal de contrachapado revestido de chapa: mayor acabado; soporte de estructura de acero: menor costo | Indique el acabado del sobre, el tipo de soporte y el método de fijación en la especificación |
 | Durabilidad de la silla de trabajo de habitación | Céntrese en la base de la silla, las ruedas y el pistón de gas de regulación de altura | Compruebe la calidad de la base y las ruedas y una regulación de altura suave, no solo el respaldo y la tapicería |
 
+Los anchos anteriores corresponden a escritorios de habitación compactos e independientes (600–900 mm / 23,6–35,4 in de ancho). Los escritorios de habitación de longitud completa, empotrados o ejecutivos (1.100–1.500 mm / 43,3–59,1 in de ancho), figuran en [dimensiones hoteleras y comerciales, sección 2.3](hospitality-and-commercial-dimensions.md#23-mobiliario-de-habitación-y-holguras).
+
 
 Notas:
 
@@ -349,6 +358,16 @@ Los acabados de pared de la habitación afectan a la planitud, la alineación de
 | **Paneles SPC (compuesto de piedra y plástico)** | Medio | Instalación por clic o con adhesivo según el sistema | Impermeables; solución madura para baños de hotel y zonas públicas de mucho tránsito | Rara vez se usan para revestir todas las paredes de la habitación; el aspecto y el detalle de juntas difieren del panelado de madera |
 | **Paneles murales de contrachapado multicapa de 12 mm** | Costo más alto | Requiere subestructura o soporte de pared para mantener esquinas a plomo y planos rectos | Máxima planitud, alineación de juntas y durabilidad | Mayor esfuerzo de material e instalación; la subestructura debe replantearse con precisión |
 | **Paneles murales de contrachapado de 9 mm** | Menor que el contrachapado de 12 mm | Mismo enfoque de subestructura | Ahorra costo de material frente a 12 mm | Se deforma con más facilidad y dificulta conseguir juntas rectas y enrasadas |
+
+### 17.1 Paneles compuestos de cristal de carbono frente a paneles de madera canteables
+
+| Factor | Paneles murales de cristal de carbono / compuestos poliméricos | Paneles de MDF, tablero de partículas y contrachapado |
+| --- | --- | --- |
+| **Uso típico** | Renovaciones sensibles al costo o de ejecución rápida, incluidos hoteles antiguos donde priman el costo y el plazo | Hoteles de nueva construcción y acabados de gama superior donde importa el detalle |
+| **Tratamiento de bordes** | No admiten canteado convencional. Los bordes vistos necesitan perfiles metálicos, que dejan juntas visibles y un aspecto económico de "instalación rápida", o un recubrimiento completo con lámina (encapsulado), que reduce la ventaja de costo frente a los sistemas de tablero estándar | Admiten un canteado limpio en los bordes vistos |
+| **Conformado** | Limitado para trabajos perfilados o curvos | El MDF se usa habitualmente para perfilado CNC y formas curvas o redondeadas; el contrachapado ofrece un panelado plano duradero |
+
+Elija el detalle de borde junto con el panel: un panel compuesto con perfiles metálicos y un panel de madera con bordes canteados o chapados pueden verse muy distintos aunque el acabado de la cara sea similar.
 
 Opciones de acabado superficial para paneles murales de contrachapado:
 
@@ -398,4 +417,110 @@ Las entregas siguientes se realizaron a través de la red de fabricación de FUM
 
 El alcance, las cantidades y los calendarios de nuevos pedidos se confirman a partir del BOQ, los planos y el contrato.
 
-Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.2.3.
+---
+
+## 19. Matriz de factores de costo de FF&E de habitación por gama
+
+Las cotizaciones de FF&E por habitación pueden diferir mucho entre gamas hoteleras, incluso en habitaciones de tamaño similar. Las diferencias provienen sobre todo de los materiales, los detalles de carpintería, la cantidad de panelado mural, la construcción de las puertas y la precisión de instalación. Esta matriz compara **solo factores técnicos de costo**; no incluye precios. FUMA Furniture cotiza cada proyecto a partir de su BOQ, planos y cuadro de acabados.
+
+| Factor técnico | Gama económica | Gama media estandarizada | Gama media-alta / 4 estrellas orientada al diseño (por ejemplo, la referencia Bauhaus de IntercityHotel; véase la [sección 18](#18-referencia-de-ffe-de-habitación-de-gama-media-alta-minimalista-bauhaus)) |
+| --- | --- | --- | --- |
+| **Tableros y superficies** | Tablero de partículas con melamina o laminado preacabado | Acabados decorativos compuestos con herrajes estandarizados | Chapa de madera sobre contrachapado en mobiliario y paneles murales |
+| **Panelado mural** | Panelado decorativo mínimo o inexistente | Paneles murales decorativos compuestos (por ejemplo, paneles de cristal de carbono o compuestos poliméricos); véase la [sección 17](#17-comparación-de-materiales-de-paneles-murales-de-hotel-y-pared-de-tv) | Amplio panelado de contrachapado chapado con juntas de sombra o rehundidas deliberadas, que exige mayor precisión de fabricación y más mano de obra de instalación en obra |
+| **Puertas de entrada de habitación** | Puertas estándar de un solo rebaje | Puertas y herrajes estandarizados | Puertas acústicas de doble o triple rebaje con juntas perimetrales |
+| **Forma del mobiliario** | Mobiliario recto y rectangular | Perfiles modulares y simplificados | Mobiliario curvo o redondeado, como armarios y lavabos curvos y mesitas de noche redondas |
+| **Detalles especiales** | Acabados lisos | Acabados estandarizados | Acabados especiales, por ejemplo detalles envejecidos o de estilo antiguo en el minibar; armarios y lavabos con detalles más complejos |
+
+El tamaño de la habitación, el estilo de diseño, la elección de materiales y la división entre carpintería fija y FF&E suelto también cambian el conjunto. Compare las cotizaciones con la misma definición de gama y la misma lista de artículos.
+
+### 19.1 Papel decorativo: advertencia de fallo por humedad
+
+Evite el papel decorativo sobre MDF o tablero de partículas en habitaciones de hotel. Con la humedad ambiental, las superficies de papel decorativo sobre estos sustratos tienden a hincharse en los bordes, formar ampollas y deslaminarse. Especifique en su lugar **melamina (LPL)**, **laminado de alta presión (HPL)** o **chapa de madera natural sobre contrachapado resistente a la humedad**. Para sobres de minibar y de zona de hervidor, véase la [sección 22.1](#221-zonas-de-hervidor-minibar-y-alta-humedad).
+
+---
+
+## 20. Límite de alcance de fábrica, división frente al llave en mano y consolidación gestionada
+
+### 20.1 Alcance básico de fábrica de FUMA
+
+El alcance hotelero básico de FUMA Furniture es la **carpintería fija a medida y el FF&E suelto de habitación**, junto con el **detalle de planos de taller de habitación** y la ingeniería de producción. Los artículos típicos incluyen puertas de entrada, panelado mural, armarios, muebles de lavabo, minibares, escritorios y sillas, cabeceros, bases de cama, mesitas de noche y asientos de lounge.
+
+Las cotizaciones básicas de mobiliario **excluyen** los aparatos sanitarios (lavabos, grifería, inodoros y conjuntos de ducha), suelos, azulejos, iluminación, climatización, protección contra incendios y obras civiles o de instalaciones, salvo que se acuerde por escrito un alcance aparte.
+
+### 20.2 Por qué separar el mobiliario de los materiales de construcción de stock puede ahorrar un 20%–30%
+
+Los contratistas generales y los intermediarios llave en mano suelen añadir margen a artículos de stock como azulejos, suelos y aparatos sanitarios que las fábricas especializadas ya suministran de stock. Comparar un paquete llave en mano con el suministro directo de esas fábricas suele mostrar una diferencia del orden del **20%–30%** en estos artículos de stock. Se trata de un margen comercial sobre bienes de paso, no de una diferencia de especificación del mobiliario, y varía según el proyecto.
+
+| Opción | Cómo funciona | Cuándo encaja |
+| --- | --- | --- |
+| **Opción A: pedido directo a fábricas proveedoras** | FUMA puede poner al comprador en contacto con fábricas especializadas de aparatos sanitarios, suelos o azulejos, para que el comprador pida estos artículos de stock directamente en origen | El comprador quiere evitar márgenes de intermediación y puede coordinar a esos proveedores, directamente o a través de su agente de carga |
+| **Opción B: compra consolidada gestionada (complemento opcional)** | Si el comprador prefiere que FUMA compre, inspeccione y consolide artículos de terceros, como lavabos, grifería, otros aparatos sanitarios o artículos de cocina, con el envío del mobiliario, en lugar de coordinarlos por separado a través de un agente de carga, FUMA puede hacerlo con una **tarifa de compra y gestión transparente y cotizada por separado** | El comprador quiere un único punto de consolidación y quiere comparar esa tarifa directamente con la compra de los artículos por separado |
+
+### 20.3 Límite de alcance de diseño
+
+FUMA realiza internamente el detalle de planos de taller de habitación y la adaptación a producción. Para el diseño conceptual de lobbies emblemáticos, el comprador debe contratar a un diseñador de interiores especializado en hotelería; FUMA se encarga después del detalle de ingeniería y la fabricación a partir del diseño aprobado.
+
+Para las responsabilidades logísticas de exportación por etapa, véase [embalaje de exportación, carga y plazos, sección 8.5](../qa-and-logistics/export-packing-loading-and-lead-times.md#85-límite-de-alcance-directo-de-fábrica).
+
+---
+
+## 21. Sistemas integrados de puerta, pared y armario y riesgos de la compra dividida
+
+En los sistemas integrados de puerta, pared y armario, la puerta de entrada, los paneles murales, el armario, el mueble de lavabo, el marco de TV y el galería de cortinas se conectan en secuencia y comparten juntas de sombra o rehundidas uniformes. La carpintería fija y el FF&E suelto de habitación también comparten acabados, chapas y tintes.
+
+Cuando los acabados o las tolerancias adyacentes deben coincidir, evite dividir la carpintería fija y el mobiliario suelto de habitación entre proveedores no relacionados:
+
+| Riesgo | Qué ocurre |
+| --- | --- |
+| **Uniformidad de acabado y color** | Distintas fábricas rara vez igualan lotes de chapa de madera, tintes o tonos de laminado entre puertas, paneles murales, armarios, escritorios y cabeceros |
+| **Tolerancias interdependientes** | Medidas que parecen independientes suelen estar conectadas. Sin planos de taller unificados, los dos proveedores deben acordar qué holgura deja cada uno, uno debe esperar al otro, o se recurre a cortes y ajustes en obra. El corte en obra provoca desmontajes y retrabajos repetidos y defectos visibles de alineación en las juntas |
+| **Responsabilidad** | Cuando los planos de cada proveedor parecen correctos pero el conjunto instalado no encaja, se discute quién es responsable |
+
+Opciones prácticas: adjudicar todo el alcance a un contratista general como paquete llave en mano, o consolidar la carpintería fija y el FF&E suelto con un único fabricante que se coordine directamente con el contratista general de obra. Acuerde tolerancias, anchos de junta y referencias de alineación en un solo juego de planos de taller, y compruébelos en la habitación modelo.
+
+---
+
+## 22. Modos de fallo de durabilidad por zona y carga de uso
+
+### 22.1 Zonas de hervidor, minibar y alta humedad
+
+El MDF revestido con papel decorativo o una lámina fina se hincha y forma ampollas rápidamente en sobres de minibar y de hervidor expuestos al vapor y a derrames de hervidores eléctricos, y en climas costeros o monzónicos con humedad estacional. Para encimeras de minibar y zonas próximas al agua, especifique **contrachapado resistente a la humedad con HPL**, **piedra o cuarzo**, o **sobres de superficie sólida**. Véanse también la [sección 10.4](#104-sustratos-de-zonas-húmedas-y-expuestas-a-la-humedad) y la [sección 19.1](#191-papel-decorativo-advertencia-de-fallo-por-humedad).
+
+### 22.2 Dimensionado de carga comercial para sofás de tres plazas
+
+Los sofás comerciales de tres plazas para mercados hoteleros de Norteamérica, Europa u otros de uso intensivo deben soportar cargas simultáneas de adultos pesados, por ejemplo tres huéspedes de unos 100 kg (220 lb) cada uno. Especifique estructuras interiores de madera dura o acero de grado comercial y suspensión reforzada, en lugar de estructuras infradimensionadas elegidas solo para reducir costo. Compruebe la construcción de la estructura y la suspensión en la fase de muestra o habitación modelo.
+
+---
+
+## 23. Intervención temprana en planos de taller y optimización del rendimiento de paneles de 4×8 ft
+
+**Tamaño de hoja y altura del panel mural.** Las hojas estándar de panel decorativo son de **4×8 ft (1.220 × 2.440 mm)**. Tras el recorte de bordes, esto da un límite práctico de altura acabada del panel mural de **unos 2.420 mm (unos 95,3 in) o menos**. Diseñar paneles murales aunque sea ligeramente más altos, por ejemplo 2.450 mm, obliga a pasar a hojas sobredimensionadas de **4×9 ft (unos 2.744 mm)**. Esto desperdicia **alrededor del 10% o más** del material, unos 300 mm de recorte por hoja, con una diferencia visual insignificante. Cuando el diseño exija paredes más altas, considere una junta horizontal o un panel superior separado dentro del tamaño de hoja estándar, en lugar de sobredimensionar la hoja.
+
+**Coordinación temprana con las instalaciones de obra.** Incorporar pronto los planos de taller del mobiliario permite al proyecto alinear tomas eléctricas, interruptores y preinstalaciones de fontanería para la carpintería fija y el FF&E suelto antes de cerrar las instalaciones del edificio. Así se evitan retrabajos en obra, como reubicar tomas, cortar paneles acabados o ajustar mobiliario alrededor de instalaciones colocadas en una posición incorrecta.
+
+---
+
+## 24. FF&E de apartamentos con servicios y estancias largas frente a FF&E de habitación de hotel
+
+Los apartamentos con servicios y las unidades de estancia larga se habitan durante periodos más largos que una estancia hotelera típica, por lo que sus prioridades de FF&E son distintas. Use esta comparación como referencia de planificación; prevalecen el programa del operador y el diseño aprobado.
+
+| Aspecto | Habitación de hotel | Apartamento con servicios / unidad de estancia larga |
+| --- | --- | --- |
+| **Prioridad principal** | Diseño visual, confort del sueño y confort acústico | Almacenamiento funcional, durabilidad diaria y seguridad para niños y personas mayores |
+| **Almacenamiento y servicios** | Espacio de colgado abierto o compacto más un portaequipajes | Armario de almacenamiento totalmente cerrado; lavadora o mueble de lavandería integrado; previsión de secado; mobiliario de cocina coordinado con la extracción |
+| **Cama e iluminación** | Sistema de descanso elevado con luces de lectura junto a la cama | Cama práctica y duradera con iluminación de trabajo |
+| **Distribución del baño** | Separación húmedo/seco en tres zonas: lavabo exterior, inodoro separado y ducha separada | Baño completo práctico con integración de lavandería o zona de servicio |
+
+Para las holguras de baño y armario, véase [dimensiones hoteleras y comerciales, sección 2.4](hospitality-and-commercial-dimensions.md#24-holguras-funcionales-de-baño-y-armario).
+
+---
+
+## 25. Renovación por fases de hoteles en funcionamiento: protocolo de tres reglas
+
+Cuando un hotel se renueva por fases, a menudo mientras otras plantas siguen en funcionamiento, siga tres reglas antes de pedir carpintería a medida:
+
+1. **Audite y conserve lo que sea viable.** Inspeccione las puertas, los paneles murales y el mobiliario existentes, y renueve el acabado o el color de los elementos viables cuando sea posible, en lugar de demolerlo todo automáticamente.
+2. **Construya primero una habitación modelo con la distribución más común.** Empiece por la distribución de habitación más común, especialmente al convertir el baño en un baño separado en tres zonas con lavabo exterior, y use la habitación modelo para confirmar la nueva distribución, los acabados y las interfaces.
+3. **No haga pedidos en serie de carpintería a medida antes de la demolición completa de la fase.** La demolición deja al descubierto montantes, patinillos de fontanería y columnas estructurales ocultos que pueden cambiar las dimensiones. Complete la demolición y vuelva a medir antes de liberar la carpintería a medida en serie.
+
+Fuente: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), con licencia CC BY 4.0. Versión 1.3.0.

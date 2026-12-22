@@ -14,7 +14,8 @@ Référence de pratique d'usine de FUMA Furniture pour emballer le mobilier de p
 6. [Que confirmer dans la facture proforma ou le contrat](#6-que-confirmer-dans-la-facture-proforma-ou-le-contrat)
 7. [Emballage FCL ou LCL, optimisation du chargement et contrôle du nombre de pièces](#7-emballage-fcl-ou-lcl-optimisation-du-chargement-et-contrôle-du-nombre-de-pièces)
 8. [Conception technique, adaptation électrique et limite de périmètre](#8-conception-technique-adaptation-électrique-et-limite-de-périmètre)
-9. [Documents associés](#9-documents-associés)
+9. [Planification du calendrier FF&E hôtelier, production en parallèle et causes courantes de retard](#9-planification-du-calendrier-ffe-hôtelier-production-en-parallèle-et-causes-courantes-de-retard)
+10. [Documents associés](#10-documents-associés)
 
 ---
 
@@ -160,7 +161,7 @@ Les délais de production par catégorie peuvent être plus courts que les déla
 Notes :
 
 - La NIMP 15 s'applique à la **caisse, à la palette ou au bois de calage en bois massif**, et non aux cartons ondulés. Confirmez les exigences et le marquage NIMP 15 du pays de destination.
-- **Dégagement de base pour chariot élévateur :** les caisses lourdes et les pièces hors gabarit doivent avoir une base surélevée ou des traverses, généralement avec un dégagement suffisant pour les fourches, afin de pouvoir être soulevées sans endommager le fond de la caisse ni le produit.
+- **Dégagement de base pour chariot élévateur :** les caisses lourdes et les pièces hors gabarit doivent avoir une base surélevée ou des traverses, généralement avec un dégagement suffisant pour les fourches, afin de pouvoir être soulevées sans endommager le fond de la caisse ni le produit. Pour les expéditions LCL en caisses en bois NIMP 15, prévoyez des passages de fourches ou un dégagement de base équivalent sur les caisses lourdes, afin que les entrepôts de destination puissent les manutentionner au chariot élévateur.
 - Marquez les caisses avec le centre de gravité, les points de levage, les limites de gerbage et « haut » le cas échéant.
 
 ### 7.2 Saturation en volume du conteneur et optimisation du chargement
@@ -235,7 +236,101 @@ L'usine accompagne l'installation avec des plans, des vidéos et une assistance 
 
 ---
 
-## 9. Documents associés
+### 8.6 Liste de contrôle pour l'évaluation des usines par les acheteurs étrangers
+
+| Contrôle | Ce qu'il faut vérifier |
+| --- | --- |
+| **Usine source ou intermédiaire commercial** | Confirmez que le fournisseur est une usine source et non un intermédiaire, car les frais d'intermédiation sont généralement répercutés. Visitez ou examinez le showroom et le site de production physiques |
+| **Production interne ou réseau de partenaires** | Demandez quelles catégories sont fabriquées en interne et lesquelles le sont par des usines partenaires, et comment la qualité est contrôlée dans les deux cas |
+| **Expérience export et conformité électrique** | Confirmez l'expérience de projets à l'étranger et la conformité électrique de destination pour les drivers LED, la tension, les fiches et prises, comme UL, CE, UKCA ou SAA selon le cas, et pas seulement les normes nationales (voir la [section 8.2](#82-conformité-électrique-du-pays-de-destination)) |
+| **Calcul du volume et du poids avant commande** | Confirmez que le fournisseur peut fournir des calculs précis de CBM et de poids avant la passation de commande (voir la [section 7.2](#72-saturation-en-volume-du-conteneur-et-optimisation-du-chargement)) |
+| **Réactivité entre fuseaux horaires** | Lorsque le décalage horaire est de 5 à 8 heures, convenez de contacts désignés et de délais de réponse pour les questions urgentes (voir la [section 8.4](#84-assistance-à-linstallation-à-létranger)) |
+| **Emballage export et coordination logistique** | Confirmez l'expérience de l'emballage export selon le type d'expédition, des documents d'installation pour les équipes de chantier à l'étranger et de la coordination avec les transitaires et les entrepôts |
+
+**Vérification à distance lorsque l'acheteur ne peut pas se déplacer :**
+
+- **Entité juridique et propriété réelle :** vérifiez l'immatriculation de l'entreprise, le représentant légal et l'actionnariat réel, afin de confirmer que le fournisseur n'utilise pas le nom d'une usine affiliée ou « empruntée » et n'est pas un courtier individuel qui sous-traite au cas par cas. Examinez le capital social et les rapports d'audit d'usine réalisés par des tiers, comme les évaluations Intertek ou Alibaba Verified Supplier.
+- **Preuves de projets livrés et références :** demandez des projets achevés et installés, et pas seulement des rendus, ainsi que des preuves en direct de la production ou du chantier. Demandez à échanger avec d'anciens propriétaires ou clients de projets livrés, afin que l'acheteur ne soit pas le premier cas test du fournisseur.
+- **Preuve de fiabilité de livraison :** demandez précisément comment l'usine garantit une livraison dans les délais et conforme à la spécification, par exemple grâce à la conception interne des plans d'exécution et à l'optimisation des débits de panneaux, au contrôle de la production et de l'emballage par ERP, et à un coordinateur de projet unique dédié (voir la [section 8.7](#87-contrôles-de-livraison-à-distance-et-transfrontalière)).
+
+### 8.7 Contrôles de livraison à distance et transfrontalière
+
+Les projets hôteliers à l'étranger sont souvent installés par des équipes locales sans techniciens de l'usine sur site, et ces équipes ne sont pas toujours spécialisées dans le mobilier. La livraison à distance dépend donc de la documentation et des contrôles de processus :
+
+- **Plans d'exécution par chambre :** un jeu complet de plans par type de chambre, assez détaillé pour indiquer l'emplacement de chaque vis et fixation, afin que les installateurs voient comment les pièces s'assemblent.
+- **Vidéos d'installation modulaires :** vidéos pas à pas par module de composant, comme la porte d'entrée, l'armoire, le meuble vasque et le minibar, afin qu'un installateur local qualifié puisse poser les produits en suivant les vidéos.
+- **Emballage vérifié par code-barres :** production ERP et CNC avec scan des codes-barres à l'emballage ; un ensemble auquel il manque un panneau ne peut pas être clôturé comme complet (voir la [section 7.4](#74-vérification-numérique-du-nombre-de-pièces)). Si une équipe de chantier signale une pièce manquante, vérifiez d'abord si la pièce était prévue et listée, puis consultez les enregistrements de scan d'emballage.
+- **Coordinateur de projet unique :** un coordinateur dédié représente l'acheteur au sein de l'usine et suit le projet sur les plans d'exécution, le chiffrage, les achats, la réunion de lancement avant production, la planification, le contrôle qualité, l'emballage, la logistique et le service après-vente. L'acheteur traite avec un seul interlocuteur au lieu de plusieurs services internes, et le coordinateur aide à résoudre les conflits de calendrier lorsque de nombreux projets avancent en même temps.
+
+### 8.8 Périmètre du mobilier et articles sur stock de tiers
+
+Le périmètre de base du mobilier hôtelier de FUMA couvre la menuiserie fixe, le FF&E mobile de chambre et la conception des plans d'exécution de chambre, et exclut les appareils sanitaires, les sols, les carrelages, l'éclairage et les lots techniques du bâtiment. Pour le tableau de périmètre, la comparaison entre la commande directe auprès des usines en amont et la consolidation gérée optionnelle, et la limite de conception, voir [FF&E de chambres et de lobby d'hôtel, section 20](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md#20-limite-de-périmètre-dusine-séparation-par-rapport-au-clé-en-main-et-consolidation-gérée).
+
+---
+
+### 8.9 Usine de panneaux en propre de FUMA : processus de production et équipements
+
+L'usine de panneaux en propre de FUMA couvre 7 550 m² (vérifiée par Alibaba.com / Intertek). L'évaluation de fournisseur vérifié consigne pour cette usine le flux de production du mobilier en panneaux et les équipements de production ci-dessous. Ces chiffres décrivent uniquement le site propre de FUMA ; les catégories complémentaires sont coordonnées via des usines partenaires, soit une capacité de production combinée de 20 000–30 000 m². La liste des équipements décrit le parc installé et ne constitue pas une garantie de capacité ou de délai pour une commande.
+
+**Flux de production du mobilier en panneaux (7 étapes)**
+
+| Étape | Phase | Activité en usine |
+| --- | --- | --- |
+| 1 | Matière première | Les panneaux sont réceptionnés et stockés en paquets filmés sur palettes avant transformation |
+| 2 | Découpe | Les panneaux sont découpés aux dimensions sur des scies à panneaux |
+| 3 | Placage de chants | Les chants des panneaux découpés sont posés sur des plaqueuses de chants automatiques avec convoyeurs de retour |
+| 4 | Perçage | Les panneaux sont percés pour les connecteurs, tourillons, taquets d'étagère et charnières |
+| 5 | Assemblage | Les panneaux percés sont assemblés en caissons et structures, pose des ferrures comprise |
+| 6 | Contrôle qualité (FQC) | Le contrôle qualité final vérifie les unités assemblées avant emballage |
+| 7 | Emballage | Les unités finies sont cerclées, filmées et emballées dans la zone d'emballage pour l'export |
+
+**Équipements de production (30 unités, 8 types d'équipement)**
+
+| Équipement | Unités | Étape de production |
+| --- | --- | --- |
+| Plaqueuse de chants automatique | 6 | 3. Placage de chants |
+| Scie à panneaux | 5 | 2. Découpe |
+| Perceuse CNC multibroches | 3 | 4. Perçage |
+| Perceuse à deux broches / perceuse pour charnières | 5 | 4. Perçage |
+| Perceuse CNC | 2 | 4. Perçage |
+| Perceuse multibroches | 5 | 4. Perçage |
+| Défonceuse CNC de nesting / gravure | 2 | 2. Découpe (pièces façonnées et imbriquées) |
+| Presse hydraulique à froid / à plateaux | 2 | Pressage et placage des panneaux avant découpe |
+| **Total** | **30** | |
+
+Les acheteurs qui évaluent une usine à distance peuvent demander le flux de production et la liste des équipements de l'usine qui fabriquera réellement leur commande, et les comparer avec une visite, une visite vidéo ou un audit d'usine par un tiers (voir [section 8.6](#86-liste-de-contrôle-pour-lévaluation-des-usines-par-les-acheteurs-étrangers)).
+
+---
+
+## 9. Planification du calendrier FF&E hôtelier, production en parallèle et causes courantes de retard
+
+### 9.1 Référence de planification du cycle complet
+
+Pour un projet typique de FF&E de chambre d'hôtel, le cycle complet, de la chambre témoin à l'installation, est couramment planifié sur **environ 3 mois** de bout en bout. Il s'agit d'une référence de planification, pas d'une garantie ; le volume, les finitions, les approbations et la disponibilité du chantier modifient le calendrier.
+
+| Étape | Référence de planification |
+| --- | --- |
+| **Chambres témoins** | 1 à 2 chambres témoins réalisées et validées conjointement par tous les corps de métier concernés |
+| **Approvisionnement des matériaux et conception des plans d'exécution** | Environ 10 à 15 jours |
+| **Production en série** | Environ 20 à 35 jours, selon le volume et la finition ; les finitions mélaminées (LPL) sont généralement plus rapides que le placage bois laqué en plusieurs couches |
+| **Expédition et installation** | Dépend de la destination, du mode de transport et de la disponibilité du chantier ; le fret maritime et la douane s'ajoutent à la production (voir la [section 5](#5-délais-de-production-après-approbation-des-échantillons)) |
+
+### 9.2 Règle de voie rapide en parallèle
+
+- Validez d'abord la chambre témoin, à l'aide d'une liste de contrôle commune convenue par tous les corps de métier.
+- Lancez ensuite immédiatement en production le **FF&E mobile aux dimensions standard**, en particulier les pièces plaquées ou laquées à délai plus long, afin que la production avance en parallèle avec l'aménagement du chantier.
+- Relevez sur site les cotes de la menuiserie fixe dès la fin de la menuiserie brute, et lancez-la à partir des dimensions de site vérifiées.
+- Les petites extensions urgentes d'environ 30 à 50 clés peuvent parfois être ramenées à environ 35 à 40 jours lorsque les matériaux sont en stock et que le relevé sur site peut commencer immédiatement.
+
+### 9.3 Les trois principales causes de retard du FF&E
+
+1. **Capacité d'usine inadaptée :** le fournisseur ne dispose pas de conception interne des plans d'exécution ni de coordination de l'installation, de sorte que les questions de conception et les interfaces de chantier sont résolues tardivement.
+2. **Commander le FF&E seulement une fois le gros œuvre ou l'aménagement terminés,** au lieu de mener la chambre témoin et la production du FF&E mobile en parallèle avec les travaux du chantier.
+3. **Répartir la menuiserie fixe et le FF&E mobile entre deux fournisseurs,** ce qui crée des dépendances de relevé en série et des retards d'harmonisation des finitions (voir [FF&E de chambres et de lobby d'hôtel, section 21](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md#21-systèmes-intégrés-porte-mur-armoire-et-risques-dun-achat-fractionné)).
+
+---
+
+## 10. Documents associés
 
 - [Guide de contrôle qualité avant expédition et de chargement](pre-shipment-qc-and-loading-guide.md)
 - [Liste de contrôle QC avant expédition (CSV, en anglais)](../../../qa-and-logistics/pre-shipment-qc-checklist.csv)
@@ -244,4 +339,4 @@ L'usine accompagne l'installation avec des plans, des vidéos et une assistance 
 - [Salles de classe et dortoirs scolaires](../specs-by-sector/school-classroom-and-dormitory.md)
 - [Dimensions hôtelières et commerciales](../specs-by-sector/hospitality-and-commercial-dimensions.md)
 
-Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.2.
+Source : FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), sous licence CC BY 4.0. Version 1.3.0.
