@@ -137,7 +137,7 @@ ACT notes that Wyzenbeek and Martindale results do not correlate with each other
 | 6. Bulk production | Production matches sealed samples and approved drawings | Bulk goods checked against sealed samples at inspection |
 | 7. Attic stock | Spare fronts, fabric, hardware and touch-up materials agreed | Spare parts list packed and labeled |
 
-A finish that looks right in a swatch can look different on a full panel under room lighting, which is why the mock-up room matters. Keep sealed samples as the reference for bulk inspection.
+A finish that looks right in a swatch can look different on a full panel under room lighting, which is why the mock-up room matters. Keep sealed samples as the reference for bulk inspection. For the US brand sign-off sequence and COM/COL handling, see [Hotel Model Room and COM/COL workflow](hotel-model-room-and-com-col-workflow.md).
 
 ---
 
@@ -173,6 +173,9 @@ A finish that looks right in a swatch can look different on a full panel under r
 ---
 
 ## 9. Sector BOQ template and related documents
+
+- Model Room sign-off and COM/COL: [hotel-model-room-and-com-col-workflow.md](hotel-model-room-and-com-col-workflow.md)
+- Custom reception desks and blind-ship: [contract-dealer-custom-casegoods-and-blind-ship.md](contract-dealer-custom-casegoods-and-blind-ship.md)
 
 - [Hotel FF&E BOQ template (CSV)](../rfq-templates/boq-hotel-ffe.csv)
 - [Generic BOQ template (CSV)](../rfq-templates/boq-template.csv)
