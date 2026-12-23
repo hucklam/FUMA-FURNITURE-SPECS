@@ -17,7 +17,8 @@ Specification reference for export packaging and shipping of project FF&E: knock
 9. [ISPM 15 for solid-wood packaging](#9-ispm-15-for-solid-wood-packaging)
 10. [Site receiving checklist](#10-site-receiving-checklist)
 11. [Workstation KD packing and layout variables](#11-workstation-kd-packing-and-layout-variables)
-12. [Related documents](#12-related-documents)
+12. [US pre-departure document checklist (US exclusive)](#12-us-pre-departure-document-checklist-us-exclusive)
+13. [Related documents](#13-related-documents)
 
 ---
 
@@ -228,9 +229,24 @@ Wooden crates are used mainly for **LCL / loose cargo**, stone, glass or other f
 
 ---
 
-## 12. Related documents
+## 12. US pre-departure document checklist (US exclusive)
 
+For furniture shipped to the United States by vessel, the commercial documents in [section 8](#8-standard-export-shipping-documents) are not the full filing set. Complete the checklist below before departure. FUMA's handover is China-side manufacturing, QC, packing, carton marks and the export documents named in the order. The importer of record files with US agencies. FUMA does not promise unconditional DDP, duty payment or overseas installation.
 
+| Check | Purpose | Official source |
+| --- | --- | --- |
+| Commercial invoice, packing list, bill of lading, certificate of origin | Customs valuation, carton control and carriage | Destination broker confirms the entry set |
+| **ISF 10+2** filed by the importer or agent, no later than 24 hours before vessel loading | Advance cargo data for US vessel imports | [CBP Importer Security Filing 10+2](https://www.cbp.gov/border-security/ports-entry/cargo-security/importer-security-filing-102) |
+| **Lacey Act declaration** data: species and country of harvest for wood components | Plant and plant-product declaration for covered goods | [APHIS Lacey Act declaration](https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration); [Lacey Act requirements](https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration/requirements) |
+| **TSCA Title VI** panel documentation and finished-goods labels | Composite-wood formaldehyde compliance and labeling | [EPA formaldehyde standards](https://www.epa.gov/formaldehyde/formaldehyde-emission-standards-composite-wood-products) |
+| **ISPM 15** marks on regulated solid-wood packaging | Pest control for crates, pallets and dunnage | [APHIS wood packaging material](https://www.aphis.usda.gov/plant-imports/wood-packaging-material) |
+| Carton marks match the packing list | Site receiving, including neutral marks where blind-ship is agreed per order | See [section 5](#5-room-by-room-and-floor-by-floor-project-carton-labeling) and [blind-ship marking](../specs-by-sector/contract-dealer-custom-casegoods-and-blind-ship.md#6-neutral-and-blind-ship-carton-marking) |
+
+FUMA records wood species and country of harvest for declared wood components from the production records of that order, and passes those data to the importer for the Lacey Act filing. Composite-panel designations follow current APHIS guidance. Confirm HTS coverage with the broker.
+
+---
+
+## 13. Related documents
 
 - [Export packing, loading and lead times](export-packing-loading-and-lead-times.md)
 - [Pre-shipment QC and loading guide](pre-shipment-qc-and-loading-guide.md)
@@ -239,10 +255,12 @@ Wooden crates are used mainly for **LCL / loose cargo**, stone, glass or other f
 - [Southeast Asia tropical humidity and termite-resistant FF&E specification pack](../specs-by-sector/southeast-asia-tropical-ffe.md)
 - [Middle East hospitality and high-heat / AC-cycling FF&E specification pack](../specs-by-sector/middle-east-hospitality-ffe.md)
 - [US commercial and hospitality compliance dossier](../materials-and-standards/us-compliance-dossier.md)
+- [US compliance dossier, US export filing documents](../materials-and-standards/us-compliance-dossier.md#12-us-export-filing-documents-us-exclusive)
 - [Office space planning and workstation layouts](../specs-by-sector/office-space-planning-and-layouts.md)
 - [Buyer questions: office and hotel FF&E](buyer-questions-office-and-hotel.md)
+- [Contract dealer custom casegoods and blind-ship](../specs-by-sector/contract-dealer-custom-casegoods-and-blind-ship.md)
 - [Glossary](../GLOSSARY.md)
 
 FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd., founded 2009, Panyu, Guangzhou) packs and ships project FF&E per order as an OEM/ODM contract FF&E manufacturer. FUMA's self-owned panel-board factory covers 7,550 m² and is Intertek-verified (Intertek Report No. 493188647_T); combined manufacturing capacity with partner factories is 20,000–30,000 m².
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.4.0.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.6.0.

@@ -22,7 +22,7 @@
     "combined_manufacturing_capacity_with_partner_factories_m2": "20,000-30,000",
     "quoting_model": "FUMA quotes as a project-based factory / manufacturer based on the BOQ, specifications, materials and order volume, not from a branded retail price list."
   },
-  "version": "1.5.0",
+  "version": "1.6.0",
   "status": "published",
   "language": "en",
   "languages": [
@@ -33,7 +33,7 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "FUMA Furniture (https://fumafurniture.com)",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "entry_points": {
     "en": "README.md",
     "es": "i18n/es/README.md",
@@ -93,7 +93,9 @@
         "BS 5852",
         "BS 7176",
         "EN 1021",
-        "ISTA 3A"
+        "ISTA 3A",
+        "ISF 10+2",
+        "Lacey Act"
       ],
       "keywords": [
         "FF&E",
@@ -106,7 +108,14 @@
         "CBM",
         "40HQ",
         "AQL",
-        "furniture glossary"
+        "furniture glossary",
+        "COM/COL",
+        "blind-ship",
+        "Model Room",
+        "strike-off",
+        "Basis of Design",
+        "ISF 10+2",
+        "Lacey Act"
       ],
       "purpose": "Defines procurement, manufacturing, compliance and shipping terms.",
       "language": "en",
@@ -1548,15 +1557,22 @@
         "TSCA Title VI",
         "CAL TB 117",
         "ANSI/BIFMA",
-        "ADA"
+        "ADA",
+        "ISF 10+2",
+        "Lacey Act",
+        "ISPM 15"
       ],
       "keywords": [
         "US compliance",
         "TSCA",
         "flammability",
-        "ADA"
+        "ADA",
+        "ISF 10+2",
+        "Lacey Act",
+        "US export filing",
+        "ISPM 15"
       ],
-      "purpose": "US market compliance references for commercial and hospitality FF&E.",
+      "purpose": "US market compliance references for commercial and hospitality FF&E, including ISF 10+2 and Lacey Act export filing documents.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/materials-and-standards/us-compliance-dossier.md"
     },
@@ -1662,9 +1678,12 @@
         "meeting room size",
         "bench desk",
         "cluster pod",
-        "ADA accessible route"
+        "ADA accessible route",
+        "ADA reception counter",
+        "knee clearance",
+        "Basis of Design"
       ],
-      "purpose": "Workstation sizes, circulation, meeting footprints, layouts and plan-reading notes for office fit-outs.",
+      "purpose": "Workstation sizes, circulation, meeting footprints, layouts, plan-reading notes, and US ADA reception-counter figures for office fit-outs.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/office-space-planning-and-layouts.md"
     },
@@ -1680,7 +1699,10 @@
         "public"
       ],
       "standards": [
-        "ISPM 15"
+        "ISPM 15",
+        "ISF 10+2",
+        "Lacey Act",
+        "TSCA Title VI"
       ],
       "keywords": [
         "container loading",
@@ -1688,9 +1710,12 @@
         "CBM",
         "carton labeling",
         "KD packing",
-        "packing list"
+        "packing list",
+        "ISF 10+2",
+        "Lacey Act",
+        "US pre-departure documents"
       ],
-      "purpose": "Export packing, labeling, CBM planning, shipping documents and workstation KD layout variables.",
+      "purpose": "Export packing, labeling, CBM planning, shipping documents, workstation KD layout variables, and US pre-departure filing checklist.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/container-loading-labeling-and-export-documents.md"
     },
@@ -1704,13 +1729,19 @@
         "education",
         "public"
       ],
-      "standards": [],
+      "standards": [
+        "ADA"
+      ],
       "keywords": [
         "shop drawing",
         "submittal",
-        "revision control"
+        "revision control",
+        "Basis of Design",
+        "strike-off",
+        "ADA reception desk",
+        "BOQ review"
       ],
-      "purpose": "Checklist for FF&E shop drawings and submittals before production.",
+      "purpose": "Checklist for FF&E shop drawings and submittals, including Basis of Design coordination, finish strike-offs and ADA reception-desk detailing.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/qa-and-logistics/ffe-shop-drawing-and-submittal-checklist.md"
     },
@@ -1995,6 +2026,56 @@
       "purpose": "Selection factors, lifecycle roadmap and maintenance self-check for first-time office furniture buyers, without SKU prices or invented savings.",
       "language": "en",
       "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/first-time-office-buyer-selection-timeline-maintenance.md"
+    },
+    {
+      "path": "specs-by-sector/hotel-model-room-and-com-col-workflow.md",
+      "title": "Hotel Model Room and COM/COL workflow",
+      "type": "sector-spec",
+      "sectors": [
+        "hospitality"
+      ],
+      "standards": [
+        "CAL TB 117-2013",
+        "16 CFR Part 1640",
+        "NFPA 260"
+      ],
+      "keywords": [
+        "Model Room",
+        "COM",
+        "COL",
+        "customer's own material",
+        "pattern repeat",
+        "hotel mock-up",
+        "TB 117-2013"
+      ],
+      "purpose": "Single-guestroom Model Room sign-off sequence and COM/COL workflow, including BOQ fields and US upholstery flammability documents where specified materials have been tested.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/hotel-model-room-and-com-col-workflow.md"
+    },
+    {
+      "path": "specs-by-sector/contract-dealer-custom-casegoods-and-blind-ship.md",
+      "title": "Contract dealer custom casegoods and blind-ship",
+      "type": "sector-spec",
+      "sectors": [
+        "office",
+        "hospitality"
+      ],
+      "standards": [
+        "UL 962",
+        "UL 962A",
+        "ADA"
+      ],
+      "keywords": [
+        "reception desk",
+        "conference table",
+        "blind-ship",
+        "custom casegoods",
+        "UL 962A",
+        "contract dealer"
+      ],
+      "purpose": "Custom reception desks, oversized conference tables and ancillary casegoods, with blind-ship marking as a per-order option and UL 962 / UL 962A module integration where a listed module is specified.",
+      "language": "en",
+      "url": "https://github.com/hucklam/fuma-furniture-specs/blob/main/specs-by-sector/contract-dealer-custom-casegoods-and-blind-ship.md"
     },
     {
       "path": "LICENSE",
