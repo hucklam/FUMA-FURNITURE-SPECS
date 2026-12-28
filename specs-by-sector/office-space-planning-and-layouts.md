@@ -19,7 +19,8 @@ Planning reference for commercial office fit-outs: workstation sizes and area-pe
 11. [Plan reading examples](#11-plan-reading-examples)
 12. [Bench desks and cluster pods](#12-bench-desks-and-cluster-pods)
 13. [Quotation caution: desktop count vs installed count](#13-quotation-caution-desktop-count-vs-installed-count)
-14. [Related documents](#14-related-documents)
+14. [A&D coordination: Basis of Design, reception desks and power](#14-ad-coordination-basis-of-design-reception-desks-and-power)
+15. [Related documents](#15-related-documents)
 
 ---
 
@@ -106,6 +107,9 @@ Socket counts, circuit loads and separation rules must follow the destination el
 - **Accessible route width at least 915 mm (36 in) (US exclusive).** Turning space at least **1525 mm (60 in) (US exclusive)** where required by the applicable ADA accessibility standard for the project.
 - **ANSI/BIFMA X5.1** is a **structural durability test** for seating, not a space-planning standard. US drawings that only say "per BIFMA" usually take aisle and workstation spacing from the **client's own space-planning guide**, not from X5.1 itself.
 - OSHA 1910.22 covers walking-working surface conditions, loads, and safe access and egress. It does **not** state a fixed office aisle width in the current regulation text; do not invent an OSHA aisle dimension for quotations.
+- **Reception and sales or service counters (US exclusive):** ADA Standards section 904.4 requires an accessible portion **36 in (915 mm) high maximum**. Parallel approach: **36 in (915 mm) long minimum**. Forward approach: **30 in (760 mm) long minimum**, with knee and toe clearance under section 306. Official text: [Access Board ADA Chapter 9](https://www.access-board.gov/ada/chapter/ch09).
+- **Knee clearance (US exclusive):** **27 in (685 mm) high minimum** and **30 in (760 mm) wide minimum**. Required depth is **8 in (205 mm) minimum at 27 in** and **11 in (280 mm) minimum at 9 in**, with a **25 in (635 mm) maximum**. Official text: [Access Board ADA Chapter 3, section 306](https://www.access-board.gov/ada/chapter/ch03).
+- **Dining and work surfaces (US exclusive):** tops **28 in (710 mm) minimum** and **34 in (865 mm) maximum** under section 902.3. Reception counters follow the 904.4 figures above. See [shop-drawing checklist, section 12.3](../qa-and-logistics/ffe-shop-drawing-and-submittal-checklist.md#123-reception-desk-ada-accessible-transaction-detailing-us-exclusive).
 
 ---
 
@@ -240,11 +244,25 @@ Installed counts can drop by about **15–20%** versus a desktop-only grid. Mock
 
 ---
 
-## 14. Related documents
+## 14. A&D coordination: Basis of Design, reception desks and power
+
+Office layouts are usually issued with a **Basis of Design**: workstation type, screen height, finish references and any designated accessible positions. FUMA checks that BOD against the BOQ before quoting. Scope is confirmed first; the quote follows.
+
+For reception desks, show guest-side transaction height, staff-side work height, the accessible portion, approach, and knee and toe space on the shop drawings. US accessible-transaction figures are in [section 5](#5-us-market-notes).
+
+Where the project specifies a listed power or USB module, show grommets, cutouts, cable trays and floor-box alignment. Modules are supplied where the project specifies a listed module. Listing is confirmed per component and project. Official standard pages: [UL 962](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=43547) and [UL 962A](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=44563).
+
+Custom finish strike-offs are approved against the project finish schedule before bulk production. See [shop-drawing checklist, section 12](../qa-and-logistics/ffe-shop-drawing-and-submittal-checklist.md#12-ad-specifier-support-basis-of-design-boq-review-strike-offs-and-accessible-reception-desks).
+
+---
+
+## 15. Related documents
 
 - [Office workstations and partitions](office-workstations-and-partitions.md)
 - [Hospitality and commercial dimensions](hospitality-and-commercial-dimensions.md)
+- [Contract dealer custom casegoods and blind-ship](contract-dealer-custom-casegoods-and-blind-ship.md)
 - [Export packaging, container loading and shipping documents](../qa-and-logistics/container-loading-labeling-and-export-documents.md)
+- [FF&E shop-drawing and submittal checklist](../qa-and-logistics/ffe-shop-drawing-and-submittal-checklist.md)
 - [Buyer questions: office and hotel FF&E](../qa-and-logistics/buyer-questions-office-and-hotel.md)
 - [Field installation and anti-tip standard](../qa-and-logistics/field-installation-and-anti-tip-standard.md)
 - [BOQ template — office workstations](../rfq-templates/boq-office-workstations.csv)
@@ -254,4 +272,4 @@ Related pages on fumafurniture.com: [Workstations and benching](https://fumafurn
 
 FUMA Furniture (Guangzhou Fuma Furniture Co., Ltd., founded 2009, Panyu, Guangzhou) manufactures and supplies project office furniture as an OEM/ODM contract manufacturer. Values in this sheet are planning references confirmed per order from the approved layout and shop drawings.
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.4.0.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.6.0.

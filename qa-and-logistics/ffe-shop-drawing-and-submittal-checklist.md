@@ -17,7 +17,8 @@ Buyer and consultant checklist for the submittal package that comes before mass 
 9. [Revision control and sign-off gates before mass production](#9-revision-control-and-sign-off-gates-before-mass-production)
 10. [FUMA workflow for shop drawings and submittals](#10-fuma-workflow-for-shop-drawings-and-submittals)
 11. [Common submittal gaps](#11-common-submittal-gaps)
-12. [Related documents](#12-related-documents)
+12. [A&D specifier support: Basis of Design, BOQ review, strike-offs and accessible reception desks](#12-ad-specifier-support-basis-of-design-boq-review-strike-offs-and-accessible-reception-desks)
+13. [Related documents](#13-related-documents)
 
 ---
 
@@ -237,16 +238,66 @@ Early shop-drawing involvement also helps panel yield and waste control (see [ho
 
 ---
 
-## 12. Related documents
+## 12. A&D specifier support: Basis of Design, BOQ review, strike-offs and accessible reception desks
+
+Architects and interior designers usually issue a **Basis of Design (BOD)**: the named products, finishes, performance notes and drawings that define the intended FF&E. FUMA coordinates shop drawings to that BOD, or to a written equal the specifier accepts and records.
+
+### 12.1 Scope first, quote second
+
+FUMA reviews the BOQ and drawings before quoting. Scope is confirmed first; the quotation follows.
+
+| Review item | What FUMA checks | What is sent back if it is missing |
+| --- | --- | --- |
+| BOQ completeness | Item codes, quantities, room types, and whether fixed millwork and loose FF&E are both listed | Open items list |
+| Drawings | Latest revision, plans, elevations and critical sections | Request for the current drawing set |
+| Finish schedule | Codes that match the BOQ and samples | Finish-code gaps |
+| Interfaces | Power, data, lighting, wall backing, floor finish and site dimensions | Interface questions |
+| Destination | Market, Incoterm preference and compliance documents required | Destination questions |
+| Accessible items | Which reception desks or work surfaces are designated accessible | Identification of those lines |
+
+A quotation is prepared after that scope review, from the BOQ, drawings, finishes and order volume.
+
+### 12.2 Custom finish strike-offs
+
+A **strike-off** is a finish sample made on the actual substrate, with the specified stain, lacquer, laminate, paint or edge, so the specifier can approve color, sheen and grain before bulk production. Strike-offs are labeled with project, item code, finish code, revision and date. One sealed set stays with the specifier or buyer; one stays with the factory.
+
+This library does not publish a finish-card count. If the project uses a FUMA finish card, name the card and the codes on the BOQ. Custom colors outside that card are strike-offs against the specifier's reference.
+
+### 12.3 Reception desk ADA accessible-transaction detailing (US exclusive)
+
+The figures below were checked against the US Access Board ADA Standards. Hotel registration counters, information counters and other sales and service counters follow **section 904.4**. Dining and work surfaces follow **section 902.3**.
+
+| Element | Official ADA figure (US exclusive) | Source |
+| --- | --- | --- |
+| Sales and service counter, parallel approach | Accessible portion **36 in (915 mm) long minimum** and **36 in (915 mm) high maximum**; clear floor space for a parallel approach | [ADA Standards, Chapter 9, 904.4.1](https://www.access-board.gov/ada/chapter/ch09) |
+| Sales and service counter, forward approach | Accessible portion **30 in (760 mm) long minimum** and **36 in (915 mm) high maximum**; knee and toe space complying with 306 | [ADA Standards, Chapter 9, 904.4.2](https://www.access-board.gov/ada/chapter/ch09) |
+| Knee clearance | **27 in (685 mm) high minimum**; **30 in (760 mm) wide minimum**; depth **8 in (205 mm) minimum at 27 in** and **11 in (280 mm) minimum at 9 in**; maximum depth **25 in (635 mm)** | [ADA Standards, Chapter 3, 306.3](https://www.access-board.gov/ada/chapter/ch03) |
+| Toe clearance, where required with knee space | **9 in (230 mm) high minimum**; **17 in (430 mm) deep minimum**; **25 in (635 mm) deep maximum**; **30 in (760 mm) wide minimum** | [ADA Standards, Chapter 3, 306.2](https://www.access-board.gov/ada/chapter/ch03) |
+| Dining surfaces and work surfaces | Tops **28 in (710 mm) minimum** and **34 in (865 mm) maximum** | [ADA Standards, 902.3](https://www.access-board.gov/ada/) |
+
+Use **36 in (915 mm) maximum** for a reception or other sales and service counter under 904.4. The **34 in (865 mm) maximum** applies to dining and work surfaces under 902.3, and to tray slides under 904.5.2. Access Board text uses 865 mm for 34 in.
+
+Required knee depth under 306.3 is **8 in minimum at 27 in height** and **11 in minimum at 9 in height**, with a **25 in maximum**. Toe clearance, where required, is **17 in minimum**.
+
+Show the accessible portion, approach, knee and toe space, and power routing on the reception-desk shop drawings. Where the project specifies a listed power or USB module, show cutouts, grommets and cable routes for that module. Listing of the module or of the complete electrified furnishing is confirmed per component and project. See [UL 962](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=43547) and [UL 962A](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=44563).
+
+The project drawings and the authority having jurisdiction govern. These figures are a detailing check, not a code approval.
+
+---
+
+## 13. Related documents
 
 - [Export packing, loading and lead times](export-packing-loading-and-lead-times.md)
 - [Container loading, labeling and export documents](container-loading-labeling-and-export-documents.md)
 - [Pre-shipment QC and loading guide](pre-shipment-qc-and-loading-guide.md)
 - [Pre-shipment QC checklist (CSV)](pre-shipment-qc-checklist.csv)
 - [Hotel guestroom and lobby FF&E](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md)
+- [Hotel Model Room and COM/COL workflow](../specs-by-sector/hotel-model-room-and-com-col-workflow.md)
+- [Contract dealer custom casegoods and blind-ship](../specs-by-sector/contract-dealer-custom-casegoods-and-blind-ship.md)
+- [Office space planning and workstation layouts](../specs-by-sector/office-space-planning-and-layouts.md)
 - [Boards, finishes and compliance](../materials-and-standards/boards-finishes-and-compliance.md)
 - [US commercial and hospitality compliance dossier](../materials-and-standards/us-compliance-dossier.md)
 - [RFQ template](../rfq-templates/institutional-furniture-rfq-template.md)
 - [Glossary](../GLOSSARY.md)
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.3.0.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.6.0.

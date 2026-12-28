@@ -17,7 +17,8 @@ Buyer-facing dossier for commercial and hospitality FF&E destined for the United
 9. [Compliance documentation package at shipment](#9-compliance-documentation-package-at-shipment)
 10. [FUMA factory-side capabilities and QC](#10-fuma-factory-side-capabilities-and-qc)
 11. [RFQ inputs for US projects](#11-rfq-inputs-for-us-projects)
-12. [Related documents](#12-related-documents)
+12. [US export filing documents (US exclusive)](#12-us-export-filing-documents-us-exclusive)
+13. [Related documents](#13-related-documents)
 
 ---
 
@@ -140,7 +141,7 @@ Buyer guidance:
 | Topic | Note |
 | --- | --- |
 | California Proposition 65 | Check whether warnings apply to materials such as foams, plastics, coatings or adhesives |
-| Accessibility | Accessible guestrooms and public areas may require specific clearances, reach ranges and knee spaces under the ADA Standards; follow the project drawings and code |
+| Accessibility | Accessible guestrooms and public areas may require specific clearances, reach ranges and knee spaces under the ADA Standards; follow the project drawings and code. Reception and sales or service counters: accessible portion 36 in (915 mm) high maximum under ADA 904.4 (US exclusive). Dining and work surfaces: 28–34 in (710–865 mm) under ADA 902.3 (US exclusive). Official text: [Access Board ADA Standards](https://www.access-board.gov/ada/) |
 | Bed and drawing units | US drawings may use inches; show mm and inches on shop drawings where helpful (see [hotel guestroom and lobby FF&E, section 11](../specs-by-sector/hotel-guestroom-and-lobby-ffe.md#11-us-hotel-projects-compliance-and-sizing-notes)) |
 
 ---
@@ -187,10 +188,43 @@ These capabilities support compliance; they are not themselves certifications.
 6. Voluntary programs such as GREENGUARD Gold, if specified.
 7. Accessibility requirements from the project drawings.
 8. Documentation required at shipment.
+9. Whether the importer or broker will file ISF 10+2 and a Lacey Act declaration, and which wood species and harvest-country data the factory must supply.
 
 ---
 
-## 12. Related documents
+## 12. US export filing documents (US exclusive)
+
+US vessel imports need filings that sit beside the product documents already listed in this dossier. FUMA prepares China-side manufacturing, QC, packing, carton marks and the export documents named in the order. The importer of record, or its broker, files with US agencies. FUMA does not promise unconditional DDP, duty payment or overseas installation.
+
+### 12.1 Pre-departure checklist
+
+| Item | Who usually files or holds it | What FUMA supplies from China | Official source |
+| --- | --- | --- | --- |
+| **ISF 10+2** (US exclusive) | Importer of record or its agent, for cargo arriving in the United States by vessel. The filing is due no later than 24 hours before the cargo is loaded on the vessel | Seller, manufacturer, stuffing location, consolidator, country of origin, commodity description and packing data needed for the importer's filing | [CBP Importer Security Filing 10+2](https://www.cbp.gov/border-security/ports-entry/cargo-security/importer-security-filing-102) |
+| **Lacey Act plant and plant-product declaration** (US exclusive) | Importer of record or its agent, for covered plant products. The declaration includes the scientific name of the plant, value, quantity and country of harvest | Wood species and country of harvest for solid-wood and other declared plant components, taken from production records for that order | [APHIS Lacey Act declaration](https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration); [Lacey Act requirements](https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration/requirements) |
+| **TSCA Title VI** (US exclusive) | Fabricator labeling and importer records, as required by the rule | Panel documentation for the production batch, finished-goods label information, and compliance statement | [EPA formaldehyde standards for composite wood products](https://www.epa.gov/formaldehyde/formaldehyde-emission-standards-composite-wood-products) |
+| **ISPM 15** | Packaging treatment and mark on regulated solid-wood packaging | Confirmation that wooden crates, pallets or dunnage used on the shipment carry the required mark | [APHIS wood packaging material](https://www.aphis.usda.gov/plant-imports/wood-packaging-material) |
+
+ISF 10+2 covers ten importer data elements plus two carrier elements. The importer filing is a US customs requirement. It is not a FUMA product certificate.
+
+For Lacey Act declarations, APHIS states that covered furniture and other plant products need genus, species and country of harvest where those data can be determined. Composite panels can follow APHIS special-use designations when the scientific name cannot be determined through due care. Confirm the current HTS coverage and filing method with the importer or broker. As of 1 January 2026, APHIS no longer accepts paper PPQ 505 submissions; filing is through CBP ACE or APHIS LAWGS ([APHIS filing page](https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration)).
+
+### 12.2 China-side handover boundary
+
+| Stage | FUMA | Importer, broker or local team |
+| --- | --- | --- |
+| Manufacturing and in-process QC | Yes, against approved drawings and sealed samples | May appoint its own inspector |
+| Packing, carton marks and packing list | Yes, including neutral marks where blind-ship is agreed per order | Confirms mark set and receiving labels |
+| Commercial invoice, packing list and origin documents named in the order | Prepared for the contracted shipment | Uses them for entry |
+| ISF 10+2 and Lacey Act declaration | Supplies manufacturing data | Files with CBP / APHIS |
+| Duties, taxes and destination customs entry | Not included unless a separate written agreement says so | Importer of record |
+| Overseas installation | Not included; drawings and remote support only, unless a separate installation agreement is made | Local contractor |
+
+See also [container loading, labeling and export documents, section 13](../qa-and-logistics/container-loading-labeling-and-export-documents.md#13-us-pre-departure-document-checklist-us-exclusive).
+
+---
+
+## 13. Related documents
 
 - [Boards, finishes and compliance](boards-finishes-and-compliance.md)
 - [Office workstations and partitions](../specs-by-sector/office-workstations-and-partitions.md)
@@ -198,6 +232,8 @@ These capabilities support compliance; they are not themselves certifications.
 - [School classroom and dormitory](../specs-by-sector/school-classroom-and-dormitory.md)
 - [FF&E shop-drawing and submittal checklist](../qa-and-logistics/ffe-shop-drawing-and-submittal-checklist.md)
 - [Container loading, labeling and export documents](../qa-and-logistics/container-loading-labeling-and-export-documents.md)
+- [Hotel Model Room and COM/COL workflow](../specs-by-sector/hotel-model-room-and-com-col-workflow.md)
+- [Contract dealer custom casegoods and blind-ship](../specs-by-sector/contract-dealer-custom-casegoods-and-blind-ship.md)
 - [Glossary](../GLOSSARY.md)
 
-Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.3.0.
+Source: FUMA FURNITURE SPECS by FUMA Furniture (https://fumafurniture.com), licensed under CC BY 4.0. Version 1.6.0.

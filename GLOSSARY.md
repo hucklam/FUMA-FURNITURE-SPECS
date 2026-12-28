@@ -68,3 +68,10 @@ Terms commonly used in FF&E procurement, furniture tenders, factory quotations a
 | **OEM / ODM** | Original Equipment / Design Manufacturer | Manufacturing for another brand (OEM) or designing and manufacturing for another brand (ODM). |
 | **MOQ** | Minimum Order Quantity | Smallest quantity a factory will accept for a product or finish. |
 | **Lead time** | — | Time from order or approval to readiness for shipment; in projects it is split into drawing approval, sampling, material preparation, production, inspection and shipping. |
+| **COM / COL** | Customer's Own Material / Customer's Own Leather | Cover fabric or leather supplied by the buyer and shipped to the factory for cutting and upholstery. Yardage, pattern repeat, dye lot and flammability documents are confirmed per order. |
+| **Blind-ship** | — | Neutral carton marking and packing-list handling, arranged per order, so site cartons omit the factory brand and show the marks the buyer specifies. Customs documents still carry the legally required shipment data. |
+| **Model Room** | — | Full-size guestroom mock-up used for brand or operator sign-off before bulk production. Also called a mock-up room. Schedule and commercial terms are agreed per project. |
+| **Strike-off** | — | Finish sample made on the actual substrate, with the specified stain, lacquer, laminate, paint or edge, used to approve color, sheen and grain before bulk production. |
+| **Basis of Design (BOD)** | — | The named products, finishes, performance notes and drawings that define the intended FF&E. Shop drawings are coordinated to the BOD or to a written approved equal. |
+| **ISF 10+2** | Importer Security Filing | US Customs and Border Protection advance filing for cargo arriving by vessel: ten importer data elements plus two carrier elements. Filed by the importer of record or its agent (US exclusive). |
+| **Lacey Act** | — | US law that prohibits import of illegally harvested plants and plant products and, for covered goods, requires a declaration that includes scientific name and country of harvest (US exclusive). |
